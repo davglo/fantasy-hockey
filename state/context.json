@@ -1,5 +1,5 @@
 {
- "generated": "Thu Dec 24, 8:03 AM",
+ "generated": "Thu Dec 24, 5:00 PM",
  "league": {
   "name": "The Healthy Scratches",
   "size": 8,
@@ -1285,7 +1285,7 @@
    "g_this": 1,
    "g_next": 4,
    "po_games": 8,
-   "own_chg": -0.0,
+   "own_chg": 0.0,
    "luck": "",
    "status": "FREEAGENT",
    "light": 25,
@@ -1330,7 +1330,7 @@
    "g_this": 1,
    "g_next": 3,
    "po_games": 7,
-   "own_chg": -0.0,
+   "own_chg": -0.1,
    "luck": "",
    "status": "FREEAGENT",
    "light": 22,
@@ -1375,7 +1375,7 @@
    "g_this": 1,
    "g_next": 4,
    "po_games": 8,
-   "own_chg": -0.1,
+   "own_chg": -0.0,
    "luck": "Cold streak: L15 -40% vs model",
    "status": "FREEAGENT",
    "light": 25,
@@ -1420,7 +1420,7 @@
    "g_this": 1,
    "g_next": 4,
    "po_games": 8,
-   "own_chg": -0.1,
+   "own_chg": 0.0,
    "luck": "",
    "status": "FREEAGENT",
    "light": 25,
@@ -1465,7 +1465,7 @@
    "g_this": 1,
    "g_next": 3,
    "po_games": 7,
-   "own_chg": 0.0,
+   "own_chg": 0.1,
    "luck": "Buy-low: 2% sh",
    "status": "FREEAGENT",
    "light": 15,
@@ -1600,7 +1600,7 @@
    "g_this": 1,
    "g_next": 4,
    "po_games": 6,
-   "own_chg": -0.0,
+   "own_chg": 0.0,
    "luck": "",
    "status": "FREEAGENT",
    "light": 16,
@@ -1638,14 +1638,14 @@
    "hot": false,
    "out": "",
    "ros": 54.9,
-   "score": 40.2,
+   "score": 40.3,
    "gain": 40.3,
    "week_gain": 5.4,
    "drop": "Stian Solberg",
    "g_this": 1,
    "g_next": 4,
    "po_games": 7,
-   "own_chg": -0.0,
+   "own_chg": 0.0,
    "luck": "Buy-low: 2% sh",
    "status": "FREEAGENT",
    "light": 14,
@@ -1690,7 +1690,7 @@
    "g_this": 1,
    "g_next": 4,
    "po_games": 8,
-   "own_chg": -0.1,
+   "own_chg": -0.0,
    "luck": "",
    "status": "FREEAGENT",
    "light": 25,
@@ -1773,14 +1773,14 @@
    "hot": false,
    "out": "return date unknown",
    "ros": 67.3,
-   "score": 37.7,
+   "score": 37.8,
    "gain": 37.8,
    "week_gain": -3.4,
    "drop": "Victor Olofsson",
    "g_this": 1,
    "g_next": 4,
    "po_games": 7,
-   "own_chg": -0.2,
+   "own_chg": -0.1,
    "luck": "",
    "status": "FREEAGENT",
    "light": 17,
@@ -1818,14 +1818,14 @@
    "hot": false,
    "out": "",
    "ros": 56.3,
-   "score": 37.7,
+   "score": 37.8,
    "gain": 37.8,
    "week_gain": 3.8,
    "drop": "Stian Solberg",
    "g_this": 1,
    "g_next": 3,
    "po_games": 6,
-   "own_chg": -0.2,
+   "own_chg": -0.1,
    "luck": "Cold streak: L15 -32% vs model",
    "status": "WAIVERS",
    "light": 15,
@@ -1960,7 +1960,7 @@
    "g_this": 1,
    "g_next": 4,
    "po_games": 7,
-   "own_chg": -0.1,
+   "own_chg": 0.0,
    "luck": "",
    "status": "FREEAGENT",
    "light": 16,
@@ -2095,7 +2095,7 @@
    "g_this": 1,
    "g_next": 3,
    "po_games": 6,
-   "own_chg": -0.1,
+   "own_chg": 0.0,
    "luck": "Cold streak: L15 -27% vs model",
    "status": "WAIVERS",
    "light": 22,
@@ -2230,7 +2230,7 @@
    "g_this": 1,
    "g_next": 3,
    "po_games": 7,
-   "own_chg": -0.0,
+   "own_chg": 0.0,
    "luck": "",
    "status": "FREEAGENT",
    "light": 20,
@@ -4191,64 +4191,64 @@
     182
    ],
    "mine": {
-    "VAN": [
-     "Pettersson"
-    ],
-    "PIT": [
-     "Malkin"
+    "SEA": [
+     "Beniers"
     ],
     "LA": [
      "Clarke"
-    ],
-    "UTA": [
-     "Guenther"
     ],
     "NJ": [
      "Brown",
      "Hellebuyck",
      "Hughes"
     ],
-    "SEA": [
-     "Beniers"
-    ],
     "WSH": [
      "Chychrun",
      "Leonard",
      "Tuch"
     ],
-    "SJ": [
-     "Celebrini"
+    "BUF": [
+     "Quinn"
+    ],
+    "VAN": [
+     "Pettersson"
+    ],
+    "MIN": [
+     "Ek"
+    ],
+    "COL": [
+     "Blackwood"
     ],
     "ANA": [
      "Gauthier",
      "Granlund",
      "Solberg"
     ],
-    "EDM": [
-     "Bouchard"
-    ],
-    "MIN": [
-     "Ek"
-    ],
-    "BOS": [
-     "Swayman"
-    ],
-    "BUF": [
-     "Quinn"
+    "UTA": [
+     "Guenther"
     ],
     "STL": [
      "Thomas"
+    ],
+    "EDM": [
+     "Bouchard"
     ],
     "DET": [
      "Faulk",
      "Seider"
     ],
-    "COL": [
-     "Blackwood"
+    "BOS": [
+     "Swayman"
+    ],
+    "PIT": [
+     "Malkin"
     ],
     "VGK": [
      "Olofsson",
      "Stone"
+    ],
+    "SJ": [
+     "Celebrini"
     ]
    },
    "my_playing": [
@@ -11213,41 +11213,13 @@
   {
    "label": "Thu 8AM",
    "p": 0.736
-  }
- ],
- "trending": [
+  },
   {
-   "id": 5188344,
-   "name": "Quinn Finley",
-   "pos": "LW",
-   "group": "F",
-   "team": "NYI",
-   "injury": "",
-   "rate": 0.2,
-   "src": {
-    "sheet": null,
-    "model": 0.2,
-    "espn": null,
-    "pace": 2.03,
-    "l15": 2.03
-   },
-   "cons": 2.03,
-   "dis": 0.9,
-   "exp_game": 0.19,
-   "gp": 6,
-   "fp": 12.2,
-   "f": [
-    3.63,
-    2.03,
-    2.03
-   ],
-   "hot": true,
-   "out": "",
-   "own": 2.3,
-   "own_chg": 1.0,
-   "waiver": ""
+   "label": "Thu 5PM",
+   "p": 0.736
   }
  ],
+ "trending": [],
  "hot_fas": [
   {
    "id": 4874870,
@@ -13697,7 +13669,7 @@
     "out": "",
     "pts": 6.0,
     "line": "2 G, 3 SOG, 1 BLK, 7 HIT",
-    "own_chg": 0.2
+    "own_chg": 0.1
    },
    {
     "id": 3114994,
@@ -13821,7 +13793,7 @@
     "out": "",
     "pts": 5.6,
     "line": "1 W, 28 SV, 3 GA",
-    "own_chg": 0.0
+    "own_chg": 0.1
    },
    {
     "id": 3899939,
@@ -13852,7 +13824,7 @@
     "out": "",
     "pts": 5.2,
     "line": "1 G, 1 A, 2 SOG, 3 BLK",
-    "own_chg": 0.0
+    "own_chg": 0.1
    },
    {
     "id": 3759,
@@ -13978,7 +13950,7 @@
     "out": "",
     "pts": 13.6,
     "line": "2 W, 58 SV, 4 GA",
-    "own_chg": -0.1
+    "own_chg": -0.0
    },
    {
     "id": 3114994,
@@ -14071,7 +14043,7 @@
     "out": "",
     "pts": 11.5,
     "line": "3 G, 2 A, 14 SOG, 2 BLK, 6 HIT",
-    "own_chg": 0.3
+    "own_chg": 0.2
    },
    {
     "id": 5188344,
@@ -14102,7 +14074,7 @@
     "out": "",
     "pts": 10.9,
     "line": "3 G, 2 A, 6 SOG, 3 HIT",
-    "own_chg": 1.0
+    "own_chg": 0.7
    },
    {
     "id": 3036851,
@@ -14133,7 +14105,7 @@
     "out": "",
     "pts": 10.7,
     "line": "2 W, 61 SV, 8 GA",
-    "own_chg": 0.0
+    "own_chg": 0.1
    },
    {
     "id": 4736758,
@@ -14212,18 +14184,6 @@
     ],
     "date": "Dec 22 9:32PM",
     "status": "DAY_TO_DAY"
-   },
-   {
-    "player": "Evgeni Malkin",
-    "summary": "Malkin (upper body) won't play against Buffalo on Tuesday, per Michelle Crechiolo of the Penguins' official site.",
-    "credit": "Rotowire via ESPN, citing Michelle Crechiolo (Penguins')",
-    "link": "https://www.espn.com/nhl/player/news/_/id/3124",
-    "insider": "",
-    "kinds": [
-     "injury"
-    ],
-    "date": "Dec 22 12:07PM",
-    "status": "DAY_TO_DAY"
    }
   ],
   "around": [
@@ -14286,54 +14246,15 @@
     "team": "NYI",
     "group": "G",
     "status": "DAY_TO_DAY"
-   },
-   {
-    "player": "Matvei Michkov",
-    "summary": "Michkov (upper body) won't play against Columbus on Monday, Jordan Hall of NBC Sports Philadelphia reports.",
-    "credit": "Rotowire via ESPN, citing Jordan Hall (NBC Sports Philadelphia)",
-    "link": "https://www.espn.com/nhl/player/news/_/id/5149170",
-    "insider": "",
-    "kinds": [
-     "injury"
-    ],
-    "date": "Dec 21 4:56PM",
-    "owner": "Mike's Magnificent Team",
-    "team": "PHI",
-    "group": "F",
-    "status": "DAY_TO_DAY"
-   },
-   {
-    "player": "Bo Horvat",
-    "summary": "Horvat (lower body) was placed on injured reserve Monday.",
-    "credit": "Rotowire via ESPN",
-    "link": "https://www.espn.com/nhl/player/news/_/id/3042002",
-    "insider": "",
-    "kinds": [
-     "injury"
-    ],
-    "date": "Dec 21 11:36AM",
-    "owner": "Matt's Monstrous Team",
-    "team": "NYI",
-    "group": "F",
-    "status": "INJURY_RESERVE"
-   },
-   {
-    "player": "Tristan Jarry",
-    "summary": "Jarry (personal) has been taken off non-roster injured reserve Monday.",
-    "credit": "Rotowire via ESPN",
-    "link": "https://www.espn.com/nhl/player/news/_/id/3042020",
-    "insider": "",
-    "kinds": [
-     "injury"
-    ],
-    "date": "Dec 21 11:16AM",
-    "owner": "FA",
-    "team": "EDM",
-    "group": "G",
-    "status": ""
    }
   ],
   "headlines": [
+   {
+    "title": "Three Goaltenders The Ottawa Senators Should Have On Their Trade Radar",
+    "link": "https://sports.yahoo.com/nhl/articles/three-goaltenders-ottawa-senators-trade-170518101.html",
+    "source": "Yahoo Sports",
+    "date": "Dec 24"
+   },
    {
     "title": "Despite Injuries, Road-Heavy Schedule, Florida Panthers Enter Holiday Break In Good Spot With Strong Outlook",
     "link": "https://sports.yahoo.com/nhl/articles/despite-injuries-road-heavy-schedule-193516149.html",
@@ -14361,12 +14282,6 @@
    {
     "title": "Opinion: Sabres' Next Stretch Of Schedule Will Decide Whether They Make Major Trades",
     "link": "https://sports.yahoo.com/nhl/articles/opinion-sabres-next-stretch-schedule-024304543.html",
-    "source": "Yahoo Sports",
-    "date": "Dec 22"
-   },
-   {
-    "title": "Former Canadiens Goalie Featured On New NHL Trade Board",
-    "link": "https://sports.yahoo.com/nhl/articles/former-canadiens-goalie-featured-nhl-003647215.html",
     "source": "Yahoo Sports",
     "date": "Dec 22"
    }
@@ -15142,16 +15057,6 @@
      "tradeable": true
     },
     {
-     "name": "Nico Hischier",
-     "team": "NJ",
-     "group": "F",
-     "fit": 6,
-     "games": 7,
-     "usable_pts": 13.2,
-     "owner": "Matt's Monstrous Team",
-     "tradeable": true
-    },
-    {
      "name": "Leo Carlsson",
      "team": "ANA",
      "group": "F",
@@ -15189,6 +15094,16 @@
      "games": 7,
      "usable_pts": 12.3,
      "owner": "Mike's Magnificent Team",
+     "tradeable": true
+    },
+    {
+     "name": "Lucas Raymond",
+     "team": "DET",
+     "group": "F",
+     "fit": 6,
+     "games": 7,
+     "usable_pts": 12.2,
+     "owner": "McDISHHH",
      "tradeable": true
     }
    ]
@@ -15368,16 +15283,16 @@
   "Sean Monahan": 0.43,
   "Ryan Donato": 0.37,
   "Tony DeAngelo": 0.32,
-  "Jacob Melanson": 0.75,
   "Matt Savoie": 1.22,
   "Egor Chinakhov": 0.31,
-  "Berkly Catton": 0.36,
+  "Jacob Melanson": 0.75,
+  "Quinn Finley": 0.9,
   "William Carrier": 0.25,
+  "Berkly Catton": 0.36,
   "Leevi Merilainen": 0.49,
   "Josh Norris": 0.32,
-  "Quinn Finley": 0.9,
-  "Jason Zucker": 0.5,
   "Luca Del Bel Belluz": 0.67,
+  "Jason Zucker": 0.5,
   "Connor Clifton": 0.62,
   "Tyler Seguin": 0.42,
   "Sam O'Reilly": 0.79,
@@ -15399,8 +15314,8 @@
   "Luke Schenn": 0.58,
   "Dmitri Voronkov": 0.89,
   "Sebastian Cossa": 0.4,
-  "Peyton Krebs": 0.28,
   "Anton Silaev": 0.73,
+  "Peyton Krebs": 0.28,
   "Erik Gustafsson": 0.78,
   "Lenni Hameenaho": 0.43,
   "Mathieu Joseph": 0.73,
@@ -15423,10 +15338,10 @@
   "Frederic Brunet": 0.63,
   "Ryan Winterton": 0.26,
   "Stephen Halliday": 1.47,
+  "Rutger McGroarty": 0.73,
   "Michael Carcone": 0.32,
   "Yanni Gourde": 0.25,
   "Ty Mueller": 0.79,
-  "Rutger McGroarty": 0.73,
   "Matthew Poitras": 0.64,
   "Alberts Smits": 1.06,
   "Sam Steel": 0.83,
