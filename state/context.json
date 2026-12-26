@@ -1,5 +1,5 @@
 {
- "generated": "Fri Dec 25, 5:07 PM",
+ "generated": "Sat Dec 26, 8:02 AM",
  "league": {
   "name": "The Healthy Scratches",
   "size": 8,
@@ -36,11 +36,11 @@
   "playoff_odds": 0.998,
   "posture": "Contender: hold producing starters; buy at your biggest need.",
   "headline": "Jabroni Beaters: #1 of 8 in projected strength, 100% playoff odds. Weakest group: G (#4 quality, #5 rest of season).",
-  "urgent": "Add Bowen Byram (D), drop Stian Solberg: +53 rest-of-season pts (playoff weeks x2), -2 over the next two weeks."
+  "urgent": "Lineup today: Start Connor Brown (NJ vs BUF) for Evan Bouchard (no game)."
  },
  "period": {
-  "today": 88,
-  "date": "2026-12-25",
+  "today": 89,
+  "date": "2026-12-26",
   "matchup": 13,
   "regular_matchups": 25
  },
@@ -78,7 +78,7 @@
    "pf": 1734.1,
    "pa": 1573.0,
    "strength": 137.3,
-   "odds": 0.963,
+   "odds": 0.964,
    "exp_wins": 15.3
   },
   {
@@ -154,16 +154,8 @@
   "starts_opp": 24,
   "days": [
    {
-    "date": "Fri Dec 25",
-    "me": 0.0,
-    "opp": 0.0,
-    "me_starts": 0,
-    "opp_starts": 0,
-    "stake": 0.0
-   },
-   {
     "date": "Sat Dec 26",
-    "me": 33.0,
+    "me": 33.1,
     "opp": 31.0,
     "me_starts": 16,
     "opp_starts": 16,
@@ -328,28 +320,12 @@
  },
  "lineup": {
   "today": {
-   "date": "Fri Dec 25",
-   "period": 88,
-   "issues": [],
-   "gain": 0.0,
-   "playing": [],
-   "best": []
-  },
-  "tomorrow": {
    "date": "Sat Dec 26",
    "period": 89,
    "issues": [
     {
      "severity": "fix",
-     "text": "Start Dylan Guenther (UTA vs LA) for Evan Bouchard (no game)."
-    },
-    {
-     "severity": "fix",
-     "text": "Start Evgeni Malkin (PIT vs CAR) for Cutter Gauthier (no game)."
-    },
-    {
-     "severity": "fix",
-     "text": "Start Connor Brown (NJ vs BUF) for Mikael Granlund (no game)."
+     "text": "Start Connor Brown (NJ vs BUF) for Evan Bouchard (no game)."
     },
     {
      "severity": "check",
@@ -364,7 +340,7 @@
      "text": "Elias Pettersson is starting but listed OUT."
     }
    ],
-   "gain": 4.7,
+   "gain": 1.1,
    "playing": [
     {
      "id": 5206628,
@@ -389,7 +365,7 @@
      "f": [
       2.8,
       2.6,
-      2.94
+      3.15
      ],
      "hot": false,
      "out": "",
@@ -416,9 +392,9 @@
      "gp": 37,
      "fp": 87.3,
      "f": [
-      2.53,
+      2.9,
       2.83,
-      2.33
+      2.24
      ],
      "hot": false,
      "out": "",
@@ -447,7 +423,7 @@
      "f": [
       2.47,
       2.12,
-      2.96
+      3.15
      ],
      "hot": false,
      "out": "",
@@ -466,17 +442,17 @@
       "model": 2.11,
       "espn": 2.15,
       "pace": 1.72,
-      "l15": 1.84
+      "l15": 1.72
      },
-     "cons": 1.97,
+     "cons": 1.92,
      "dis": 0.22,
      "exp_game": 2.08,
      "gp": 33,
      "fp": 56.9,
      "f": [
       1.7,
-      1.84,
-      1.75
+      1.72,
+      1.58
      ],
      "hot": false,
      "out": "",
@@ -524,7 +500,7 @@
       "model": 2.14,
       "espn": 2.41,
       "pace": 2.12,
-      "l15": 0.83
+      "l15": 0.74
      },
      "cons": 2.13,
      "dis": 0.13,
@@ -533,8 +509,8 @@
      "fp": 72.2,
      "f": [
       0.65,
-      0.83,
-      1.67
+      0.74,
+      1.38
      ],
      "hot": false,
      "out": "",
@@ -563,7 +539,7 @@
      "f": [
       0.5,
       0.44,
-      0.96
+      1.09
      ],
      "hot": false,
      "out": "",
@@ -621,7 +597,7 @@
      "f": [
       1.3,
       2.92,
-      4.76
+      4.7
      ],
      "hot": false,
      "out": "",
@@ -640,7 +616,7 @@
       "model": 2.27,
       "espn": 2.44,
       "pace": 2.3,
-      "l15": 2.07
+      "l15": 2.2
      },
      "cons": 2.28,
      "dis": 0.08,
@@ -648,8 +624,8 @@
      "gp": 34,
      "fp": 78.3,
      "f": [
-      1.53,
-      2.07,
+      2.15,
+      2.2,
       2.35
      ],
      "hot": false,
@@ -677,9 +653,9 @@
      "gp": 37,
      "fp": 63.2,
      "f": [
-      2.27,
+      3.0,
       2.74,
-      1.84
+      1.83
      ],
      "hot": true,
      "out": "",
@@ -698,7 +674,7 @@
       "model": 1.98,
       "espn": 1.79,
       "pace": 1.99,
-      "l15": 1.65
+      "l15": 1.68
      },
      "cons": 1.89,
      "dis": 0.11,
@@ -706,9 +682,9 @@
      "gp": 39,
      "fp": 77.8,
      "f": [
-      1.6,
-      1.65,
-      1.56
+      1.0,
+      1.68,
+      1.58
      ],
      "hot": false,
      "out": "",
@@ -727,17 +703,17 @@
       "model": 1.71,
       "espn": 1.29,
       "pace": 2.11,
-      "l15": 1.53
+      "l15": 1.57
      },
-     "cons": 1.62,
+     "cons": 1.64,
      "dis": 0.5,
      "exp_game": 1.61,
      "gp": 37,
      "fp": 78.0,
      "f": [
-      1.63,
-      1.53,
-      1.93
+      0.95,
+      1.57,
+      1.83
      ],
      "hot": false,
      "out": "",
@@ -785,19 +761,19 @@
       "model": 1.87,
       "espn": 1.47,
       "pace": 2.18,
-      "l15": 1.7
+      "l15": 1.66
      },
-     "cons": 1.79,
+     "cons": 1.77,
      "dis": 0.4,
      "exp_game": 1.73,
      "gp": 34,
      "fp": 74.2,
      "f": [
       3.5,
-      1.7,
-      2.35
+      1.66,
+      2.2
      ],
-     "hot": true,
+     "hot": false,
      "out": "",
      "opp": "CBJ"
     },
@@ -843,7 +819,7 @@
       "model": 1.82,
       "espn": 2.04,
       "pace": 1.9,
-      "l15": 1.07
+      "l15": 1.37
      },
      "cons": 1.86,
      "dis": 0.12,
@@ -852,8 +828,8 @@
      "fp": 58.9,
      "f": [
       null,
-      1.07,
-      2.12
+      null,
+      1.94
      ],
      "hot": false,
      "out": "",
@@ -882,7 +858,7 @@
      "f": [
       0.57,
       0.77,
-      2.02
+      2.08
      ],
      "hot": true,
      "out": "",
@@ -906,6 +882,340 @@
     "Justin Faulk",
     "Victor Olofsson",
     "Connor Brown"
+   ]
+  },
+  "tomorrow": {
+   "date": "Sun Dec 27",
+   "period": 90,
+   "issues": [
+    {
+     "severity": "fix",
+     "text": "Start Cutter Gauthier (ANA vs COL) for Macklin Celebrini (no game)."
+    },
+    {
+     "severity": "fix",
+     "text": "Start Robert Thomas (STL vs NYR) for Moritz Seider (no game)."
+    },
+    {
+     "severity": "fix",
+     "text": "Start Mikael Granlund (ANA vs COL) for Dylan Guenther (no game)."
+    },
+    {
+     "severity": "fix",
+     "text": "Start Connor Brown (NJ vs BOS) for Alex Tuch (no game)."
+    },
+    {
+     "severity": "check",
+     "text": "Confirm Jeremy Swayman starts in net (no confirmed-starter feed)."
+    },
+    {
+     "severity": "check",
+     "text": "Confirm Connor Hellebuyck starts in net (no confirmed-starter feed)."
+    }
+   ],
+   "gain": 7.6,
+   "playing": [
+    {
+     "id": 4352722,
+     "name": "Evan Bouchard",
+     "pos": "D",
+     "group": "D",
+     "team": "EDM",
+     "injury": "",
+     "rate": 2.67,
+     "src": {
+      "sheet": 2.44,
+      "model": 2.67,
+      "espn": 2.41,
+      "pace": 2.91,
+      "l15": 2.36
+     },
+     "cons": 2.54,
+     "dis": 0.19,
+     "exp_game": 2.67,
+     "gp": 39,
+     "fp": 113.3,
+     "f": [
+      2.7,
+      2.36,
+      2.41
+     ],
+     "hot": false,
+     "out": "",
+     "opp": "CBJ"
+    },
+    {
+     "id": 4565222,
+     "name": "Jack Hughes",
+     "pos": "C/LW",
+     "group": "F",
+     "team": "NJ",
+     "injury": "",
+     "rate": 2.65,
+     "src": {
+      "sheet": 2.64,
+      "model": 2.65,
+      "espn": 2.6,
+      "pace": 2.66,
+      "l15": 2.12
+     },
+     "cons": 2.62,
+     "dis": 0.03,
+     "exp_game": 2.46,
+     "gp": 38,
+     "fp": 101.2,
+     "f": [
+      2.47,
+      2.12,
+      3.15
+     ],
+     "hot": false,
+     "out": "",
+     "opp": "BOS"
+    },
+    {
+     "id": 5080145,
+     "name": "Cutter Gauthier",
+     "pos": "LW",
+     "group": "F",
+     "team": "ANA",
+     "injury": "",
+     "rate": 2.65,
+     "src": {
+      "sheet": 2.35,
+      "model": 2.65,
+      "espn": 2.01,
+      "pace": 3.1,
+      "l15": 2.98
+     },
+     "cons": 2.82,
+     "dis": 0.39,
+     "exp_game": 2.65,
+     "gp": 38,
+     "fp": 117.9,
+     "f": [
+      3.55,
+      2.98,
+      2.56
+     ],
+     "hot": false,
+     "out": "",
+     "opp": "COL"
+    },
+    {
+     "id": 4712036,
+     "name": "Jeremy Swayman",
+     "pos": "G",
+     "group": "G",
+     "team": "BOS",
+     "injury": "",
+     "rate": 3.67,
+     "src": {
+      "sheet": 4.18,
+      "model": 3.67,
+      "espn": 3.95,
+      "pace": 3.17,
+      "l15": 0.44
+     },
+     "cons": 3.42,
+     "dis": 0.23,
+     "exp_game": 2.46,
+     "gp": 27,
+     "fp": 85.5,
+     "f": [
+      0.5,
+      0.44,
+      1.09
+     ],
+     "hot": false,
+     "out": "",
+     "opp": "NJ"
+    },
+    {
+     "id": 3020225,
+     "name": "Connor Hellebuyck",
+     "pos": "G",
+     "group": "G",
+     "team": "NJ",
+     "injury": "",
+     "rate": 4.58,
+     "src": {
+      "sheet": 4.51,
+      "model": 4.58,
+      "espn": 4.93,
+      "pace": 4.68,
+      "l15": 2.92
+     },
+     "cons": 4.63,
+     "dis": 0.08,
+     "exp_game": 3.07,
+     "gp": 21,
+     "fp": 98.2,
+     "f": [
+      1.3,
+      2.92,
+      4.7
+     ],
+     "hot": false,
+     "out": "",
+     "opp": "BOS"
+    },
+    {
+     "id": 5831,
+     "name": "Mikael Granlund",
+     "pos": "C/LW",
+     "group": "F",
+     "team": "ANA",
+     "injury": "",
+     "rate": 1.88,
+     "src": {
+      "sheet": 1.72,
+      "model": 1.88,
+      "espn": 1.86,
+      "pace": 2.11,
+      "l15": 0.78
+     },
+     "cons": 1.87,
+     "dis": 0.13,
+     "exp_game": 1.81,
+     "gp": 38,
+     "fp": 80.0,
+     "f": [
+      2.15,
+      0.78,
+      1.61
+     ],
+     "hot": false,
+     "out": "",
+     "opp": "COL"
+    },
+    {
+     "id": 3904177,
+     "name": "Mackenzie Blackwood",
+     "pos": "G",
+     "group": "G",
+     "team": "COL",
+     "injury": "OUT",
+     "rate": 4.48,
+     "src": {
+      "sheet": 4.34,
+      "model": 4.48,
+      "espn": 4.5,
+      "pace": 4.67,
+      "l15": null
+     },
+     "cons": 4.5,
+     "dis": 0.04,
+     "exp_game": 1.91,
+     "gp": 20,
+     "fp": 93.3,
+     "f": [
+      null,
+      null,
+      null
+     ],
+     "hot": false,
+     "out": "return date unknown",
+     "opp": "ANA"
+    },
+    {
+     "id": 4233637,
+     "name": "Robert Thomas",
+     "pos": "C",
+     "group": "F",
+     "team": "STL",
+     "injury": "",
+     "rate": 1.99,
+     "src": {
+      "sheet": 2.0,
+      "model": 1.99,
+      "espn": 2.08,
+      "pace": 1.98,
+      "l15": 2.62
+     },
+     "cons": 2.04,
+     "dis": 0.05,
+     "exp_game": 1.92,
+     "gp": 37,
+     "fp": 73.2,
+     "f": [
+      3.1,
+      2.62,
+      2.35
+     ],
+     "hot": false,
+     "out": "",
+     "opp": "NYR"
+    },
+    {
+     "id": 5216891,
+     "name": "Stian Solberg",
+     "pos": "D",
+     "group": "D",
+     "team": "ANA",
+     "injury": "",
+     "rate": 0.65,
+     "src": {
+      "sheet": null,
+      "model": 0.65,
+      "espn": null,
+      "pace": 2.11,
+      "l15": 1.25
+     },
+     "cons": 1.25,
+     "dis": 1.16,
+     "exp_game": 0.62,
+     "gp": 17,
+     "fp": 35.8,
+     "f": [
+      0.9,
+      1.25,
+      2.33
+     ],
+     "hot": true,
+     "out": "",
+     "opp": "COL"
+    },
+    {
+     "id": 3067951,
+     "name": "Connor Brown",
+     "pos": "RW",
+     "group": "F",
+     "team": "NJ",
+     "injury": "",
+     "rate": 1.19,
+     "src": {
+      "sheet": 0.81,
+      "model": 1.19,
+      "espn": 1.19,
+      "pace": 1.88,
+      "l15": 0.77
+     },
+     "cons": 1.19,
+     "dis": 0.59,
+     "exp_game": 1.19,
+     "gp": 30,
+     "fp": 56.5,
+     "f": [
+      0.57,
+      0.77,
+      2.08
+     ],
+     "hot": true,
+     "out": "",
+     "opp": "BOS"
+    }
+   ],
+   "best": [
+    "Connor Hellebuyck",
+    "Jeremy Swayman",
+    "Cutter Gauthier",
+    "Jack Hughes",
+    "Robert Thomas",
+    "Mikael Granlund",
+    "Connor Brown",
+    "Evan Bouchard",
+    "Stian Solberg"
    ]
   }
  },
@@ -933,7 +1243,7 @@
    "f": [
     1.3,
     2.92,
-    4.76
+    4.7
    ],
    "hot": false,
    "out": "",
@@ -967,7 +1277,7 @@
    "f": [
     2.8,
     2.6,
-    2.94
+    3.15
    ],
    "hot": false,
    "out": "",
@@ -991,16 +1301,16 @@
     "model": 2.67,
     "espn": 2.41,
     "pace": 2.91,
-    "l15": 2.45
+    "l15": 2.36
    },
-   "cons": 2.56,
+   "cons": 2.54,
    "dis": 0.19,
    "exp_game": 2.67,
    "gp": 39,
    "fp": 113.3,
    "f": [
     2.7,
-    2.45,
+    2.36,
     2.41
    ],
    "hot": false,
@@ -1025,22 +1335,22 @@
     "model": 2.65,
     "espn": 2.01,
     "pace": 3.1,
-    "l15": 2.97
+    "l15": 2.98
    },
-   "cons": 2.81,
+   "cons": 2.82,
    "dis": 0.39,
    "exp_game": 2.65,
    "gp": 38,
    "fp": 117.9,
    "f": [
-    2.43,
-    2.97,
-    2.58
+    3.55,
+    2.98,
+    2.56
    ],
    "hot": false,
    "out": "",
    "ros": 95.6,
-   "slot": "F",
+   "slot": "BE",
    "g_this": 1,
    "g_next": 3,
    "luck": "Sell-high risk: 20% sh",
@@ -1069,7 +1379,7 @@
    "f": [
     0.5,
     0.44,
-    0.96
+    1.09
    ],
    "hot": false,
    "out": "",
@@ -1101,9 +1411,9 @@
    "gp": 37,
    "fp": 87.3,
    "f": [
-    2.53,
+    2.9,
     2.83,
-    2.33
+    2.24
    ],
    "hot": false,
    "out": "",
@@ -1137,7 +1447,7 @@
    "f": [
     2.47,
     2.12,
-    2.96
+    3.15
    ],
    "hot": false,
    "out": "",
@@ -1195,7 +1505,7 @@
     "model": 2.14,
     "espn": 2.41,
     "pace": 2.12,
-    "l15": 0.83
+    "l15": 0.74
    },
    "cons": 2.13,
    "dis": 0.13,
@@ -1204,8 +1514,8 @@
    "fp": 72.2,
    "f": [
     0.65,
-    0.83,
-    1.67
+    0.74,
+    1.38
    ],
    "hot": false,
    "out": "",
@@ -1213,7 +1523,7 @@
    "slot": "F",
    "g_this": 1,
    "g_next": 4,
-   "luck": "Sell-high risk: 20% sh, L15 -61% vs model",
+   "luck": "Sell-high risk: 20% sh",
    "light": 25
   },
   {
@@ -1297,22 +1607,22 @@
     "model": 2.11,
     "espn": 2.15,
     "pace": 1.72,
-    "l15": 1.84
+    "l15": 1.72
    },
-   "cons": 1.97,
+   "cons": 1.92,
    "dis": 0.22,
    "exp_game": 2.08,
    "gp": 33,
    "fp": 56.9,
    "f": [
     1.7,
-    1.84,
-    1.75
+    1.72,
+    1.58
    ],
    "hot": false,
    "out": "",
    "ros": 74.9,
-   "slot": "BE",
+   "slot": "F",
    "g_this": 1,
    "g_next": 3,
    "luck": "",
@@ -1365,7 +1675,7 @@
     "model": 2.27,
     "espn": 2.44,
     "pace": 2.3,
-    "l15": 2.07
+    "l15": 2.2
    },
    "cons": 2.28,
    "dis": 0.08,
@@ -1373,8 +1683,8 @@
    "gp": 34,
    "fp": 78.3,
    "f": [
-    1.53,
-    2.07,
+    2.15,
+    2.2,
     2.35
    ],
    "hot": false,
@@ -1399,19 +1709,19 @@
     "model": 1.87,
     "espn": 1.47,
     "pace": 2.18,
-    "l15": 1.7
+    "l15": 1.66
    },
-   "cons": 1.79,
+   "cons": 1.77,
    "dis": 0.4,
    "exp_game": 1.73,
    "gp": 34,
    "fp": 74.2,
    "f": [
     3.5,
-    1.7,
-    2.35
+    1.66,
+    2.2
    ],
-   "hot": true,
+   "hot": false,
    "out": "",
    "ros": 67.6,
    "slot": "F",
@@ -1433,7 +1743,7 @@
     "model": 1.99,
     "espn": 2.08,
     "pace": 1.98,
-    "l15": 2.18
+    "l15": 2.62
    },
    "cons": 2.04,
    "dis": 0.05,
@@ -1442,8 +1752,8 @@
    "fp": 73.2,
    "f": [
     3.1,
-    2.18,
-    2.3
+    2.62,
+    2.35
    ],
    "hot": false,
    "out": "",
@@ -1467,7 +1777,7 @@
     "model": 1.74,
     "espn": 1.57,
     "pace": 1.85,
-    "l15": 2.54
+    "l15": 2.88
    },
    "cons": 1.8,
    "dis": 0.16,
@@ -1475,9 +1785,9 @@
    "gp": 36,
    "fp": 66.7,
    "f": [
-    3.07,
-    2.54,
-    2.25
+    2.25,
+    2.88,
+    2.29
    ],
    "hot": true,
    "out": "",
@@ -1485,7 +1795,7 @@
    "slot": "BE",
    "g_this": 0,
    "g_next": 4,
-   "luck": "SELL HIGH: 19% sh, L15 +46% vs model",
+   "luck": "SELL HIGH: 19% sh, L15 +66% vs model",
    "light": 18
   },
   {
@@ -1501,7 +1811,7 @@
     "model": 1.88,
     "espn": 1.86,
     "pace": 2.11,
-    "l15": 0.9
+    "l15": 0.78
    },
    "cons": 1.87,
    "dis": 0.13,
@@ -1509,17 +1819,17 @@
    "gp": 38,
    "fp": 80.0,
    "f": [
-    1.47,
-    0.9,
-    1.77
+    2.15,
+    0.78,
+    1.61
    ],
    "hot": false,
    "out": "",
    "ros": 65.2,
-   "slot": "F",
+   "slot": "BE",
    "g_this": 1,
    "g_next": 3,
-   "luck": "Cold streak: L15 -52% vs model",
+   "luck": "Cold streak: L15 -58% vs model",
    "light": 17
   },
   {
@@ -1535,7 +1845,7 @@
     "model": 1.98,
     "espn": 1.79,
     "pace": 1.99,
-    "l15": 1.65
+    "l15": 1.68
    },
    "cons": 1.89,
    "dis": 0.11,
@@ -1543,14 +1853,14 @@
    "gp": 39,
    "fp": 77.8,
    "f": [
-    1.6,
-    1.65,
-    1.56
+    1.0,
+    1.68,
+    1.58
    ],
    "hot": false,
    "out": "",
    "ros": 64.3,
-   "slot": "UTIL",
+   "slot": "F",
    "g_this": 1,
    "g_next": 3,
    "luck": "",
@@ -1569,7 +1879,7 @@
     "model": 1.82,
     "espn": 2.04,
     "pace": 1.9,
-    "l15": 1.07
+    "l15": 1.37
    },
    "cons": 1.86,
    "dis": 0.12,
@@ -1578,13 +1888,13 @@
    "fp": 58.9,
    "f": [
     null,
-    1.07,
-    2.12
+    null,
+    1.94
    ],
    "hot": false,
    "out": "",
    "ros": 63.1,
-   "slot": "BE",
+   "slot": "UTIL",
    "g_this": 1,
    "g_next": 4,
    "luck": "",
@@ -1611,9 +1921,9 @@
    "gp": 37,
    "fp": 63.2,
    "f": [
-    2.27,
+    3.0,
     2.74,
-    1.84
+    1.83
    ],
    "hot": true,
    "out": "",
@@ -1637,17 +1947,17 @@
     "model": 1.71,
     "espn": 1.29,
     "pace": 2.11,
-    "l15": 1.53
+    "l15": 1.57
    },
-   "cons": 1.62,
+   "cons": 1.64,
    "dis": 0.5,
    "exp_game": 1.61,
    "gp": 37,
    "fp": 78.0,
    "f": [
-    1.63,
-    1.53,
-    1.93
+    0.95,
+    1.57,
+    1.83
    ],
    "hot": false,
    "out": "",
@@ -1681,7 +1991,7 @@
    "f": [
     0.57,
     0.77,
-    2.02
+    2.08
    ],
    "hot": true,
    "out": "",
@@ -1739,17 +2049,17 @@
     "model": 0.65,
     "espn": null,
     "pace": 2.11,
-    "l15": 1.31
+    "l15": 1.25
    },
-   "cons": 1.31,
-   "dis": 1.11,
+   "cons": 1.25,
+   "dis": 1.16,
    "exp_game": 0.62,
    "gp": 17,
    "fp": 35.8,
    "f": [
-    1.03,
-    1.31,
-    2.21
+    0.9,
+    1.25,
+    2.33
    ],
    "hot": true,
    "out": "",
@@ -1757,7 +2067,7 @@
    "slot": "D",
    "g_this": 1,
    "g_next": 3,
-   "luck": "Hot streak: L15 +102% vs model",
+   "luck": "Hot streak: L15 +92% vs model",
    "light": 17
   }
  ],
@@ -1820,7 +2130,7 @@
     "model": 1.59,
     "espn": null,
     "pace": 1.74,
-    "l15": 1.57
+    "l15": 1.12
    },
    "cons": 1.59,
    "dis": 0.1,
@@ -1829,8 +2139,8 @@
    "fp": 48.8,
    "f": [
     1.3,
-    1.57,
-    1.95
+    1.12,
+    1.68
    ],
    "hot": false,
    "out": "",
@@ -1920,7 +2230,7 @@
    "f": [
     0.25,
     1.08,
-    1.25
+    1.32
    ],
    "hot": false,
    "out": "",
@@ -1933,7 +2243,7 @@
    "g_next": 4,
    "po_games": 8,
    "own_chg": -0.0,
-   "luck": "Cold streak: L15 -40% vs model",
+   "luck": "",
    "status": "FREEAGENT",
    "light": 25,
    "alt_drops": [
@@ -1955,7 +2265,7 @@
     "model": 1.76,
     "espn": 1.72,
     "pace": 1.71,
-    "l15": 1.57
+    "l15": 1.66
    },
    "cons": 1.72,
    "dis": 0.03,
@@ -1964,8 +2274,8 @@
    "fp": 58.3,
    "f": [
     1.75,
-    1.57,
-    1.62
+    1.66,
+    1.54
    ],
    "hot": false,
    "out": "",
@@ -2045,7 +2355,7 @@
     "model": 1.51,
     "espn": 1.64,
     "pace": 1.48,
-    "l15": 1.03
+    "l15": 0.8
    },
    "cons": 1.5,
    "dis": 0.11,
@@ -2054,8 +2364,8 @@
    "fp": 50.3,
    "f": [
     1.45,
-    1.03,
-    1.11
+    0.8,
+    0.97
    ],
    "hot": false,
    "out": "",
@@ -2068,7 +2378,7 @@
    "g_next": 4,
    "po_games": 8,
    "own_chg": 0.0,
-   "luck": "Cold streak: L15 -32% vs model",
+   "luck": "",
    "status": "FREEAGENT",
    "light": 25,
    "alt_drops": [
@@ -2090,7 +2400,7 @@
     "model": 1.73,
     "espn": 1.6,
     "pace": 1.54,
-    "l15": 2.0
+    "l15": 2.24
    },
    "cons": 1.67,
    "dis": 0.12,
@@ -2098,8 +2408,8 @@
    "gp": 38,
    "fp": 58.4,
    "f": [
-    1.9,
-    2.0,
+    1.95,
+    2.24,
     1.87
    ],
    "hot": false,
@@ -2112,7 +2422,7 @@
    "g_this": 1,
    "g_next": 4,
    "po_games": 6,
-   "own_chg": 0.1,
+   "own_chg": 0.0,
    "luck": "",
    "status": "FREEAGENT",
    "light": 16,
@@ -2135,7 +2445,7 @@
     "model": 1.54,
     "espn": null,
     "pace": 1.33,
-    "l15": 0.74
+    "l15": 0.87
    },
    "cons": 1.33,
    "dis": 0.16,
@@ -2143,9 +2453,9 @@
    "gp": 35,
    "fp": 46.4,
    "f": [
-    0.93,
-    0.74,
-    1.03
+    0.85,
+    0.87,
+    0.9
    ],
    "hot": false,
    "out": "",
@@ -2158,7 +2468,7 @@
    "g_next": 3,
    "po_games": 7,
    "own_chg": 0.0,
-   "luck": "Cold streak: L15 -52% vs model",
+   "luck": "Cold streak: L15 -44% vs model",
    "status": "FREEAGENT",
    "light": 17,
    "alt_drops": [
@@ -2190,7 +2500,7 @@
    "f": [
     2.95,
     1.88,
-    1.36
+    1.28
    ],
    "hot": false,
    "out": "",
@@ -2278,7 +2588,7 @@
    "gp": 38,
    "fp": 60.8,
    "f": [
-    1.83,
+    1.85,
     1.32,
     1.97
    ],
@@ -2292,7 +2602,7 @@
    "g_this": 1,
    "g_next": 4,
    "po_games": 6,
-   "own_chg": 0.1,
+   "own_chg": 0.0,
    "luck": "",
    "status": "FREEAGENT",
    "light": 16,
@@ -2323,9 +2633,9 @@
    "gp": 39,
    "fp": 59.9,
    "f": [
-    1.37,
+    1.15,
     1.07,
-    0.93
+    0.96
    ],
    "hot": false,
    "out": "",
@@ -2360,7 +2670,7 @@
     "model": 1.89,
     "espn": 2.04,
     "pace": 1.69,
-    "l15": 1.35
+    "l15": 1.57
    },
    "cons": 1.79,
    "dis": 0.2,
@@ -2369,8 +2679,8 @@
    "fp": 57.3,
    "f": [
     null,
-    1.35,
-    1.55
+    null,
+    1.15
    ],
    "hot": false,
    "out": "return date unknown",
@@ -2382,7 +2692,7 @@
    "g_this": 1,
    "g_next": 4,
    "po_games": 7,
-   "own_chg": 0.0,
+   "own_chg": -0.0,
    "luck": "",
    "status": "FREEAGENT",
    "light": 17,
@@ -2405,16 +2715,16 @@
     "model": 1.38,
     "espn": 1.57,
     "pace": 1.84,
-    "l15": 1.7
+    "l15": 1.82
    },
-   "cons": 1.63,
-   "dis": 0.29,
+   "cons": 1.69,
+   "dis": 0.28,
    "exp_game": 1.36,
    "gp": 7,
    "fp": 12.9,
    "f": [
     1.9,
-    1.7,
+    1.82,
     1.84
    ],
    "hot": false,
@@ -2427,7 +2737,7 @@
    "g_this": 1,
    "g_next": 4,
    "po_games": 8,
-   "own_chg": 0.0,
+   "own_chg": 0.1,
    "luck": "",
    "status": "FREEAGENT",
    "light": 25,
@@ -2450,17 +2760,17 @@
     "model": 1.5,
     "espn": 1.27,
     "pace": 1.39,
-    "l15": 1.39
+    "l15": 1.47
    },
-   "cons": 1.39,
-   "dis": 0.17,
+   "cons": 1.43,
+   "dis": 0.16,
    "exp_game": 1.5,
    "gp": 37,
    "fp": 51.5,
    "f": [
-    0.73,
-    1.39,
-    1.23
+    1.0,
+    1.47,
+    1.24
    ],
    "hot": false,
    "out": "",
@@ -2503,7 +2813,7 @@
    "gp": 28,
    "fp": 48.8,
    "f": [
-    1.15,
+    null,
     1.4,
     null
    ],
@@ -2517,13 +2827,13 @@
    "g_this": 1,
    "g_next": 4,
    "po_games": 7,
-   "own_chg": 0.1,
+   "own_chg": 0.0,
    "luck": "",
    "status": "FREEAGENT",
    "light": 16,
    "alt_drops": [
     "Victor Olofsson (+34)",
-    "Connor Brown (+31)"
+    "Connor Brown (+32)"
    ],
    "waiver": ""
   },
@@ -2640,7 +2950,7 @@
    "f": [
     0.8,
     1.23,
-    1.35
+    1.38
    ],
    "hot": false,
    "out": "",
@@ -2675,7 +2985,7 @@
     "model": 1.64,
     "espn": null,
     "pace": 1.3,
-    "l15": 1.18
+    "l15": 0.7
    },
    "cons": 1.3,
    "dis": 0.26,
@@ -2683,9 +2993,9 @@
    "gp": 35,
    "fp": 45.5,
    "f": [
-    1.0,
-    1.18,
-    1.29
+    null,
+    null,
+    1.38
    ],
    "hot": false,
    "out": "",
@@ -2720,7 +3030,7 @@
     "model": 1.54,
     "espn": 1.58,
     "pace": 1.42,
-    "l15": 0.55
+    "l15": 0.66
    },
    "cons": 1.48,
    "dis": 0.11,
@@ -2729,8 +3039,8 @@
    "fp": 41.1,
    "f": [
     0.3,
-    0.55,
-    1.05
+    0.66,
+    1.12
    ],
    "hot": false,
    "out": "",
@@ -2743,7 +3053,7 @@
    "g_next": 4,
    "po_games": 8,
    "own_chg": 0.0,
-   "luck": "Sell-high risk: 19% sh, L15 -64% vs model",
+   "luck": "Sell-high risk: 19% sh",
    "status": "FREEAGENT",
    "light": 25,
    "alt_drops": [
@@ -2818,7 +3128,7 @@
    "gp": 14,
    "fp": 21.8,
    "f": [
-    1.47,
+    2.1,
     null,
     null
    ],
@@ -2897,60 +3207,255 @@
   "schedule": {
    "days": [
     {
-     "date": "Mon 21",
-     "past": true,
+     "date": "Mon 28",
+     "past": false,
+     "n": 14,
+     "light": true
+    },
+    {
+     "date": "Tue 29",
+     "past": false,
+     "n": 22,
+     "light": false
+    },
+    {
+     "date": "Wed 30",
+     "past": false,
      "n": 10,
      "light": true
     },
     {
-     "date": "Tue 22",
-     "past": true,
-     "n": 22,
+     "date": "Thu 31",
+     "past": false,
+     "n": 16,
+     "light": true
+    },
+    {
+     "date": "Fri 1",
+     "past": false,
+     "n": 10,
+     "light": true
+    },
+    {
+     "date": "Sat 2",
+     "past": false,
+     "n": 28,
      "light": false
     },
     {
-     "date": "Wed 23",
-     "past": true,
-     "n": 0,
-     "light": true
-    },
-    {
-     "date": "Thu 24",
-     "past": true,
-     "n": 0,
-     "light": true
-    },
-    {
-     "date": "Fri 25",
+     "date": "Sun 3",
      "past": false,
-     "n": 0,
-     "light": true
-    },
-    {
-     "date": "Sat 26",
-     "past": false,
-     "n": 22,
-     "light": false
-    },
-    {
-     "date": "Sun 27",
-     "past": false,
-     "n": 14,
+     "n": 10,
      "light": true
     }
    ],
    "teams": [
     {
+     "team": "CAR",
+     "games": 4,
+     "cells": [
+      "TB",
+      "@PIT",
+      "",
+      "@DET",
+      "",
+      "NSH",
+      ""
+     ]
+    },
+    {
      "team": "CBJ",
      "games": 4,
      "cells": [
-      "@PHI",
+      "",
+      "@MTL",
+      "",
+      "WSH",
+      "",
+      "BOS",
+      "@NYR"
+     ]
+    },
+    {
+     "team": "CGY",
+     "games": 4,
+     "cells": [
+      "",
+      "SJ",
+      "",
+      "WPG",
+      "",
+      "@WPG",
+      "@STL"
+     ]
+    },
+    {
+     "team": "DET",
+     "games": 4,
+     "cells": [
+      "@BUF",
+      "@NYR",
+      "",
+      "CAR",
+      "",
+      "EDM",
+      ""
+     ]
+    },
+    {
+     "team": "EDM",
+     "games": 4,
+     "cells": [
+      "@WSH",
+      "",
+      "@BOS",
+      "",
+      "",
+      "@DET",
+      "@PIT"
+     ]
+    },
+    {
+     "team": "FLA",
+     "games": 4,
+     "cells": [
+      "NSH",
+      "",
+      "BUF",
+      "",
+      "@NSH",
+      "MTL",
+      ""
+     ]
+    },
+    {
+     "team": "NSH",
+     "games": 4,
+     "cells": [
+      "@FLA",
+      "@TB",
+      "",
+      "",
+      "FLA",
+      "@CAR",
+      ""
+     ]
+    },
+    {
+     "team": "PIT",
+     "games": 4,
+     "cells": [
+      "",
+      "CAR",
+      "",
+      "@OTT",
+      "MIN",
+      "",
+      "EDM"
+     ]
+    },
+    {
+     "team": "SEA",
+     "games": 4,
+     "cells": [
+      "",
+      "PHI",
+      "@VAN",
+      "",
+      "",
+      "NYI",
+      "VAN"
+     ]
+    },
+    {
+     "team": "SJ",
+     "games": 4,
+     "cells": [
+      "@WPG",
+      "@CGY",
+      "",
+      "",
+      "PHI",
+      "TOR",
+      ""
+     ]
+    },
+    {
+     "team": "STL",
+     "games": 4,
+     "cells": [
+      "",
+      "@COL",
+      "",
+      "@VGK",
+      "",
+      "@MIN",
+      "CGY"
+     ]
+    },
+    {
+     "team": "TB",
+     "games": 4,
+     "cells": [
+      "@CAR",
+      "NSH",
+      "",
       "MTL",
       "",
+      "BUF",
+      ""
+     ]
+    },
+    {
+     "team": "VAN",
+     "games": 4,
+     "cells": [
+      "LA",
+      "",
+      "SEA",
       "",
       "",
-      "@WSH",
-      "EDM"
+      "@UTA",
+      "@SEA"
+     ]
+    },
+    {
+     "team": "VGK",
+     "games": 4,
+     "cells": [
+      "@MIN",
+      "@CHI",
+      "",
+      "STL",
+      "",
+      "COL",
+      ""
+     ]
+    },
+    {
+     "team": "WSH",
+     "games": 4,
+     "cells": [
+      "EDM",
+      "",
+      "@NYI",
+      "@CBJ",
+      "",
+      "OTT",
+      ""
+     ]
+    },
+    {
+     "team": "ANA",
+     "games": 3,
+     "cells": [
+      "",
+      "TOR",
+      "",
+      "",
+      "NJ",
+      "",
+      "PHI"
      ]
     },
     {
@@ -2958,12 +3463,90 @@
      "games": 3,
      "cells": [
       "",
-      "@NYI",
+      "",
+      "EDM",
+      "",
+      "@CHI",
+      "@CBJ",
+      ""
+     ]
+    },
+    {
+     "team": "BUF",
+     "games": 3,
+     "cells": [
+      "DET",
+      "",
+      "@FLA",
+      "",
+      "",
+      "@TB",
+      ""
+     ]
+    },
+    {
+     "team": "CHI",
+     "games": 3,
+     "cells": [
+      "",
+      "VGK",
+      "",
+      "",
+      "BOS",
+      "@DAL",
+      ""
+     ]
+    },
+    {
+     "team": "COL",
+     "games": 3,
+     "cells": [
+      "",
+      "STL",
+      "",
+      "@UTA",
+      "",
+      "@VGK",
+      ""
+     ]
+    },
+    {
+     "team": "DAL",
+     "games": 3,
+     "cells": [
+      "",
+      "@OTT",
+      "",
+      "NYR",
+      "",
+      "CHI",
+      ""
+     ]
+    },
+    {
+     "team": "LA",
+     "games": 3,
+     "cells": [
+      "@VAN",
+      "",
+      "TOR",
+      "",
+      "",
+      "NJ",
+      ""
+     ]
+    },
+    {
+     "team": "MIN",
+     "games": 3,
+     "cells": [
+      "VGK",
       "",
       "",
       "",
-      "NYI",
-      "@NJ"
+      "@PIT",
+      "STL",
+      ""
      ]
     },
     {
@@ -2971,12 +3554,12 @@
      "games": 3,
      "cells": [
       "",
-      "@CBJ",
+      "CBJ",
       "",
+      "@TB",
       "",
-      "",
-      "TOR",
-      "DAL"
+      "@FLA",
+      ""
      ]
     },
     {
@@ -2984,60 +3567,60 @@
      "games": 3,
      "cells": [
       "",
-      "@NYR",
+      "@UTA",
       "",
       "",
-      "",
-      "@BUF",
-      "BOS"
+      "@ANA",
+      "@LA",
+      ""
      ]
     },
     {
-     "team": "NYI",
+     "team": "NYR",
      "games": 3,
      "cells": [
       "",
-      "BOS",
+      "DET",
+      "",
+      "@DAL",
       "",
       "",
-      "",
-      "@BOS",
-      "OTT"
+      "CBJ"
      ]
     },
     {
-     "team": "STL",
+     "team": "OTT",
      "games": 3,
      "cells": [
-      "@FLA",
-      "@TB",
+      "",
+      "DAL",
+      "",
+      "PIT",
+      "",
+      "@WSH",
+      ""
+     ]
+    },
+    {
+     "team": "PHI",
+     "games": 3,
+     "cells": [
+      "",
+      "@SEA",
       "",
       "",
+      "@SJ",
       "",
-      "",
-      "NYR"
+      "@ANA"
      ]
     },
     {
      "team": "TOR",
      "games": 3,
      "cells": [
-      "WSH",
-      "@DET",
       "",
-      "",
-      "",
-      "@MTL",
-      ""
-     ]
-    },
-    {
-     "team": "VGK",
-     "games": 3,
-     "cells": [
-      "CAR",
       "@ANA",
-      "",
+      "@LA",
       "",
       "",
       "@SJ",
@@ -3045,320 +3628,47 @@
      ]
     },
     {
-     "team": "ANA",
-     "games": 2,
+     "team": "UTA",
+     "games": 3,
      "cells": [
-      "",
-      "VGK",
-      "",
-      "",
-      "",
-      "",
-      "COL"
-     ]
-    },
-    {
-     "team": "BUF",
-     "games": 2,
-     "cells": [
-      "",
-      "@PIT",
-      "",
-      "",
       "",
       "NJ",
-      ""
-     ]
-    },
-    {
-     "team": "CAR",
-     "games": 2,
-     "cells": [
-      "@VGK",
       "",
-      "",
-      "",
-      "",
-      "PIT",
-      ""
-     ]
-    },
-    {
-     "team": "CGY",
-     "games": 2,
-     "cells": [
-      "",
-      "@DAL",
-      "",
-      "",
+      "COL",
       "",
       "VAN",
       ""
      ]
     },
     {
-     "team": "DAL",
-     "games": 2,
-     "cells": [
-      "",
-      "CGY",
-      "",
-      "",
-      "",
-      "",
-      "@MTL"
-     ]
-    },
-    {
-     "team": "DET",
-     "games": 2,
-     "cells": [
-      "",
-      "TOR",
-      "",
-      "",
-      "",
-      "@NSH",
-      ""
-     ]
-    },
-    {
-     "team": "FLA",
-     "games": 2,
-     "cells": [
-      "STL",
-      "",
-      "",
-      "",
-      "",
-      "TB",
-      ""
-     ]
-    },
-    {
-     "team": "LA",
-     "games": 2,
-     "cells": [
-      "",
-      "@MIN",
-      "",
-      "",
-      "",
-      "UTA",
-      ""
-     ]
-    },
-    {
-     "team": "MIN",
-     "games": 2,
-     "cells": [
-      "",
-      "LA",
-      "",
-      "",
-      "",
-      "WPG",
-      ""
-     ]
-    },
-    {
-     "team": "NSH",
-     "games": 2,
-     "cells": [
-      "",
-      "WPG",
-      "",
-      "",
-      "",
-      "DET",
-      ""
-     ]
-    },
-    {
-     "team": "NYR",
-     "games": 2,
-     "cells": [
-      "",
-      "NJ",
-      "",
-      "",
-      "",
-      "",
-      "@STL"
-     ]
-    },
-    {
-     "team": "PHI",
-     "games": 2,
-     "cells": [
-      "CBJ",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "@CHI"
-     ]
-    },
-    {
-     "team": "PIT",
-     "games": 2,
-     "cells": [
-      "",
-      "BUF",
-      "",
-      "",
-      "",
-      "@CAR",
-      ""
-     ]
-    },
-    {
-     "team": "SJ",
-     "games": 2,
-     "cells": [
-      "",
-      "@SEA",
-      "",
-      "",
-      "",
-      "VGK",
-      ""
-     ]
-    },
-    {
-     "team": "TB",
-     "games": 2,
-     "cells": [
-      "",
-      "STL",
-      "",
-      "",
-      "",
-      "@FLA",
-      ""
-     ]
-    },
-    {
-     "team": "UTA",
-     "games": 2,
-     "cells": [
-      "@VAN",
-      "",
-      "",
-      "",
-      "",
-      "@LA",
-      ""
-     ]
-    },
-    {
-     "team": "VAN",
-     "games": 2,
-     "cells": [
-      "UTA",
-      "",
-      "",
-      "",
-      "",
-      "@CGY",
-      ""
-     ]
-    },
-    {
      "team": "WPG",
-     "games": 2,
+     "games": 3,
      "cells": [
-      "",
-      "@NSH",
-      "",
-      "",
-      "",
-      "@MIN",
-      ""
-     ]
-    },
-    {
-     "team": "WSH",
-     "games": 2,
-     "cells": [
-      "@TOR",
-      "",
-      "",
-      "",
-      "",
-      "CBJ",
-      ""
-     ]
-    },
-    {
-     "team": "CHI",
-     "games": 1,
-     "cells": [
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "PHI"
-     ]
-    },
-    {
-     "team": "COL",
-     "games": 1,
-     "cells": [
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "@ANA"
-     ]
-    },
-    {
-     "team": "EDM",
-     "games": 1,
-     "cells": [
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "@CBJ"
-     ]
-    },
-    {
-     "team": "OTT",
-     "games": 1,
-     "cells": [
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "@NYI"
-     ]
-    },
-    {
-     "team": "SEA",
-     "games": 1,
-     "cells": [
-      "",
       "SJ",
       "",
       "",
+      "@CGY",
+      "",
+      "CGY",
+      ""
+     ]
+    },
+    {
+     "team": "NYI",
+     "games": 2,
+     "cells": [
       "",
       "",
+      "WSH",
+      "",
+      "",
+      "@SEA",
       ""
      ]
     }
    ]
   },
-  "week_label": "this week",
+  "week_label": "next week",
   "games": [
    {
     "team": "CBJ",
@@ -3535,25 +3845,249 @@
      "model": 3.84,
      "espn": 4.02,
      "pace": 2.96,
-     "l15": 3.04
+     "l15": 2.4
     },
-    "cons": 3.44,
+    "cons": 3.4,
     "dis": 0.31,
     "exp_game": 2.58,
     "gp": 19,
     "fp": 56.2,
     "f": [
      3.9,
-     3.04,
+     2.4,
      4.23
     ],
     "hot": false,
     "out": "",
-    "exp": 5.2,
-    "games": 2,
+    "exp": 10.3,
+    "games": 4,
+    "opps": [
+     "MTL",
+     "WSH",
+     "BOS",
+     "NYR"
+    ],
+    "status": "FREEAGENT"
+   },
+   {
+    "id": 4587952,
+    "name": "Dustin Wolf",
+    "pos": "G",
+    "group": "G",
+    "team": "CGY",
+    "injury": "",
+    "rate": 3.33,
+    "src": {
+     "sheet": 3.99,
+     "model": 3.33,
+     "espn": 3.48,
+     "pace": 2.58,
+     "l15": 2.25
+    },
+    "cons": 2.96,
+    "dis": 0.3,
+    "exp_game": 2.23,
+    "gp": 23,
+    "fp": 59.4,
+    "f": [
+     1.7,
+     2.25,
+     2.33
+    ],
+    "hot": false,
+    "out": "",
+    "exp": 8.9,
+    "games": 4,
+    "opps": [
+     "SJ",
+     "WPG",
+     "WPG",
+     "STL"
+    ],
+    "status": "FREEAGENT"
+   },
+   {
+    "id": 2590824,
+    "name": "John Gibson",
+    "pos": "G",
+    "group": "G",
+    "team": "DET",
+    "injury": "",
+    "rate": 3.08,
+    "src": {
+     "sheet": 4.19,
+     "model": 3.08,
+     "espn": 3.93,
+     "pace": 1.56,
+     "l15": null
+    },
+    "cons": 3.08,
+    "dis": 0.77,
+    "exp_game": 2.06,
+    "gp": 19,
+    "fp": 29.7,
+    "f": [
+     null,
+     null,
+     null
+    ],
+    "hot": false,
+    "out": "",
+    "exp": 8.3,
+    "games": 4,
+    "opps": [
+     "BUF",
+     "NYR",
+     "CAR",
+     "EDM"
+    ],
+    "status": "FREEAGENT"
+   },
+   {
+    "id": 4576894,
+    "name": "Arturs Silovs",
+    "pos": "G",
+    "group": "G",
+    "team": "PIT",
+    "injury": "",
+    "rate": 3.39,
+    "src": {
+     "sheet": 3.65,
+     "model": 3.39,
+     "espn": 3.56,
+     "pace": 3.07,
+     "l15": null
+    },
+    "cons": 3.39,
+    "dis": 0.14,
+    "exp_game": 1.86,
+    "gp": 21,
+    "fp": 64.5,
+    "f": [
+     null,
+     null,
+     3.97
+    ],
+    "hot": false,
+    "out": "",
+    "exp": 7.4,
+    "games": 4,
+    "opps": [
+     "CAR",
+     "OTT",
+     "MIN",
+     "EDM"
+    ],
+    "status": "FREEAGENT"
+   },
+   {
+    "id": 3042020,
+    "name": "Tristan Jarry",
+    "pos": "G",
+    "group": "G",
+    "team": "EDM",
+    "injury": "",
+    "rate": 4.19,
+    "src": {
+     "sheet": 3.92,
+     "model": 4.19,
+     "espn": 3.84,
+     "pace": 4.7,
+     "l15": null
+    },
+    "cons": 4.19,
+    "dis": 0.21,
+    "exp_game": 1.79,
+    "gp": 14,
+    "fp": 65.8,
+    "f": [
+     null,
+     null,
+     null
+    ],
+    "hot": false,
+    "out": "",
+    "exp": 7.2,
+    "games": 4,
     "opps": [
      "WSH",
-     "EDM"
+     "BOS",
+     "DET",
+     "PIT"
+    ],
+    "status": "FREEAGENT"
+   },
+   {
+    "id": 3942073,
+    "name": "Joey Daccord",
+    "pos": "G",
+    "group": "G",
+    "team": "SEA",
+    "injury": "",
+    "rate": 3.18,
+    "src": {
+     "sheet": 3.9,
+     "model": 3.18,
+     "espn": 3.8,
+     "pace": 2.2,
+     "l15": null
+    },
+    "cons": 3.18,
+    "dis": 0.5,
+    "exp_game": 1.74,
+    "gp": 19,
+    "fp": 41.8,
+    "f": [
+     null,
+     null,
+     1.6
+    ],
+    "hot": false,
+    "out": "",
+    "exp": 7.0,
+    "games": 4,
+    "opps": [
+     "PHI",
+     "VAN",
+     "NYI",
+     "VAN"
+    ],
+    "status": "FREEAGENT"
+   },
+   {
+    "id": 3939714,
+    "name": "Adin Hill",
+    "pos": "G",
+    "group": "G",
+    "team": "VGK",
+    "injury": "",
+    "rate": 3.97,
+    "src": {
+     "sheet": 3.94,
+     "model": 3.97,
+     "espn": 3.08,
+     "pace": 3.99,
+     "l15": 3.2
+    },
+    "cons": 3.58,
+    "dis": 0.25,
+    "exp_game": 1.69,
+    "gp": 19,
+    "fp": 75.9,
+    "f": [
+     null,
+     null,
+     4.8
+    ],
+    "hot": false,
+    "out": "",
+    "exp": 6.8,
+    "games": 4,
+    "opps": [
+     "MIN",
+     "CHI",
+     "STL",
+     "COL"
     ],
     "status": "FREEAGENT"
    },
@@ -3584,218 +4118,12 @@
     ],
     "hot": false,
     "out": "",
-    "exp": 4.4,
-    "games": 2,
+    "exp": 6.6,
+    "games": 3,
     "opps": [
-     "TOR",
-     "DAL"
-    ],
-    "status": "FREEAGENT"
-   },
-   {
-    "id": 5111,
-    "name": "Jake Allen",
-    "pos": "G",
-    "group": "G",
-    "team": "NJ",
-    "injury": "",
-    "rate": 3.9,
-    "src": {
-     "sheet": 4.16,
-     "model": 3.9,
-     "espn": 4.04,
-     "pace": 3.43,
-     "l15": null
-    },
-    "cons": 3.9,
-    "dis": 0.16,
-    "exp_game": 2.14,
-    "gp": 14,
-    "fp": 48.0,
-    "f": [
-     null,
-     null,
-     null
-    ],
-    "hot": false,
-    "out": "",
-    "exp": 4.3,
-    "games": 2,
-    "opps": [
-     "BUF",
-     "BOS"
-    ],
-    "status": "FREEAGENT"
-   },
-   {
-    "id": 4392765,
-    "name": "Michael DiPietro",
-    "pos": "G",
-    "group": "G",
-    "team": "BOS",
-    "injury": "",
-    "rate": 4.11,
-    "src": {
-     "sheet": 3.9,
-     "model": 4.11,
-     "espn": null,
-     "pace": 4.57,
-     "l15": 4.05
-    },
-    "cons": 4.11,
-    "dis": 0.11,
-    "exp_game": 1.25,
-    "gp": 12,
-    "fp": 54.8,
-    "f": [
-     null,
-     4.05,
-     null
-    ],
-    "hot": false,
-    "out": "",
-    "exp": 2.5,
-    "games": 2,
-    "opps": [
-     "NYI",
-     "NJ"
-    ],
-    "status": "FREEAGENT"
-   },
-   {
-    "id": 4587952,
-    "name": "Dustin Wolf",
-    "pos": "G",
-    "group": "G",
-    "team": "CGY",
-    "injury": "",
-    "rate": 3.33,
-    "src": {
-     "sheet": 3.99,
-     "model": 3.33,
-     "espn": 3.48,
-     "pace": 2.58,
-     "l15": 3.56
-    },
-    "cons": 3.41,
-    "dis": 0.26,
-    "exp_game": 2.23,
-    "gp": 23,
-    "fp": 59.4,
-    "f": [
-     1.7,
-     3.56,
-     2.62
-    ],
-    "hot": false,
-    "out": "",
-    "exp": 2.2,
-    "games": 1,
-    "opps": [
-     "VAN"
-    ],
-    "status": "FREEAGENT"
-   },
-   {
-    "id": 5734,
-    "name": "Cam Talbot",
-    "pos": "G",
-    "group": "G",
-    "team": "CBJ",
-    "injury": "",
-    "rate": 3.47,
-    "src": {
-     "sheet": null,
-     "model": 3.47,
-     "espn": 3.39,
-     "pace": 3.58,
-     "l15": 1.5
-    },
-    "cons": 3.43,
-    "dis": 0.06,
-    "exp_game": 1.1,
-    "gp": 20,
-    "fp": 71.7,
-    "f": [
-     null,
-     1.5,
-     2.84
-    ],
-    "hot": false,
-    "out": "",
-    "exp": 2.2,
-    "games": 2,
-    "opps": [
-     "WSH",
-     "EDM"
-    ],
-    "status": "FREEAGENT"
-   },
-   {
-    "id": 4233889,
-    "name": "Ukko-Pekka Luukkonen",
-    "pos": "G",
-    "group": "G",
-    "team": "BUF",
-    "injury": "DAY_TO_DAY",
-    "rate": 3.82,
-    "src": {
-     "sheet": 3.96,
-     "model": 3.82,
-     "espn": 4.29,
-     "pace": 3.64,
-     "l15": 5.6
-    },
-    "cons": 4.05,
-    "dis": 0.16,
-    "exp_game": 2.1,
-    "gp": 21,
-    "fp": 76.5,
-    "f": [
-     null,
-     null,
-     4.89
-    ],
-    "hot": false,
-    "out": "",
-    "exp": 2.1,
-    "games": 1,
-    "opps": [
-     "NJ"
-    ],
-    "status": "FREEAGENT"
-   },
-   {
-    "id": 5571,
-    "name": "Sergei Bobrovsky",
-    "pos": "G",
-    "group": "G",
-    "team": "TOR",
-    "injury": "",
-    "rate": 3.3,
-    "src": {
-     "sheet": 4.15,
-     "model": 3.3,
-     "espn": 3.42,
-     "pace": 2.21,
-     "l15": 2.13
-    },
-    "cons": 2.75,
-    "dis": 0.44,
-    "exp_game": 2.1,
-    "gp": 20,
-    "fp": 44.1,
-    "f": [
-     2.2,
-     null,
-     2.42
-    ],
-    "hot": false,
-    "out": "",
-    "exp": 2.1,
-    "games": 1,
-    "opps": [
-     "MTL"
+     "CBJ",
+     "TB",
+     "FLA"
     ],
     "status": "FREEAGENT"
    }
@@ -3803,16 +4131,8 @@
   "adds_used": 1,
   "adds_limit": 6,
   "this": {
-   "label": "Matchup 13 (Dec 25-Dec 27)",
+   "label": "Matchup 13 (Dec 26-Dec 27)",
    "open": [
-    {
-     "period": 88,
-     "date": "Fri Dec 25",
-     "G": 0,
-     "skater": 0,
-     "starts": 0,
-     "nhl": false
-    },
     {
      "period": 89,
      "date": "Sat Dec 26",
@@ -3848,7 +4168,7 @@
      "add_pos": "D",
      "add_team": "CBJ",
      "drop": "Stian Solberg",
-     "gain": 2.4,
+     "gain": 2.5,
      "days": [
       "Sat 26",
       "Sun 27"
@@ -3961,7 +4281,7 @@
      "add_pos": "D",
      "add_team": "VGK",
      "drop": "Connor Brown",
-     "gain": 4.5,
+     "gain": 4.8,
      "days": [
       "Mon 28",
       "Tue 29",
@@ -3989,7 +4309,7 @@
      "add_pos": "F",
      "add_team": "PIT",
      "drop": "Victor Olofsson",
-     "gain": 2.7,
+     "gain": 3.1,
      "days": [
       "Tue 29",
       "Thu 31",
@@ -4740,64 +5060,64 @@
     182
    ],
    "mine": {
-    "VAN": [
-     "Pettersson"
-    ],
-    "PIT": [
-     "Malkin"
-    ],
     "STL": [
      "Thomas"
     ],
-    "ANA": [
-     "Gauthier",
-     "Granlund",
-     "Solberg"
-    ],
-    "DET": [
-     "Faulk",
-     "Seider"
-    ],
-    "LA": [
-     "Clarke"
-    ],
-    "UTA": [
-     "Guenther"
-    ],
-    "VGK": [
-     "Olofsson",
-     "Stone"
-    ],
-    "MIN": [
-     "Ek"
-    ],
-    "EDM": [
-     "Bouchard"
-    ],
-    "COL": [
-     "Blackwood"
-    ],
-    "BOS": [
-     "Swayman"
-    ],
-    "BUF": [
-     "Quinn"
-    ],
-    "SJ": [
-     "Celebrini"
+    "VAN": [
+     "Pettersson"
     ],
     "WSH": [
      "Chychrun",
      "Leonard",
      "Tuch"
     ],
+    "MIN": [
+     "Ek"
+    ],
+    "UTA": [
+     "Guenther"
+    ],
+    "LA": [
+     "Clarke"
+    ],
+    "ANA": [
+     "Gauthier",
+     "Granlund",
+     "Solberg"
+    ],
+    "EDM": [
+     "Bouchard"
+    ],
+    "DET": [
+     "Faulk",
+     "Seider"
+    ],
     "NJ": [
      "Brown",
      "Hellebuyck",
      "Hughes"
     ],
+    "PIT": [
+     "Malkin"
+    ],
+    "BOS": [
+     "Swayman"
+    ],
+    "VGK": [
+     "Olofsson",
+     "Stone"
+    ],
+    "COL": [
+     "Blackwood"
+    ],
+    "SJ": [
+     "Celebrini"
+    ],
     "SEA": [
      "Beniers"
+    ],
+    "BUF": [
+     "Quinn"
     ]
    },
    "my_playing": [
@@ -5096,7 +5416,7 @@
      148.8
     ],
     "total": 286.2,
-    "odds": 0.963
+    "odds": 0.964
    },
    {
     "name": "PuttinOnTheFoil",
@@ -5142,10 +5462,10 @@
     "name": "McDISHHH",
     "me": false,
     "weeks": [
-     128.5,
-     137.9
+     125.2,
+     134.7
     ],
-    "total": 266.4,
+    "total": 259.9,
     "odds": 0.234
    },
    {
@@ -5455,16 +5775,16 @@
       "model": 3.34,
       "espn": 3.19,
       "pace": 3.81,
-      "l15": 4.08
+      "l15": 3.56
      },
-     "cons": 3.58,
+     "cons": 3.45,
      "dis": 0.18,
      "exp_game": 3.3,
      "gp": 39,
      "fp": 148.7,
      "f": [
       3.8,
-      4.08,
+      3.56,
       3.73
      ],
      "hot": false,
@@ -5495,12 +5815,12 @@
      "f": [
       null,
       2.27,
-      2.85
+      2.94
      ],
      "hot": false,
      "out": "return date unknown",
      "ros": 89.4,
-     "slot": "F"
+     "slot": "UTIL"
     },
     {
      "id": 4565234,
@@ -5525,7 +5845,7 @@
      "f": [
       null,
       null,
-      2.43
+      1.53
      ],
      "hot": false,
      "out": "",
@@ -5545,7 +5865,7 @@
       "model": 2.42,
       "espn": 2.42,
       "pace": 2.44,
-      "l15": 2.93
+      "l15": 2.86
      },
      "cons": 2.43,
      "dis": 0.01,
@@ -5553,9 +5873,9 @@
      "gp": 32,
      "fp": 78.1,
      "f": [
-      2.93,
-      2.93,
-      2.58
+      2.4,
+      2.86,
+      2.78
      ],
      "hot": false,
      "out": "",
@@ -5575,17 +5895,17 @@
       "model": 2.32,
       "espn": 2.19,
       "pace": 2.58,
-      "l15": 2.36
+      "l15": 2.7
      },
-     "cons": 2.34,
-     "dis": 0.17,
+     "cons": 2.45,
+     "dis": 0.16,
      "exp_game": 2.32,
      "gp": 38,
      "fp": 98.0,
      "f": [
-      2.85,
-      2.36,
-      2.28
+      null,
+      2.7,
+      2.46
      ],
      "hot": false,
      "out": "",
@@ -5605,16 +5925,16 @@
       "model": 2.46,
       "espn": 2.25,
       "pace": 2.45,
-      "l15": 2.13
+      "l15": 2.44
      },
-     "cons": 2.35,
+     "cons": 2.45,
      "dis": 0.09,
      "exp_game": 2.43,
      "gp": 33,
      "fp": 81.0,
      "f": [
-      3.07,
-      2.13,
+      3.3,
+      2.44,
       1.79
      ],
      "hot": false,
@@ -5635,7 +5955,7 @@
       "model": 2.21,
       "espn": 2.09,
       "pace": 2.38,
-      "l15": 2.65
+      "l15": 3.06
      },
      "cons": 2.3,
      "dis": 0.13,
@@ -5643,8 +5963,8 @@
      "gp": 36,
      "fp": 85.8,
      "f": [
-      3.87,
-      2.65,
+      3.6,
+      3.06,
       2.7
      ],
      "hot": false,
@@ -5673,14 +5993,14 @@
      "gp": 37,
      "fp": 83.0,
      "f": [
-      1.13,
+      1.35,
       1.86,
-      1.79
+      1.84
      ],
      "hot": false,
      "out": "",
      "ros": 80.2,
-     "slot": "D"
+     "slot": "BE"
     },
     {
      "id": 4697386,
@@ -5695,7 +6015,7 @@
       "model": 2.08,
       "espn": 2.34,
       "pace": 1.84,
-      "l15": 1.46
+      "l15": 1.5
      },
      "cons": 1.96,
      "dis": 0.25,
@@ -5703,14 +6023,14 @@
      "gp": 30,
      "fp": 55.3,
      "f": [
-      1.45,
-      1.46,
-      1.62
+      null,
+      1.5,
+      1.55
      ],
      "hot": false,
      "out": "",
      "ros": 76.0,
-     "slot": "D"
+     "slot": "BE"
     },
     {
      "id": 4063433,
@@ -5733,9 +6053,9 @@
      "gp": 37,
      "fp": 70.7,
      "f": [
-      1.9,
+      2.85,
       2.71,
-      1.84
+      1.96
      ],
      "hot": true,
      "out": "",
@@ -5763,9 +6083,9 @@
      "gp": 37,
      "fp": 73.4,
      "f": [
-      2.0,
+      2.85,
       2.6,
-      1.93
+      1.86
      ],
      "hot": true,
      "out": "",
@@ -5785,22 +6105,22 @@
       "model": 1.93,
       "espn": 2.32,
       "pace": 1.53,
-      "l15": 1.77
+      "l15": 2.08
      },
-     "cons": 1.85,
-     "dis": 0.43,
+     "cons": 2.01,
+     "dis": 0.39,
      "exp_game": 1.91,
      "gp": 37,
      "fp": 56.6,
      "f": [
-      0.6,
-      1.77,
-      1.76
+      null,
+      2.08,
+      1.84
      ],
      "hot": false,
      "out": "",
      "ros": 70.6,
-     "slot": "UTIL"
+     "slot": "F"
     },
     {
      "id": 5798,
@@ -5823,14 +6143,14 @@
      "gp": 36,
      "fp": 71.3,
      "f": [
-      1.85,
+      null,
       1.52,
-      2.38
+      2.29
      ],
-     "hot": true,
+     "hot": false,
      "out": "",
      "ros": 69.8,
-     "slot": "F"
+     "slot": "BE"
     },
     {
      "id": 4063607,
@@ -5845,7 +6165,7 @@
       "model": 1.83,
       "espn": 1.73,
       "pace": 1.91,
-      "l15": 0.88
+      "l15": 0.68
      },
      "cons": 1.78,
      "dis": 0.1,
@@ -5854,13 +6174,13 @@
      "fp": 74.6,
      "f": [
       0.75,
-      0.88,
-      1.7
+      0.68,
+      1.77
      ],
      "hot": false,
      "out": "",
      "ros": 65.2,
-     "slot": "D"
+     "slot": "UTIL"
     },
     {
      "id": 5164,
@@ -5875,7 +6195,7 @@
       "model": 1.75,
       "espn": 1.87,
       "pace": 1.8,
-      "l15": 2.45
+      "l15": 2.9
      },
      "cons": 1.83,
      "dis": 0.06,
@@ -5883,11 +6203,11 @@
      "gp": 37,
      "fp": 66.5,
      "f": [
-      3.7,
-      2.45,
-      1.99
+      null,
+      2.9,
+      2.01
      ],
-     "hot": true,
+     "hot": false,
      "out": "",
      "ros": 64.8,
      "slot": "D"
@@ -5905,22 +6225,22 @@
       "model": 1.76,
       "espn": 1.8,
       "pace": 1.45,
-      "l15": 1.54
+      "l15": 1.55
      },
-     "cons": 1.65,
+     "cons": 1.66,
      "dis": 0.22,
      "exp_game": 1.65,
      "gp": 19,
      "fp": 27.5,
      "f": [
-      1.83,
-      1.54,
-      1.4
+      1.7,
+      1.55,
+      1.48
      ],
      "hot": false,
      "out": "",
      "ros": 62.9,
-     "slot": "BE"
+     "slot": "F"
     },
     {
      "id": 3042050,
@@ -5943,14 +6263,14 @@
      "gp": 36,
      "fp": 84.1,
      "f": [
-      1.25,
+      null,
       1.48,
-      2.25
+      2.12
      ],
-     "hot": true,
+     "hot": false,
      "out": "",
      "ros": 62.7,
-     "slot": "F"
+     "slot": "BE"
     },
     {
      "id": 4268771,
@@ -5975,7 +6295,7 @@
      "f": [
       0.43,
       0.38,
-      0.57
+      0.5
      ],
      "hot": false,
      "out": "return date unknown",
@@ -6048,14 +6368,14 @@
      "pos": "RW",
      "group": "F",
      "team": "WPG",
-     "injury": "",
+     "injury": "INJURY_RESERVE",
      "rate": 1.65,
      "src": {
       "sheet": 1.75,
       "model": 1.65,
       "espn": 1.83,
       "pace": 1.51,
-      "l15": 0.98
+      "l15": 1.16
      },
      "cons": 1.58,
      "dis": 0.2,
@@ -6064,13 +6384,13 @@
      "fp": 58.8,
      "f": [
       1.67,
-      0.98,
-      1.24
+      1.16,
+      1.33
      ],
      "hot": false,
-     "out": "",
+     "out": "return date unknown",
      "ros": 57.2,
-     "slot": "UTIL"
+     "slot": "F"
     },
     {
      "id": 4915850,
@@ -6093,14 +6413,14 @@
      "gp": 17,
      "fp": 24.3,
      "f": [
-      0.7,
+      null,
       0.93,
-      1.01
+      0.98
      ],
      "hot": false,
      "out": "",
      "ros": 54.8,
-     "slot": "BE"
+     "slot": "D"
     },
     {
      "id": 2976833,
@@ -6130,7 +6450,7 @@
      "hot": false,
      "out": "",
      "ros": 50.4,
-     "slot": "BE"
+     "slot": "D"
     },
     {
      "id": 5157,
@@ -6145,7 +6465,7 @@
       "model": 1.33,
       "espn": 2.22,
       "pace": 1.01,
-      "l15": 0.76
+      "l15": 0.81
      },
      "cons": 1.17,
      "dis": 1.04,
@@ -6154,13 +6474,13 @@
      "fp": 32.2,
      "f": [
       1.63,
-      0.76,
+      0.81,
       0.64
      ],
      "hot": false,
      "out": "",
      "ros": 45.2,
-     "slot": "BE"
+     "slot": "D"
     }
    ]
   },
@@ -6216,12 +6536,12 @@
      "f": [
       3.7,
       2.75,
-      4.06
+      4.09
      ],
      "hot": false,
      "out": "",
      "ros": 117.4,
-     "slot": "G"
+     "slot": "BE"
     },
     {
      "id": 5452,
@@ -6236,17 +6556,17 @@
       "model": 4.18,
       "espn": 3.64,
       "pace": 4.35,
-      "l15": 5.26
+      "l15": 3.83
      },
-     "cons": 4.26,
-     "dis": 0.17,
+     "cons": 4.0,
+     "dis": 0.18,
      "exp_game": 2.65,
      "gp": 23,
      "fp": 100.0,
      "f": [
       3.2,
-      5.26,
-      5.35
+      3.83,
+      5.39
      ],
      "hot": false,
      "out": "",
@@ -6266,9 +6586,9 @@
       "model": 2.79,
       "espn": 2.54,
       "pace": 2.91,
-      "l15": 3.1
+      "l15": null
      },
-     "cons": 2.85,
+     "cons": 2.79,
      "dis": 0.13,
      "exp_game": 2.62,
      "gp": 36,
@@ -6276,7 +6596,7 @@
      "f": [
       3.5,
       null,
-      1.55
+      1.57
      ],
      "hot": false,
      "out": "",
@@ -6306,7 +6626,7 @@
      "f": [
       1.37,
       1.35,
-      1.04
+      0.93
      ],
      "hot": false,
      "out": "",
@@ -6356,17 +6676,17 @@
       "model": 2.28,
       "espn": 2.44,
       "pace": 2.2,
-      "l15": 2.35
+      "l15": 2.68
      },
-     "cons": 2.32,
-     "dis": 0.11,
+     "cons": 2.36,
+     "dis": 0.1,
      "exp_game": 2.23,
      "gp": 37,
      "fp": 81.3,
      "f": [
       3.25,
-      2.35,
-      2.04
+      2.68,
+      2.11
      ],
      "hot": false,
      "out": "",
@@ -6386,17 +6706,17 @@
       "model": 2.33,
       "espn": 1.9,
       "pace": 2.52,
-      "l15": 2.12
+      "l15": 1.58
      },
-     "cons": 2.22,
-     "dis": 0.28,
+     "cons": 2.12,
+     "dis": 0.29,
      "exp_game": 2.22,
      "gp": 34,
      "fp": 85.7,
      "f": [
       null,
-      2.12,
-      2.21
+      1.58,
+      2.05
      ],
      "hot": false,
      "out": "",
@@ -6431,7 +6751,7 @@
      "hot": false,
      "out": "",
      "ros": 77.6,
-     "slot": "BE"
+     "slot": "G"
     },
     {
      "id": 4697725,
@@ -6491,7 +6811,7 @@
      "hot": false,
      "out": "",
      "ros": 73.1,
-     "slot": "BE"
+     "slot": "UTIL"
     },
     {
      "id": 4915349,
@@ -6506,7 +6826,7 @@
       "model": 2.02,
       "espn": 2.17,
       "pace": 1.92,
-      "l15": 3.12
+      "l15": 2.74
      },
      "cons": 2.1,
      "dis": 0.12,
@@ -6514,9 +6834,9 @@
      "gp": 38,
      "fp": 72.9,
      "f": [
-      1.9,
-      3.12,
-      2.58
+      1.1,
+      2.74,
+      2.75
      ],
      "hot": true,
      "out": "",
@@ -6544,14 +6864,14 @@
      "gp": 38,
      "fp": 68.7,
      "f": [
-      1.1,
+      1.2,
       1.64,
-      1.97
+      2.07
      ],
      "hot": false,
      "out": "",
      "ros": 71.2,
-     "slot": "UTIL"
+     "slot": "BE"
     },
     {
      "id": 5149186,
@@ -6566,7 +6886,7 @@
       "model": 1.93,
       "espn": 1.21,
       "pace": 2.17,
-      "l15": 2.96
+      "l15": 3.22
      },
      "cons": 2.05,
      "dis": 0.47,
@@ -6574,9 +6894,9 @@
      "gp": 35,
      "fp": 76.1,
      "f": [
-      4.1,
-      2.96,
-      3.07
+      4.35,
+      3.22,
+      3.06
      ],
      "hot": true,
      "out": "",
@@ -6596,7 +6916,7 @@
       "model": 2.13,
       "espn": 2.33,
       "pace": 2.05,
-      "l15": 2.89
+      "l15": 2.81
      },
      "cons": 2.23,
      "dis": 0.13,
@@ -6605,8 +6925,8 @@
      "fp": 63.4,
      "f": [
       2.63,
-      2.89,
-      2.31
+      2.81,
+      2.48
      ],
      "hot": true,
      "out": "",
@@ -6626,16 +6946,16 @@
       "model": 1.96,
       "espn": null,
       "pace": 2.26,
-      "l15": 2.18
+      "l15": 1.66
      },
-     "cons": 2.18,
-     "dis": 0.14,
+     "cons": 1.96,
+     "dis": 0.15,
      "exp_game": 1.77,
      "gp": 34,
      "fp": 76.8,
      "f": [
       1.8,
-      2.18,
+      1.66,
       3.03
      ],
      "hot": true,
@@ -6664,9 +6984,9 @@
      "gp": 36,
      "fp": 74.0,
      "f": [
-      1.05,
+      null,
       2.25,
-      2.37
+      2.33
      ],
      "hot": true,
      "out": "",
@@ -6686,16 +7006,16 @@
       "model": 1.84,
       "espn": 2.22,
       "pace": 1.57,
-      "l15": 1.82
+      "l15": 2.06
      },
-     "cons": 1.83,
-     "dis": 0.36,
+     "cons": 1.95,
+     "dis": 0.33,
      "exp_game": 1.77,
      "gp": 18,
      "fp": 28.3,
      "f": [
-      1.35,
-      1.82,
+      null,
+      2.06,
       1.33
      ],
      "hot": false,
@@ -6716,17 +7036,17 @@
       "model": 1.65,
       "espn": 1.68,
       "pace": 1.82,
-      "l15": 1.93
+      "l15": 1.36
      },
-     "cons": 1.75,
+     "cons": 1.67,
      "dis": 0.1,
      "exp_game": 1.65,
      "gp": 36,
      "fp": 65.5,
      "f": [
       2.33,
-      1.93,
-      1.94
+      1.36,
+      1.97
      ],
      "hot": false,
      "out": "",
@@ -6754,9 +7074,9 @@
      "gp": 35,
      "fp": 70.0,
      "f": [
-      0.55,
+      null,
       1.88,
-      1.42
+      1.49
      ],
      "hot": false,
      "out": "",
@@ -6776,17 +7096,17 @@
       "model": 1.77,
       "espn": 1.33,
       "pace": 1.88,
-      "l15": 1.26
+      "l15": 1.43
      },
-     "cons": 1.55,
-     "dis": 0.35,
+     "cons": 1.6,
+     "dis": 0.34,
      "exp_game": 1.75,
      "gp": 39,
      "fp": 73.2,
      "f": [
       2.2,
-      1.26,
-      1.54
+      1.43,
+      1.53
      ],
      "hot": false,
      "out": "",
@@ -6806,7 +7126,7 @@
       "model": 1.77,
       "espn": 2.03,
       "pace": 1.69,
-      "l15": 1.24
+      "l15": 1.52
      },
      "cons": 1.73,
      "dis": 0.19,
@@ -6814,9 +7134,9 @@
      "gp": 34,
      "fp": 57.5,
      "f": [
-      1.65,
-      1.24,
-      1.26
+      null,
+      1.52,
+      1.29
      ],
      "hot": false,
      "out": "",
@@ -6844,9 +7164,9 @@
      "gp": 36,
      "fp": 60.0,
      "f": [
-      1.2,
+      null,
       1.23,
-      1.78
+      1.74
      ],
      "hot": false,
      "out": "",
@@ -6866,22 +7186,22 @@
       "model": 1.62,
       "espn": 2.07,
       "pace": 1.52,
-      "l15": 1.46
+      "l15": 1.7
      },
-     "cons": 1.57,
-     "dis": 0.35,
+     "cons": 1.66,
+     "dis": 0.33,
      "exp_game": 1.62,
      "gp": 37,
      "fp": 56.3,
      "f": [
-      0.6,
-      1.46,
+      null,
+      1.7,
       1.74
      ],
      "hot": false,
      "out": "",
      "ros": 59.9,
-     "slot": "BE"
+     "slot": "D"
     },
     {
      "id": 4697387,
@@ -6904,14 +7224,14 @@
      "gp": 39,
      "fp": 66.6,
      "f": [
-      2.0,
+      1.2,
       1.93,
-      1.53
+      1.65
      ],
      "hot": false,
      "out": "",
      "ros": 55.0,
-     "slot": "D"
+     "slot": "BE"
     }
    ]
   },
@@ -6957,17 +7277,17 @@
       "model": 4.54,
       "espn": 3.89,
       "pace": 4.67,
-      "l15": 3.76
+      "l15": 4.35
      },
-     "cons": 4.22,
-     "dis": 0.19,
+     "cons": 4.45,
+     "dis": 0.18,
      "exp_game": 3.05,
      "gp": 26,
      "fp": 121.5,
      "f": [
-      5.1,
-      3.76,
-      4.31
+      null,
+      4.35,
+      4.21
      ],
      "hot": false,
      "out": "",
@@ -6997,7 +7317,7 @@
      "f": [
       3.43,
       2.95,
-      2.09
+      2.05
      ],
      "hot": false,
      "out": "",
@@ -7017,7 +7337,7 @@
       "model": 3.84,
       "espn": 3.91,
       "pace": 3.52,
-      "l15": 5.02
+      "l15": 4.62
      },
      "cons": 3.87,
      "dis": 0.1,
@@ -7026,8 +7346,8 @@
      "fp": 95.1,
      "f": [
       0.35,
-      5.02,
-      4.9
+      4.62,
+      4.95
      ],
      "hot": false,
      "out": "",
@@ -7047,7 +7367,7 @@
       "model": 2.38,
       "espn": 2.1,
       "pace": 2.44,
-      "l15": 3.01
+      "l15": 3.27
      },
      "cons": 2.41,
      "dis": 0.14,
@@ -7055,9 +7375,9 @@
      "gp": 37,
      "fp": 90.1,
      "f": [
-      5.07,
-      3.01,
-      2.0
+      5.55,
+      3.27,
+      2.04
      ],
      "hot": true,
      "out": "",
@@ -7077,7 +7397,7 @@
       "model": 2.49,
       "espn": 2.4,
       "pace": 2.41,
-      "l15": 1.13
+      "l15": 1.32
      },
      "cons": 2.4,
      "dis": 0.04,
@@ -7085,8 +7405,8 @@
      "gp": 38,
      "fp": 91.5,
      "f": [
-      1.47,
-      1.13,
+      1.2,
+      1.32,
       2.12
      ],
      "hot": false,
@@ -7115,14 +7435,14 @@
      "gp": 32,
      "fp": 64.9,
      "f": [
-      0.5,
+      null,
       1.12,
-      1.78
+      1.36
      ],
      "hot": false,
      "out": "",
      "ros": 84.9,
-     "slot": "F"
+     "slot": "UTIL"
     },
     {
      "id": 4565262,
@@ -7137,22 +7457,22 @@
       "model": 2.26,
       "espn": 1.94,
       "pace": 2.4,
-      "l15": 2.27
+      "l15": 2.03
      },
-     "cons": 2.27,
-     "dis": 0.2,
+     "cons": 2.15,
+     "dis": 0.21,
      "exp_game": 2.26,
      "gp": 39,
      "fp": 93.5,
      "f": [
-      2.0,
-      2.27,
+      1.0,
+      2.03,
       2.2
      ],
      "hot": false,
      "out": "",
      "ros": 81.5,
-     "slot": "D"
+     "slot": "UTIL"
     },
     {
      "id": 5216858,
@@ -7167,16 +7487,16 @@
       "model": 2.21,
       "espn": 1.61,
       "pace": 2.38,
-      "l15": 2.16
+      "l15": 1.5
      },
-     "cons": 2.18,
-     "dis": 0.35,
+     "cons": 1.91,
+     "dis": 0.4,
      "exp_game": 2.21,
      "gp": 35,
      "fp": 83.2,
      "f": [
-      1.4,
-      2.16,
+      1.0,
+      1.5,
       2.23
      ],
      "hot": false,
@@ -7197,22 +7517,22 @@
       "model": 2.16,
       "espn": 2.21,
       "pace": 1.63,
-      "l15": 2.28
+      "l15": 1.98
      },
-     "cons": 2.18,
-     "dis": 0.27,
+     "cons": 2.07,
+     "dis": 0.28,
      "exp_game": 2.08,
      "gp": 15,
      "fp": 24.4,
      "f": [
       2.6,
-      2.28,
-      1.78
+      1.98,
+      1.7
      ],
      "hot": false,
      "out": "",
      "ros": 76.9,
-     "slot": "BE"
+     "slot": "F"
     },
     {
      "id": 4588165,
@@ -7257,7 +7577,7 @@
       "model": 2.07,
       "espn": 1.78,
       "pace": 2.42,
-      "l15": 2.85
+      "l15": 3.14
      },
      "cons": 2.25,
      "dis": 0.29,
@@ -7266,10 +7586,10 @@
      "fp": 89.7,
      "f": [
       3.6,
-      2.85,
-      2.4
+      3.14,
+      2.41
      ],
-     "hot": true,
+     "hot": false,
      "out": "",
      "ros": 70.1,
      "slot": "D"
@@ -7297,12 +7617,12 @@
      "f": [
       1.17,
       0.98,
-      1.59
+      1.71
      ],
      "hot": false,
      "out": "",
      "ros": 69.9,
-     "slot": "UTIL"
+     "slot": "BE"
     },
     {
      "id": 4874720,
@@ -7325,7 +7645,7 @@
      "gp": 7,
      "fp": 14.0,
      "f": [
-      2.2,
+      2.9,
       2.12,
       2.0
      ],
@@ -7357,7 +7677,7 @@
      "f": [
       2.9,
       2.62,
-      2.44
+      2.55
      ],
      "hot": true,
      "out": "",
@@ -7387,7 +7707,7 @@
      "f": [
       2.55,
       3.06,
-      1.92
+      2.07
      ],
      "hot": false,
      "out": "",
@@ -7417,7 +7737,7 @@
      "f": [
       null,
       3.05,
-      2.49
+      2.64
      ],
      "hot": true,
      "out": "",
@@ -7437,7 +7757,7 @@
       "model": 1.73,
       "espn": 1.94,
       "pace": 1.39,
-      "l15": 1.08
+      "l15": 1.2
      },
      "cons": 1.56,
      "dis": 0.35,
@@ -7445,14 +7765,14 @@
      "gp": 18,
      "fp": 25.0,
      "f": [
-      1.33,
-      1.08,
-      1.31
+      1.1,
+      1.2,
+      1.36
      ],
      "hot": false,
      "out": "",
      "ros": 60.4,
-     "slot": "BE"
+     "slot": "D"
     },
     {
      "id": 4697392,
@@ -7467,7 +7787,7 @@
       "model": 1.7,
       "espn": 1.32,
       "pace": 1.76,
-      "l15": 1.08
+      "l15": 1.02
      },
      "cons": 1.51,
      "dis": 0.29,
@@ -7476,8 +7796,8 @@
      "fp": 68.7,
      "f": [
       1.33,
-      1.08,
-      1.41
+      1.02,
+      1.52
      ],
      "hot": false,
      "out": "",
@@ -7497,7 +7817,7 @@
       "model": 1.64,
       "espn": 1.39,
       "pace": 2.01,
-      "l15": 0.85
+      "l15": 0.9
      },
      "cons": 1.52,
      "dis": 0.4,
@@ -7506,13 +7826,13 @@
      "fp": 78.3,
      "f": [
       0.6,
-      0.85,
+      0.9,
       1.51
      ],
      "hot": false,
      "out": "",
      "ros": 56.3,
-     "slot": "F"
+     "slot": "BE"
     },
     {
      "id": 5149170,
@@ -7535,14 +7855,14 @@
      "gp": 36,
      "fp": 60.1,
      "f": [
-      0.05,
+      null,
       1.3,
-      1.61
+      1.79
      ],
      "hot": false,
      "out": "",
      "ros": 56.2,
-     "slot": "UTIL"
+     "slot": "BE"
     },
     {
      "id": 5149231,
@@ -7557,7 +7877,7 @@
       "model": 1.44,
       "espn": null,
       "pace": 1.64,
-      "l15": 0.55
+      "l15": 0.33
      },
      "cons": 1.44,
      "dis": 0.14,
@@ -7565,9 +7885,9 @@
      "gp": 36,
      "fp": 59.2,
      "f": [
-      0.45,
-      0.55,
-      1.25
+      null,
+      null,
+      0.91
      ],
      "hot": false,
      "out": "",
@@ -7597,7 +7917,7 @@
      "f": [
       1.73,
       1.8,
-      2.48
+      2.55
      ],
      "hot": true,
      "out": "",
@@ -7617,7 +7937,7 @@
       "model": 1.36,
       "espn": 1.43,
       "pace": 1.47,
-      "l15": 0.8
+      "l15": 0.7
      },
      "cons": 1.4,
      "dis": 0.08,
@@ -7625,14 +7945,14 @@
      "gp": 38,
      "fp": 55.7,
      "f": [
-      0.93,
-      0.8,
+      0.85,
+      0.7,
       1.79
      ],
      "hot": true,
      "out": "",
      "ros": 41.1,
-     "slot": "BE"
+     "slot": "F"
     }
    ]
   },
@@ -7708,7 +8028,7 @@
       "model": 4.18,
       "espn": 4.37,
       "pace": 3.74,
-      "l15": 5.3
+      "l15": 6.0
      },
      "cons": 4.28,
      "dis": 0.15,
@@ -7717,8 +8037,8 @@
      "fp": 101.0,
      "f": [
       5.9,
-      5.3,
-      4.97
+      6.0,
+      5.09
      ],
      "hot": false,
      "out": "",
@@ -7738,7 +8058,7 @@
       "model": 4.67,
       "espn": 4.07,
       "pace": 5.25,
-      "l15": 3.88
+      "l15": 3.83
      },
      "cons": 4.37,
      "dis": 0.27,
@@ -7746,9 +8066,9 @@
      "gp": 23,
      "fp": 120.7,
      "f": [
-      3.8,
-      3.88,
-      4.53
+      null,
+      null,
+      4.88
      ],
      "hot": false,
      "out": "",
@@ -7778,12 +8098,12 @@
      "f": [
       2.23,
       2.72,
-      3.1
+      3.32
      ],
-     "hot": false,
+     "hot": true,
      "out": "",
      "ros": 96.3,
-     "slot": "F"
+     "slot": "BE"
     },
     {
      "id": 3899952,
@@ -7798,17 +8118,17 @@
       "model": 2.48,
       "espn": 2.26,
       "pace": 2.73,
-      "l15": 2.67
+      "l15": 2.08
      },
-     "cons": 2.57,
-     "dis": 0.18,
+     "cons": 2.37,
+     "dis": 0.2,
      "exp_game": 2.48,
      "gp": 39,
      "fp": 106.3,
      "f": [
       2.7,
-      2.67,
-      2.36
+      2.08,
+      2.21
      ],
      "hot": false,
      "out": "",
@@ -7873,7 +8193,7 @@
      "hot": false,
      "out": "",
      "ros": 83.2,
-     "slot": "BE"
+     "slot": "G"
     },
     {
      "id": 2562637,
@@ -7896,14 +8216,14 @@
      "gp": 37,
      "fp": 79.2,
      "f": [
-      1.83,
+      1.5,
       2.47,
-      2.29
+      2.45
      ],
      "hot": false,
      "out": "",
      "ros": 80.7,
-     "slot": "F"
+     "slot": "BE"
     },
     {
      "id": 3042083,
@@ -7918,7 +8238,7 @@
       "model": 2.18,
       "espn": 2.38,
       "pace": 2.24,
-      "l15": 1.67
+      "l15": 1.74
      },
      "cons": 2.21,
      "dis": 0.09,
@@ -7927,7 +8247,7 @@
      "fp": 82.8,
      "f": [
       2.07,
-      1.67,
+      1.74,
       1.75
      ],
      "hot": false,
@@ -7958,7 +8278,7 @@
      "f": [
       1.3,
       1.45,
-      3.06
+      3.01
      ],
      "hot": true,
      "out": "",
@@ -7978,17 +8298,17 @@
       "model": 1.95,
       "espn": 2.02,
       "pace": 1.9,
-      "l15": 2.0
+      "l15": 1.98
      },
-     "cons": 1.97,
+     "cons": 1.96,
      "dis": 0.06,
      "exp_game": 1.95,
      "gp": 24,
      "fp": 45.6,
      "f": [
       2.2,
-      2.0,
-      1.7
+      1.98,
+      1.57
      ],
      "hot": false,
      "out": "",
@@ -8008,7 +8328,7 @@
       "model": 1.94,
       "espn": 1.93,
       "pace": 2.12,
-      "l15": 1.41
+      "l15": 1.17
      },
      "cons": 1.94,
      "dis": 0.1,
@@ -8017,13 +8337,13 @@
      "fp": 55.2,
      "f": [
       0.1,
-      1.41,
+      1.17,
       1.41
      ],
      "hot": false,
      "out": "",
      "ros": 69.7,
-     "slot": "BE"
+     "slot": "F"
     },
     {
      "id": 2976844,
@@ -8038,7 +8358,7 @@
       "model": 1.93,
       "espn": 1.9,
       "pace": 1.93,
-      "l15": 1.63
+      "l15": 1.82
      },
      "cons": 1.92,
      "dis": 0.01,
@@ -8046,8 +8366,8 @@
      "gp": 38,
      "fp": 73.2,
      "f": [
-      2.07,
-      1.63,
+      1.6,
+      1.82,
       1.77
      ],
      "hot": false,
@@ -8098,17 +8418,17 @@
       "model": 1.84,
       "espn": 1.94,
       "pace": 1.78,
-      "l15": 1.86
+      "l15": 2.0
      },
-     "cons": 1.85,
+     "cons": 1.89,
      "dis": 0.08,
      "exp_game": 1.84,
      "gp": 38,
      "fp": 67.8,
      "f": [
-      3.5,
-      1.86,
-      1.22
+      null,
+      2.0,
+      1.27
      ],
      "hot": false,
      "out": "",
@@ -8138,7 +8458,7 @@
      "f": [
       2.5,
       2.4,
-      2.54
+      2.68
      ],
      "hot": true,
      "out": "",
@@ -8188,17 +8508,17 @@
       "model": 1.67,
       "espn": 1.59,
       "pace": 1.46,
-      "l15": 1.53
+      "l15": 1.64
      },
-     "cons": 1.56,
+     "cons": 1.61,
      "dis": 0.14,
      "exp_game": 1.67,
      "gp": 36,
      "fp": 52.4,
      "f": [
       1.37,
-      1.53,
-      1.47
+      1.64,
+      1.54
      ],
      "hot": false,
      "out": "",
@@ -8226,9 +8546,9 @@
      "gp": 36,
      "fp": 71.6,
      "f": [
-      2.75,
+      null,
       1.68,
-      1.78
+      1.8
      ],
      "hot": false,
      "out": "",
@@ -8248,17 +8568,17 @@
       "model": 1.76,
       "espn": 2.38,
       "pace": 1.4,
-      "l15": 1.45
+      "l15": 1.48
      },
-     "cons": 1.61,
-     "dis": 0.61,
+     "cons": 1.62,
+     "dis": 0.6,
      "exp_game": 1.76,
      "gp": 38,
      "fp": 53.3,
      "f": [
-      1.13,
-      1.45,
-      1.57
+      0.7,
+      1.48,
+      1.63
      ],
      "hot": false,
      "out": "",
@@ -8286,9 +8606,9 @@
      "gp": 36,
      "fp": 71.6,
      "f": [
-      2.1,
+      null,
       2.06,
-      1.88
+      1.56
      ],
      "hot": false,
      "out": "",
@@ -8308,22 +8628,22 @@
       "model": 1.57,
       "espn": 1.63,
       "pace": 1.79,
-      "l15": 1.8
+      "l15": 1.5
      },
-     "cons": 1.71,
-     "dis": 0.13,
+     "cons": 1.6,
+     "dis": 0.14,
      "exp_game": 1.57,
      "gp": 37,
      "fp": 66.2,
      "f": [
       2.65,
-      1.8,
-      1.55
+      1.5,
+      1.58
      ],
      "hot": false,
      "out": "",
      "ros": 58.2,
-     "slot": "BE"
+     "slot": "F"
     },
     {
      "id": 5188437,
@@ -8338,9 +8658,9 @@
       "model": 4.16,
       "espn": null,
       "pace": 4.44,
-      "l15": 3.53
+      "l15": null
      },
-     "cons": 4.16,
+     "cons": 4.3,
      "dis": 0.07,
      "exp_game": 1.52,
      "gp": 23,
@@ -8348,12 +8668,12 @@
      "f": [
       5.05,
       null,
-      2.76
+      3.1
      ],
      "hot": false,
      "out": "",
      "ros": 54.8,
-     "slot": "G"
+     "slot": "BE"
     },
     {
      "id": 3042002,
@@ -8368,17 +8688,17 @@
       "model": 2.06,
       "espn": 2.03,
       "pace": 2.04,
-      "l15": 2.36
+      "l15": 1.88
      },
-     "cons": 2.05,
+     "cons": 2.03,
      "dis": 0.02,
      "exp_game": 1.03,
      "gp": 35,
      "fp": 71.3,
      "f": [
       null,
-      2.36,
-      1.68
+      1.88,
+      1.62
      ],
      "hot": false,
      "out": "back ~Jan 17 per note of Dec 20",
@@ -8439,7 +8759,7 @@
      "f": [
       1.3,
       2.92,
-      4.76
+      4.7
      ],
      "hot": false,
      "out": "",
@@ -8469,7 +8789,7 @@
      "f": [
       2.8,
       2.6,
-      2.94
+      3.15
      ],
      "hot": false,
      "out": "",
@@ -8489,16 +8809,16 @@
       "model": 2.67,
       "espn": 2.41,
       "pace": 2.91,
-      "l15": 2.45
+      "l15": 2.36
      },
-     "cons": 2.56,
+     "cons": 2.54,
      "dis": 0.19,
      "exp_game": 2.67,
      "gp": 39,
      "fp": 113.3,
      "f": [
       2.7,
-      2.45,
+      2.36,
       2.41
      ],
      "hot": false,
@@ -8519,22 +8839,22 @@
       "model": 2.65,
       "espn": 2.01,
       "pace": 3.1,
-      "l15": 2.97
+      "l15": 2.98
      },
-     "cons": 2.81,
+     "cons": 2.82,
      "dis": 0.39,
      "exp_game": 2.65,
      "gp": 38,
      "fp": 117.9,
      "f": [
-      2.43,
-      2.97,
-      2.58
+      3.55,
+      2.98,
+      2.56
      ],
      "hot": false,
      "out": "",
      "ros": 95.6,
-     "slot": "F"
+     "slot": "BE"
     },
     {
      "id": 4712036,
@@ -8559,7 +8879,7 @@
      "f": [
       0.5,
       0.44,
-      0.96
+      1.09
      ],
      "hot": false,
      "out": "",
@@ -8587,9 +8907,9 @@
      "gp": 37,
      "fp": 87.3,
      "f": [
-      2.53,
+      2.9,
       2.83,
-      2.33
+      2.24
      ],
      "hot": false,
      "out": "",
@@ -8619,7 +8939,7 @@
      "f": [
       2.47,
       2.12,
-      2.96
+      3.15
      ],
      "hot": false,
      "out": "",
@@ -8669,7 +8989,7 @@
       "model": 2.14,
       "espn": 2.41,
       "pace": 2.12,
-      "l15": 0.83
+      "l15": 0.74
      },
      "cons": 2.13,
      "dis": 0.13,
@@ -8678,8 +8998,8 @@
      "fp": 72.2,
      "f": [
       0.65,
-      0.83,
-      1.67
+      0.74,
+      1.38
      ],
      "hot": false,
      "out": "",
@@ -8759,22 +9079,22 @@
       "model": 2.11,
       "espn": 2.15,
       "pace": 1.72,
-      "l15": 1.84
+      "l15": 1.72
      },
-     "cons": 1.97,
+     "cons": 1.92,
      "dis": 0.22,
      "exp_game": 2.08,
      "gp": 33,
      "fp": 56.9,
      "f": [
       1.7,
-      1.84,
-      1.75
+      1.72,
+      1.58
      ],
      "hot": false,
      "out": "",
      "ros": 74.9,
-     "slot": "BE"
+     "slot": "F"
     },
     {
      "id": 3904177,
@@ -8819,7 +9139,7 @@
       "model": 2.27,
       "espn": 2.44,
       "pace": 2.3,
-      "l15": 2.07
+      "l15": 2.2
      },
      "cons": 2.28,
      "dis": 0.08,
@@ -8827,8 +9147,8 @@
      "gp": 34,
      "fp": 78.3,
      "f": [
-      1.53,
-      2.07,
+      2.15,
+      2.2,
       2.35
      ],
      "hot": false,
@@ -8849,19 +9169,19 @@
       "model": 1.87,
       "espn": 1.47,
       "pace": 2.18,
-      "l15": 1.7
+      "l15": 1.66
      },
-     "cons": 1.79,
+     "cons": 1.77,
      "dis": 0.4,
      "exp_game": 1.73,
      "gp": 34,
      "fp": 74.2,
      "f": [
       3.5,
-      1.7,
-      2.35
+      1.66,
+      2.2
      ],
-     "hot": true,
+     "hot": false,
      "out": "",
      "ros": 67.6,
      "slot": "F"
@@ -8879,7 +9199,7 @@
       "model": 1.99,
       "espn": 2.08,
       "pace": 1.98,
-      "l15": 2.18
+      "l15": 2.62
      },
      "cons": 2.04,
      "dis": 0.05,
@@ -8888,8 +9208,8 @@
      "fp": 73.2,
      "f": [
       3.1,
-      2.18,
-      2.3
+      2.62,
+      2.35
      ],
      "hot": false,
      "out": "",
@@ -8909,7 +9229,7 @@
       "model": 1.74,
       "espn": 1.57,
       "pace": 1.85,
-      "l15": 2.54
+      "l15": 2.88
      },
      "cons": 1.8,
      "dis": 0.16,
@@ -8917,9 +9237,9 @@
      "gp": 36,
      "fp": 66.7,
      "f": [
-      3.07,
-      2.54,
-      2.25
+      2.25,
+      2.88,
+      2.29
      ],
      "hot": true,
      "out": "",
@@ -8939,7 +9259,7 @@
       "model": 1.88,
       "espn": 1.86,
       "pace": 2.11,
-      "l15": 0.9
+      "l15": 0.78
      },
      "cons": 1.87,
      "dis": 0.13,
@@ -8947,14 +9267,14 @@
      "gp": 38,
      "fp": 80.0,
      "f": [
-      1.47,
-      0.9,
-      1.77
+      2.15,
+      0.78,
+      1.61
      ],
      "hot": false,
      "out": "",
      "ros": 65.2,
-     "slot": "F"
+     "slot": "BE"
     },
     {
      "id": 3904091,
@@ -8969,7 +9289,7 @@
       "model": 1.98,
       "espn": 1.79,
       "pace": 1.99,
-      "l15": 1.65
+      "l15": 1.68
      },
      "cons": 1.89,
      "dis": 0.11,
@@ -8977,14 +9297,14 @@
      "gp": 39,
      "fp": 77.8,
      "f": [
-      1.6,
-      1.65,
-      1.56
+      1.0,
+      1.68,
+      1.58
      ],
      "hot": false,
      "out": "",
      "ros": 64.3,
-     "slot": "UTIL"
+     "slot": "F"
     },
     {
      "id": 3124,
@@ -8999,7 +9319,7 @@
       "model": 1.82,
       "espn": 2.04,
       "pace": 1.9,
-      "l15": 1.07
+      "l15": 1.37
      },
      "cons": 1.86,
      "dis": 0.12,
@@ -9008,13 +9328,13 @@
      "fp": 58.9,
      "f": [
       null,
-      1.07,
-      2.12
+      null,
+      1.94
      ],
      "hot": false,
      "out": "",
      "ros": 63.1,
-     "slot": "BE"
+     "slot": "UTIL"
     },
     {
      "id": 5746,
@@ -9037,9 +9357,9 @@
      "gp": 37,
      "fp": 63.2,
      "f": [
-      2.27,
+      3.0,
       2.74,
-      1.84
+      1.83
      ],
      "hot": true,
      "out": "",
@@ -9059,17 +9379,17 @@
       "model": 1.71,
       "espn": 1.29,
       "pace": 2.11,
-      "l15": 1.53
+      "l15": 1.57
      },
-     "cons": 1.62,
+     "cons": 1.64,
      "dis": 0.5,
      "exp_game": 1.61,
      "gp": 37,
      "fp": 78.0,
      "f": [
-      1.63,
-      1.53,
-      1.93
+      0.95,
+      1.57,
+      1.83
      ],
      "hot": false,
      "out": "",
@@ -9099,7 +9419,7 @@
      "f": [
       0.57,
       0.77,
-      2.02
+      2.08
      ],
      "hot": true,
      "out": "",
@@ -9149,17 +9469,17 @@
       "model": 0.65,
       "espn": null,
       "pace": 2.11,
-      "l15": 1.31
+      "l15": 1.25
      },
-     "cons": 1.31,
-     "dis": 1.11,
+     "cons": 1.25,
+     "dis": 1.16,
      "exp_game": 0.62,
      "gp": 17,
      "fp": 35.8,
      "f": [
-      1.03,
-      1.31,
-      2.21
+      0.9,
+      1.25,
+      2.33
      ],
      "hot": true,
      "out": "",
@@ -9210,16 +9530,16 @@
       "model": 3.06,
       "espn": 2.65,
       "pace": 3.47,
-      "l15": 3.5
+      "l15": 3.3
      },
-     "cons": 3.27,
-     "dis": 0.25,
+     "cons": 3.18,
+     "dis": 0.26,
      "exp_game": 2.95,
      "gp": 39,
      "fp": 135.2,
      "f": [
       3.95,
-      3.5,
+      3.3,
       3.34
      ],
      "hot": false,
@@ -9240,7 +9560,7 @@
       "model": 4.16,
       "espn": 4.41,
       "pace": 3.48,
-      "l15": 2.35
+      "l15": 2.73
      },
      "cons": 3.82,
      "dis": 0.25,
@@ -9249,8 +9569,8 @@
      "fp": 90.4,
      "f": [
       null,
-      2.35,
-      2.9
+      null,
+      2.84
      ],
      "hot": false,
      "out": "",
@@ -9278,14 +9598,14 @@
      "gp": 32,
      "fp": 85.5,
      "f": [
-      4.35,
+      null,
       3.38,
-      2.94
+      2.86
      ],
      "hot": false,
      "out": "",
      "ros": 101.8,
-     "slot": "D"
+     "slot": "UTIL"
     },
     {
      "id": 4874740,
@@ -9310,7 +9630,7 @@
      "f": [
       4.1,
       3.25,
-      3.1
+      3.16
      ],
      "hot": true,
      "out": "",
@@ -9330,7 +9650,7 @@
       "model": 2.31,
       "espn": 2.23,
       "pace": 2.25,
-      "l15": 2.8
+      "l15": 2.95
      },
      "cons": 2.28,
      "dis": 0.04,
@@ -9338,11 +9658,11 @@
      "gp": 34,
      "fp": 76.4,
      "f": [
-      3.2,
-      2.8,
-      2.69
+      2.55,
+      2.95,
+      2.57
      ],
-     "hot": false,
+     "hot": true,
      "out": "",
      "ros": 86.8,
      "slot": "D"
@@ -9390,7 +9710,7 @@
       "model": 4.24,
       "espn": 4.49,
       "pace": 4.08,
-      "l15": 1.46
+      "l15": 1.88
      },
      "cons": 4.16,
      "dis": 0.1,
@@ -9399,8 +9719,8 @@
      "fp": 130.4,
      "f": [
       -0.95,
-      1.46,
-      1.76
+      1.88,
+      2.02
      ],
      "hot": false,
      "out": "",
@@ -9420,7 +9740,7 @@
       "model": 2.21,
       "espn": 2.3,
       "pace": 2.26,
-      "l15": 1.83
+      "l15": 1.74
      },
      "cons": 2.23,
      "dis": 0.04,
@@ -9429,8 +9749,8 @@
      "fp": 88.2,
      "f": [
       1.93,
-      1.83,
-      2.05
+      1.74,
+      1.93
      ],
      "hot": false,
      "out": "",
@@ -9450,7 +9770,7 @@
       "model": 2.09,
       "espn": 2.08,
       "pace": 2.34,
-      "l15": 1.92
+      "l15": 1.3
      },
      "cons": 2.08,
      "dis": 0.12,
@@ -9458,9 +9778,9 @@
      "gp": 37,
      "fp": 86.5,
      "f": [
-      1.37,
-      1.92,
-      2.26
+      1.0,
+      1.3,
+      2.42
      ],
      "hot": false,
      "out": "",
@@ -9480,7 +9800,7 @@
       "model": 2.25,
       "espn": 1.86,
       "pace": 2.11,
-      "l15": 2.31
+      "l15": 2.67
      },
      "cons": 2.18,
      "dis": 0.18,
@@ -9488,14 +9808,14 @@
      "gp": 34,
      "fp": 71.9,
      "f": [
-      2.17,
-      2.31,
+      1.9,
+      2.67,
       1.82
      ],
      "hot": false,
      "out": "",
      "ros": 77.1,
-     "slot": "F"
+     "slot": "BE"
     },
     {
      "id": 5136617,
@@ -9510,22 +9830,22 @@
       "model": 1.96,
       "espn": 1.82,
       "pace": 1.73,
-      "l15": 2.24
+      "l15": 1.73
      },
-     "cons": 1.89,
-     "dis": 0.12,
+     "cons": 1.77,
+     "dis": 0.13,
      "exp_game": 1.93,
      "gp": 35,
      "fp": 60.5,
      "f": [
       3.55,
-      2.24,
-      1.69
+      1.73,
+      1.78
      ],
      "hot": false,
      "out": "",
      "ros": 75.3,
-     "slot": "BE"
+     "slot": "F"
     },
     {
      "id": 5118,
@@ -9540,17 +9860,17 @@
       "model": 1.89,
       "espn": 2.27,
       "pace": 1.94,
-      "l15": 1.9
+      "l15": 1.99
      },
-     "cons": 1.92,
-     "dis": 0.2,
+     "cons": 1.96,
+     "dis": 0.19,
      "exp_game": 1.89,
      "gp": 37,
      "fp": 71.9,
      "f": [
       2.37,
-      1.9,
-      1.58
+      1.99,
+      1.61
      ],
      "hot": false,
      "out": "",
@@ -9600,7 +9920,7 @@
       "model": 1.98,
       "espn": 1.7,
       "pace": 2.14,
-      "l15": 2.15
+      "l15": 2.34
      },
      "cons": 2.06,
      "dis": 0.21,
@@ -9609,13 +9929,13 @@
      "fp": 77.1,
      "f": [
       2.7,
-      2.15,
+      2.34,
       2.55
      ],
      "hot": true,
      "out": "",
      "ros": 66.7,
-     "slot": "F"
+     "slot": "BE"
     },
     {
      "id": 4697468,
@@ -9638,14 +9958,14 @@
      "gp": 38,
      "fp": 68.5,
      "f": [
-      1.03,
+      1.2,
       2.17,
-      2.06
+      2.16
      ],
      "hot": false,
      "out": "",
      "ros": 66.4,
-     "slot": "F"
+     "slot": "BE"
     },
     {
      "id": 4352750,
@@ -9660,17 +9980,17 @@
       "model": 1.67,
       "espn": 1.35,
       "pace": 2.03,
-      "l15": 1.72
+      "l15": 1.3
      },
-     "cons": 1.69,
-     "dis": 0.4,
+     "cons": 1.51,
+     "dis": 0.45,
      "exp_game": 1.67,
      "gp": 38,
      "fp": 77.0,
      "f": [
       0.35,
-      1.72,
-      1.88
+      1.3,
+      1.74
      ],
      "hot": false,
      "out": "",
@@ -9698,9 +10018,9 @@
      "gp": 36,
      "fp": 57.2,
      "f": [
-      1.45,
+      null,
       0.96,
-      1.56
+      1.65
      ],
      "hot": false,
      "out": "",
@@ -9720,7 +10040,7 @@
       "model": 1.64,
       "espn": 2.3,
       "pace": 1.67,
-      "l15": 1.19
+      "l15": 1.22
      },
      "cons": 1.66,
      "dis": 0.4,
@@ -9729,13 +10049,13 @@
      "fp": 65.2,
      "f": [
       0.6,
-      1.19,
-      1.63
+      1.22,
+      1.61
      ],
      "hot": false,
      "out": "",
      "ros": 58.4,
-     "slot": "UTIL"
+     "slot": "F"
     },
     {
      "id": 4271575,
@@ -9758,9 +10078,9 @@
      "gp": 23,
      "fp": 79.1,
      "f": [
-      4.05,
+      null,
       6.5,
-      3.67
+      4.12
      ],
      "hot": false,
      "out": "",
@@ -9780,16 +10100,16 @@
       "model": 1.57,
       "espn": 2.03,
       "pace": 1.71,
-      "l15": 1.6
+      "l15": 1.44
      },
-     "cons": 1.66,
-     "dis": 0.27,
+     "cons": 1.64,
+     "dis": 0.28,
      "exp_game": 1.57,
      "gp": 15,
      "fp": 25.7,
      "f": [
-      1.57,
-      1.6,
+      1.95,
+      1.44,
       1.6
      ],
      "hot": false,
@@ -9820,12 +10140,12 @@
      "f": [
       1.2,
       1.35,
-      1.7
+      1.61
      ],
      "hot": false,
      "out": "",
      "ros": 53.4,
-     "slot": "UTIL"
+     "slot": "D"
     },
     {
      "id": 3904098,
@@ -9855,7 +10175,7 @@
      "hot": false,
      "out": "",
      "ros": 49.3,
-     "slot": "BE"
+     "slot": "F"
     },
     {
      "id": 5302578,
@@ -9961,17 +10281,17 @@
       "model": 4.19,
       "espn": 3.91,
       "pace": 4.32,
-      "l15": 4.34
+      "l15": 3.58
      },
-     "cons": 4.25,
+     "cons": 4.05,
      "dis": 0.1,
      "exp_game": 3.06,
      "gp": 28,
      "fp": 121.0,
      "f": [
-      5.75,
-      4.34,
-      3.82
+      null,
+      3.58,
+      3.6
      ],
      "hot": false,
      "out": "",
@@ -9991,7 +10311,7 @@
       "model": 2.55,
       "espn": 2.6,
       "pace": 2.57,
-      "l15": 2.38
+      "l15": 1.91
      },
      "cons": 2.56,
      "dis": 0.02,
@@ -10000,8 +10320,8 @@
      "fp": 92.5,
      "f": [
       2.67,
-      2.38,
-      2.29
+      1.91,
+      2.42
      ],
      "hot": false,
      "out": "",
@@ -10021,7 +10341,7 @@
       "model": 2.6,
       "espn": 2.64,
       "pace": 2.54,
-      "l15": 2.25
+      "l15": 2.38
      },
      "cons": 2.57,
      "dis": 0.04,
@@ -10029,9 +10349,9 @@
      "gp": 39,
      "fp": 99.1,
      "f": [
-      3.37,
-      2.25,
-      1.98
+      2.4,
+      2.38,
+      2.04
      ],
      "hot": false,
      "out": "",
@@ -10051,17 +10371,17 @@
       "model": 2.36,
       "espn": 2.49,
       "pace": 2.61,
-      "l15": 2.13
+      "l15": 2.4
      },
-     "cons": 2.43,
+     "cons": 2.44,
      "dis": 0.1,
      "exp_game": 2.28,
      "gp": 37,
      "fp": 96.7,
      "f": [
       2.2,
-      2.13,
-      2.55
+      2.4,
+      2.74
      ],
      "hot": false,
      "out": "",
@@ -10081,7 +10401,7 @@
       "model": 2.22,
       "espn": 2.12,
       "pace": 2.23,
-      "l15": 2.5
+      "l15": 2.32
      },
      "cons": 2.23,
      "dis": 0.05,
@@ -10089,9 +10409,9 @@
      "gp": 38,
      "fp": 84.9,
      "f": [
-      2.13,
-      2.5,
-      2.11
+      2.4,
+      2.32,
+      2.09
      ],
      "hot": false,
      "out": "",
@@ -10111,17 +10431,17 @@
       "model": 2.28,
       "espn": 2.29,
       "pace": 2.34,
-      "l15": 2.0
+      "l15": 2.47
      },
-     "cons": 2.28,
+     "cons": 2.32,
      "dis": 0.03,
      "exp_game": 2.14,
      "gp": 35,
      "fp": 82.0,
      "f": [
       3.65,
-      2.0,
-      2.06
+      null,
+      2.11
      ],
      "hot": false,
      "out": "",
@@ -10149,14 +10469,14 @@
      "gp": 38,
      "fp": 86.0,
      "f": [
-      3.13,
+      3.85,
       3.63,
-      2.46
+      2.61
      ],
      "hot": true,
      "out": "",
      "ros": 76.7,
-     "slot": "F"
+     "slot": "UTIL"
     },
     {
      "id": 4024868,
@@ -10181,7 +10501,7 @@
      "f": [
       0.4,
       null,
-      1.53
+      null
      ],
      "hot": false,
      "out": "",
@@ -10211,7 +10531,7 @@
      "f": [
       1.83,
       1.97,
-      1.6
+      1.68
      ],
      "hot": false,
      "out": "",
@@ -10231,19 +10551,19 @@
       "model": 1.96,
       "espn": 1.95,
       "pace": 2.17,
-      "l15": 2.57
+      "l15": 1.92
      },
-     "cons": 2.07,
+     "cons": 1.96,
      "dis": 0.11,
      "exp_game": 1.96,
      "gp": 37,
      "fp": 80.2,
      "f": [
-      1.53,
-      2.57,
-      2.01
+      1.55,
+      1.92,
+      2.0
      ],
-     "hot": true,
+     "hot": false,
      "out": "",
      "ros": 74.7,
      "slot": "F"
@@ -10261,15 +10581,15 @@
       "model": 3.65,
       "espn": 3.76,
       "pace": 3.07,
-      "l15": 1.57
+      "l15": null
      },
-     "cons": 3.36,
-     "dis": 0.21,
+     "cons": 3.65,
+     "dis": 0.19,
      "exp_game": 2.0,
      "gp": 20,
      "fp": 61.4,
      "f": [
-      3.15,
+      null,
       null,
       2.47
      ],
@@ -10299,9 +10619,9 @@
      "gp": 34,
      "fp": 69.0,
      "f": [
+      null,
       1.45,
-      1.45,
-      1.45
+      1.58
      ],
      "hot": false,
      "out": "",
@@ -10321,7 +10641,7 @@
       "model": 1.88,
       "espn": 1.97,
       "pace": 1.79,
-      "l15": 1.69
+      "l15": 1.36
      },
      "cons": 1.84,
      "dis": 0.1,
@@ -10330,8 +10650,8 @@
      "fp": 66.4,
      "f": [
       0.73,
-      1.69,
-      1.98
+      1.36,
+      1.92
      ],
      "hot": false,
      "out": "",
@@ -10351,7 +10671,7 @@
       "model": 1.79,
       "espn": 1.64,
       "pace": 1.92,
-      "l15": 2.56
+      "l15": 2.25
      },
      "cons": 1.86,
      "dis": 0.15,
@@ -10360,13 +10680,13 @@
      "fp": 69.3,
      "f": [
       2.1,
-      2.56,
-      2.03
+      2.25,
+      2.13
      ],
      "hot": true,
      "out": "",
      "ros": 65.6,
-     "slot": "D"
+     "slot": "BE"
     },
     {
      "id": 4378656,
@@ -10419,14 +10739,14 @@
      "gp": 29,
      "fp": 48.8,
      "f": [
-      1.47,
+      2.0,
       0.9,
-      1.63
+      1.47
      ],
      "hot": false,
      "out": "",
      "ros": 62.1,
-     "slot": "UTIL"
+     "slot": "BE"
     },
     {
      "id": 5032,
@@ -10441,7 +10761,7 @@
       "model": 1.7,
       "espn": 1.62,
       "pace": 2.05,
-      "l15": 2.76
+      "l15": 3.13
      },
      "cons": 1.88,
      "dis": 0.23,
@@ -10449,14 +10769,14 @@
      "gp": 36,
      "fp": 73.9,
      "f": [
-      3.4,
-      2.76,
-      2.32
+      2.05,
+      3.13,
+      2.33
      ],
      "hot": true,
      "out": "",
      "ros": 61.5,
-     "slot": "F"
+     "slot": "UTIL"
     },
     {
      "id": 2563026,
@@ -10471,22 +10791,22 @@
       "model": 1.63,
       "espn": 1.68,
       "pace": 1.77,
-      "l15": 1.68
+      "l15": 1.46
      },
-     "cons": 1.68,
+     "cons": 1.65,
      "dis": 0.09,
      "exp_game": 1.61,
      "gp": 39,
      "fp": 69.2,
      "f": [
-      1.1,
-      1.68,
-      2.07
+      1.2,
+      1.46,
+      1.85
      ],
-     "hot": true,
+     "hot": false,
      "out": "",
      "ros": 56.2,
-     "slot": "UTIL"
+     "slot": "F"
     },
     {
      "id": 4697409,
@@ -10501,7 +10821,7 @@
       "model": 1.59,
       "espn": 1.45,
       "pace": 1.84,
-      "l15": 1.82
+      "l15": 2.03
      },
      "cons": 1.71,
      "dis": 0.22,
@@ -10510,13 +10830,13 @@
      "fp": 71.6,
      "f": [
       2.0,
-      1.82,
-      1.83
+      2.03,
+      1.94
      ],
-     "hot": false,
+     "hot": true,
      "out": "",
      "ros": 55.0,
-     "slot": "F"
+     "slot": "BE"
     },
     {
      "id": 3988847,
@@ -10531,7 +10851,7 @@
       "model": 1.54,
       "espn": null,
       "pace": 1.63,
-      "l15": 1.08
+      "l15": 1.02
      },
      "cons": 1.54,
      "dis": 0.06,
@@ -10540,13 +10860,13 @@
      "fp": 63.5,
      "f": [
       1.07,
-      1.08,
-      1.41
+      1.02,
+      1.49
      ],
      "hot": false,
      "out": "",
      "ros": 52.1,
-     "slot": "BE"
+     "slot": "D"
     },
     {
      "id": 4565230,
@@ -10569,9 +10889,9 @@
      "gp": 39,
      "fp": 49.5,
      "f": [
-      2.07,
+      1.8,
       1.63,
-      1.0
+      1.08
      ],
      "hot": false,
      "out": "",
@@ -10591,7 +10911,7 @@
       "model": 1.07,
       "espn": null,
       "pace": 1.32,
-      "l15": 1.33
+      "l15": 1.4
      },
      "cons": 1.32,
      "dis": 0.19,
@@ -10600,7 +10920,7 @@
      "fp": 51.5,
      "f": [
       1.8,
-      1.33,
+      1.4,
       1.0
      ],
      "hot": false,
@@ -10621,22 +10941,22 @@
       "model": 1.11,
       "espn": null,
       "pace": 1.32,
-      "l15": 1.05
+      "l15": 1.12
      },
-     "cons": 1.11,
+     "cons": 1.12,
      "dis": 0.18,
      "exp_game": 0.87,
      "gp": 37,
      "fp": 48.8,
      "f": [
-      1.07,
-      1.05,
-      0.86
+      0.85,
+      1.12,
+      0.88
      ],
      "hot": false,
      "out": "",
      "ros": 33.1,
-     "slot": "BE"
+     "slot": "F"
     },
     {
      "id": 5216887,
@@ -10651,22 +10971,22 @@
       "model": 0.62,
       "espn": null,
       "pace": 1.54,
-      "l15": 1.12
+      "l15": 1.22
      },
-     "cons": 1.12,
-     "dis": 0.82,
+     "cons": 1.22,
+     "dis": 0.75,
      "exp_game": 0.59,
      "gp": 38,
      "fp": 58.5,
      "f": [
-      0.9,
-      1.12,
+      0.8,
+      1.22,
       1.33
      ],
      "hot": true,
      "out": "",
      "ros": 21.9,
-     "slot": "BE"
+     "slot": "F"
     }
    ]
   },
@@ -10772,17 +11092,17 @@
       "model": 4.7,
       "espn": 4.74,
       "pace": 5.15,
-      "l15": 4.38
+      "l15": 4.82
      },
-     "cons": 4.72,
+     "cons": 4.78,
      "dis": 0.1,
      "exp_game": 2.58,
      "gp": 28,
      "fp": 144.3,
      "f": [
       7.2,
-      4.38,
-      5.15
+      4.82,
+      5.27
      ],
      "hot": false,
      "out": "",
@@ -10802,7 +11122,7 @@
       "model": 2.36,
       "espn": 2.32,
       "pace": 2.45,
-      "l15": 2.21
+      "l15": 2.2
      },
      "cons": 2.34,
      "dis": 0.05,
@@ -10810,9 +11130,9 @@
      "gp": 37,
      "fp": 90.5,
      "f": [
-      2.43,
-      2.21,
-      1.8
+      1.45,
+      2.2,
+      1.77
      ],
      "hot": false,
      "out": "",
@@ -10832,17 +11152,17 @@
       "model": 2.28,
       "espn": 2.33,
       "pace": 2.38,
-      "l15": 2.03
+      "l15": 2.38
      },
-     "cons": 2.31,
+     "cons": 2.35,
      "dis": 0.04,
      "exp_game": 2.28,
      "gp": 37,
      "fp": 88.1,
      "f": [
-      2.37,
-      2.03,
-      2.51
+      1.4,
+      2.38,
+      2.58
      ],
      "hot": false,
      "out": "",
@@ -10870,9 +11190,9 @@
      "gp": 36,
      "fp": 95.5,
      "f": [
-      2.8,
+      null,
       2.35,
-      2.61
+      2.66
      ],
      "hot": false,
      "out": "",
@@ -10892,7 +11212,7 @@
       "model": 2.33,
       "espn": 2.3,
       "pace": 2.54,
-      "l15": 2.17
+      "l15": 1.64
      },
      "cons": 2.31,
      "dis": 0.1,
@@ -10900,9 +11220,9 @@
      "gp": 37,
      "fp": 93.8,
      "f": [
-      1.7,
-      2.17,
-      2.7
+      1.65,
+      1.64,
+      2.81
      ],
      "hot": false,
      "out": "",
@@ -10932,7 +11252,7 @@
      "f": [
       null,
       null,
-      6.27
+      null
      ],
      "hot": false,
      "out": "",
@@ -10952,7 +11272,7 @@
       "model": 2.04,
       "espn": 2.11,
       "pace": 2.03,
-      "l15": 1.59
+      "l15": 1.45
      },
      "cons": 2.03,
      "dis": 0.04,
@@ -10961,8 +11281,8 @@
      "fp": 77.1,
      "f": [
       0.25,
-      1.59,
-      1.53
+      1.45,
+      1.64
      ],
      "hot": false,
      "out": "",
@@ -10982,7 +11302,7 @@
       "model": 2.0,
       "espn": 2.15,
       "pace": 1.87,
-      "l15": 3.07
+      "l15": 3.16
      },
      "cons": 2.07,
      "dis": 0.13,
@@ -10990,11 +11310,11 @@
      "gp": 24,
      "fp": 44.9,
      "f": [
-      2.5,
-      3.07,
-      2.11
+      3.2,
+      3.16,
+      2.24
      ],
-     "hot": true,
+     "hot": false,
      "out": "",
      "ros": 71.0,
      "slot": "BE"
@@ -11012,7 +11332,7 @@
       "model": 1.94,
       "espn": 2.31,
       "pace": 1.92,
-      "l15": 1.24
+      "l15": 1.38
      },
      "cons": 1.93,
      "dis": 0.2,
@@ -11021,8 +11341,8 @@
      "fp": 74.7,
      "f": [
       0.75,
-      1.24,
-      1.61
+      1.38,
+      1.65
      ],
      "hot": false,
      "out": "",
@@ -11042,17 +11362,17 @@
       "model": 1.93,
       "espn": 2.3,
       "pace": 1.57,
-      "l15": 1.72
+      "l15": 2.04
      },
-     "cons": 1.82,
-     "dis": 0.4,
+     "cons": 1.98,
+     "dis": 0.36,
      "exp_game": 1.93,
      "gp": 38,
      "fp": 59.8,
      "f": [
-      1.93,
-      1.72,
-      1.09
+      1.75,
+      2.04,
+      1.16
      ],
      "hot": false,
      "out": "",
@@ -11072,19 +11392,19 @@
       "model": 1.89,
       "espn": 1.75,
       "pace": 2.19,
-      "l15": 1.8
+      "l15": 1.92
      },
-     "cons": 1.84,
-     "dis": 0.24,
+     "cons": 1.9,
+     "dis": 0.23,
      "exp_game": 1.82,
      "gp": 35,
      "fp": 76.6,
      "f": [
-      1.6,
-      1.8,
-      2.26
+      2.1,
+      1.92,
+      2.39
      ],
-     "hot": false,
+     "hot": true,
      "out": "",
      "ros": 69.1,
      "slot": "D"
@@ -11102,17 +11422,17 @@
       "model": 2.15,
       "espn": 2.05,
       "pace": 1.96,
-      "l15": 2.02
+      "l15": 2.19
      },
-     "cons": 2.04,
+     "cons": 2.1,
      "dis": 0.09,
      "exp_game": 1.96,
      "gp": 39,
      "fp": 76.3,
      "f": [
       2.53,
-      2.02,
-      2.16
+      2.19,
+      2.09
      ],
      "hot": false,
      "out": "",
@@ -11140,9 +11460,9 @@
      "gp": 25,
      "fp": 46.5,
      "f": [
-      2.7,
+      null,
       2.1,
-      2.21
+      2.22
      ],
      "hot": false,
      "out": "",
@@ -11162,17 +11482,17 @@
       "model": 1.8,
       "espn": 1.81,
       "pace": 1.54,
-      "l15": 1.8
+      "l15": 1.99
      },
-     "cons": 1.8,
+     "cons": 1.81,
      "dis": 0.15,
      "exp_game": 1.76,
      "gp": 34,
      "fp": 52.3,
      "f": [
       1.27,
-      1.8,
-      1.34
+      1.99,
+      1.42
      ],
      "hot": false,
      "out": "",
@@ -11192,7 +11512,7 @@
       "model": 1.69,
       "espn": 1.85,
       "pace": 1.6,
-      "l15": 0.92
+      "l15": 0.48
      },
      "cons": 1.65,
      "dis": 0.15,
@@ -11200,9 +11520,9 @@
      "gp": 38,
      "fp": 60.7,
      "f": [
-      0.6,
-      0.92,
-      1.62
+      null,
+      0.48,
+      1.51
      ],
      "hot": false,
      "out": "",
@@ -11222,7 +11542,7 @@
       "model": 1.69,
       "espn": 1.9,
       "pace": 1.8,
-      "l15": 1.5
+      "l15": 1.62
      },
      "cons": 1.74,
      "dis": 0.12,
@@ -11231,8 +11551,8 @@
      "fp": 66.6,
      "f": [
       2.35,
-      1.5,
-      1.78
+      1.62,
+      1.69
      ],
      "hot": false,
      "out": "",
@@ -11252,7 +11572,7 @@
       "model": 1.75,
       "espn": 1.88,
       "pace": 1.81,
-      "l15": 1.9
+      "l15": 2.07
      },
      "cons": 1.84,
      "dis": 0.07,
@@ -11261,10 +11581,10 @@
      "fp": 66.9,
      "f": [
       2.1,
-      1.9,
-      2.18
+      2.07,
+      2.3
      ],
-     "hot": false,
+     "hot": true,
      "out": "",
      "ros": 60.6,
      "slot": "D"
@@ -11382,7 +11702,7 @@
      "f": [
       0.53,
       0.73,
-      1.65
+      1.72
      ],
      "hot": false,
      "out": "",
@@ -11392,7 +11712,7 @@
    ]
   }
  ],
- "light_nights": 58,
+ "light_nights": 57,
  "where_you_rank": {
   "F": {
    "quality": 20.0,
@@ -11449,9 +11769,9 @@
    "gp": 37,
    "fp": 63.2,
    "f": [
-    2.27,
+    3.0,
     2.74,
-    1.84
+    1.83
    ],
    "hot": true,
    "out": "",
@@ -11470,7 +11790,7 @@
     "model": 1.98,
     "espn": 1.79,
     "pace": 1.99,
-    "l15": 1.65
+    "l15": 1.68
    },
    "cons": 1.89,
    "dis": 0.11,
@@ -11478,9 +11798,9 @@
    "gp": 39,
    "fp": 77.8,
    "f": [
-    1.6,
-    1.65,
-    1.56
+    1.0,
+    1.68,
+    1.58
    ],
    "hot": false,
    "out": "",
@@ -11499,7 +11819,7 @@
     "model": 1.88,
     "espn": 1.86,
     "pace": 2.11,
-    "l15": 0.9
+    "l15": 0.78
    },
    "cons": 1.87,
    "dis": 0.13,
@@ -11507,9 +11827,9 @@
    "gp": 38,
    "fp": 80.0,
    "f": [
-    1.47,
-    0.9,
-    1.77
+    2.15,
+    0.78,
+    1.61
    ],
    "hot": false,
    "out": "",
@@ -11562,7 +11882,7 @@
     "model": 1.59,
     "espn": null,
     "pace": 1.74,
-    "l15": 1.57
+    "l15": 1.12
    },
    "cons": 1.59,
    "dis": 0.1,
@@ -11571,8 +11891,8 @@
    "fp": 48.8,
    "f": [
     1.3,
-    1.57,
-    1.95
+    1.12,
+    1.68
    ],
    "hot": false,
    "out": "",
@@ -11636,7 +11956,7 @@
    "f": [
     0.25,
     1.08,
-    1.25
+    1.32
    ],
    "hot": false,
    "out": "",
@@ -11658,7 +11978,7 @@
     "model": 1.76,
     "espn": 1.72,
     "pace": 1.71,
-    "l15": 1.57
+    "l15": 1.66
    },
    "cons": 1.72,
    "dis": 0.03,
@@ -11667,8 +11987,8 @@
    "fp": 58.3,
    "f": [
     1.75,
-    1.57,
-    1.62
+    1.66,
+    1.54
    ],
    "hot": false,
    "out": "",
@@ -11680,7 +12000,6 @@
  ],
  "goalie_days": {
   "days": [
-   "Fri 25",
    "Sat 26",
    "Sun 27"
   ],
@@ -11690,10 +12009,6 @@
     "team": "BOS",
     "out": "",
     "cells": [
-     {
-      "opp": "",
-      "status": ""
-     },
      {
       "opp": "NYI",
       "status": ""
@@ -11709,10 +12024,6 @@
     "team": "NJ",
     "out": "",
     "cells": [
-     {
-      "opp": "",
-      "status": ""
-     },
      {
       "opp": "BUF",
       "status": ""
@@ -11765,6 +12076,10 @@
   {
    "label": "Fri 5PM",
    "p": 0.74
+  },
+  {
+   "label": "Sat 8AM",
+   "p": 0.74
   }
  ],
  "trending": [],
@@ -11792,7 +12107,7 @@
    "f": [
     4.03,
     2.23,
-    1.78
+    1.9
    ],
    "hot": true,
    "out": "",
@@ -11806,8 +12121,8 @@
      6
     ],
     "l30": [
-     1.78,
-     13
+     1.9,
+     12
     ],
     "season": [
      1.21,
@@ -11816,202 +12131,6 @@
    },
    "g_this": 1,
    "g_next": 3,
-   "waiver": ""
-  },
-  {
-   "id": 4874870,
-   "name": "Josh Doan",
-   "pos": "LW/RW",
-   "group": "F",
-   "team": "BUF",
-   "injury": "",
-   "rate": 1.54,
-   "src": {
-    "sheet": 1.72,
-    "model": 1.54,
-    "espn": 1.45,
-    "pace": 1.27,
-    "l15": 2.14
-   },
-   "cons": 1.5,
-   "dis": 0.18,
-   "exp_game": 1.45,
-   "gp": 37,
-   "fp": 47.0,
-   "f": [
-    3.83,
-    2.14,
-    1.75
-   ],
-   "hot": true,
-   "out": "",
-   "form": {
-    "l7": [
-     3.83,
-     3
-    ],
-    "l15": [
-     2.14,
-     7
-    ],
-    "l30": [
-     1.75,
-     13
-    ],
-    "season": [
-     1.27,
-     37
-    ]
-   },
-   "g_this": 1,
-   "g_next": 3,
-   "waiver": ""
-  },
-  {
-   "id": 5188344,
-   "name": "Quinn Finley",
-   "pos": "LW",
-   "group": "F",
-   "team": "NYI",
-   "injury": "",
-   "rate": 0.2,
-   "src": {
-    "sheet": null,
-    "model": 0.2,
-    "espn": null,
-    "pace": 2.03,
-    "l15": 2.03
-   },
-   "cons": 2.03,
-   "dis": 0.9,
-   "exp_game": 0.19,
-   "gp": 6,
-   "fp": 12.2,
-   "f": [
-    3.63,
-    2.03,
-    2.03
-   ],
-   "hot": true,
-   "out": "",
-   "form": {
-    "l7": [
-     3.63,
-     3
-    ],
-    "l15": [
-     2.03,
-     6
-    ],
-    "l30": [
-     2.03,
-     6
-    ],
-    "season": [
-     2.03,
-     6
-    ]
-   },
-   "g_this": 2,
-   "g_next": 2,
-   "waiver": ""
-  },
-  {
-   "id": 3115035,
-   "name": "Christian Dvorak",
-   "pos": "C",
-   "group": "F",
-   "team": "PHI",
-   "injury": "",
-   "rate": 1.35,
-   "src": {
-    "sheet": 1.27,
-    "model": 1.35,
-    "espn": 1.39,
-    "pace": 1.46,
-    "l15": 2.57
-   },
-   "cons": 1.43,
-   "dis": 0.08,
-   "exp_game": 1.28,
-   "gp": 39,
-   "fp": 57.0,
-   "f": [
-    3.23,
-    2.57,
-    1.7
-   ],
-   "hot": true,
-   "out": "",
-   "form": {
-    "l7": [
-     3.23,
-     3
-    ],
-    "l15": [
-     2.57,
-     6
-    ],
-    "l30": [
-     1.7,
-     13
-    ],
-    "season": [
-     1.46,
-     39
-    ]
-   },
-   "g_this": 1,
-   "g_next": 3,
-   "waiver": ""
-  },
-  {
-   "id": 4565224,
-   "name": "Kirby Dach",
-   "pos": "C/RW",
-   "group": "F",
-   "team": "DET",
-   "injury": "",
-   "rate": 1.12,
-   "src": {
-    "sheet": 1.18,
-    "model": 1.12,
-    "espn": null,
-    "pace": 1.02,
-    "l15": 1.64
-   },
-   "cons": 1.12,
-   "dis": 0.09,
-   "exp_game": 0.89,
-   "gp": 36,
-   "fp": 36.9,
-   "f": [
-    3.23,
-    1.64,
-    1.13
-   ],
-   "hot": true,
-   "out": "",
-   "form": {
-    "l7": [
-     3.23,
-     3
-    ],
-    "l15": [
-     1.64,
-     7
-    ],
-    "l30": [
-     1.13,
-     14
-    ],
-    "season": [
-     1.02,
-     36
-    ]
-   },
-   "g_this": 1,
-   "g_next": 4,
    "waiver": ""
   },
   {
@@ -12027,7 +12146,7 @@
     "model": 1.38,
     "espn": null,
     "pace": 1.68,
-    "l15": 2.23
+    "l15": 2.02
    },
    "cons": 1.68,
    "dis": 0.18,
@@ -12036,8 +12155,8 @@
    "fp": 65.5,
    "f": [
     2.63,
-    2.23,
-    1.85
+    2.02,
+    1.78
    ],
    "hot": true,
    "out": "",
@@ -12047,113 +12166,15 @@
      3
     ],
     "l15": [
-     2.23,
-     6
+     2.02,
+     5
     ],
     "l30": [
-     1.85,
-     14
-    ],
-    "season": [
-     1.68,
-     39
-    ]
-   },
-   "g_this": 1,
-   "g_next": 3,
-   "waiver": ""
-  },
-  {
-   "id": 5291952,
-   "name": "Victor Eklund",
-   "pos": "LW",
-   "group": "F",
-   "team": "NYI",
-   "injury": "",
-   "rate": 0.62,
-   "src": {
-    "sheet": null,
-    "model": 0.62,
-    "espn": null,
-    "pace": 1.56,
-    "l15": 1.91
-   },
-   "cons": 1.56,
-   "dis": 0.6,
-   "exp_game": 0.59,
-   "gp": 37,
-   "fp": 57.8,
-   "f": [
-    2.6,
-    1.91,
-    1.49
-   ],
-   "hot": true,
-   "out": "",
-   "form": {
-    "l7": [
-     2.6,
-     3
-    ],
-    "l15": [
-     1.91,
-     7
-    ],
-    "l30": [
-     1.49,
-     14
-    ],
-    "season": [
-     1.56,
-     37
-    ]
-   },
-   "g_this": 2,
-   "g_next": 2,
-   "waiver": ""
-  },
-  {
-   "id": 3042063,
-   "name": "Ryan Hartman",
-   "pos": "C",
-   "group": "F",
-   "team": "MIN",
-   "injury": "",
-   "rate": 1.66,
-   "src": {
-    "sheet": 1.87,
-    "model": 1.66,
-    "espn": 1.8,
-    "pace": 1.34,
-    "l15": 2.53
-   },
-   "cons": 1.73,
-   "dis": 0.27,
-   "exp_game": 1.61,
-   "gp": 39,
-   "fp": 52.3,
-   "f": [
-    2.57,
-    2.53,
-    1.99
-   ],
-   "hot": true,
-   "out": "",
-   "form": {
-    "l7": [
-     2.57,
-     3
-    ],
-    "l15": [
-     2.53,
-     6
-    ],
-    "l30": [
-     1.99,
+     1.78,
      13
     ],
     "season": [
-     1.34,
+     1.68,
      39
     ]
    },
@@ -12174,7 +12195,7 @@
     "model": 1.4,
     "espn": 1.38,
     "pace": 1.54,
-    "l15": 1.77
+    "l15": 1.8
    },
    "cons": 1.47,
    "dis": 0.11,
@@ -12183,8 +12204,8 @@
    "fp": 52.3,
    "f": [
     2.57,
-    1.77,
-    1.62
+    1.8,
+    1.71
    ],
    "hot": true,
    "out": "",
@@ -12194,12 +12215,12 @@
      3
     ],
     "l15": [
-     1.77,
-     8
+     1.8,
+     7
     ],
     "l30": [
-     1.62,
-     14
+     1.71,
+     13
     ],
     "season": [
      1.54,
@@ -12223,17 +12244,17 @@
     "model": 1.43,
     "espn": 1.96,
     "pace": 1.35,
-    "l15": 1.55
+    "l15": 1.53
    },
-   "cons": 1.49,
+   "cons": 1.48,
    "dis": 0.41,
    "exp_game": 1.29,
    "gp": 36,
    "fp": 48.5,
    "f": [
     2.53,
-    1.55,
-    1.43
+    1.53,
+    1.51
    ],
    "hot": false,
    "out": "",
@@ -12243,12 +12264,12 @@
      3
     ],
     "l15": [
-     1.55,
-     8
+     1.53,
+     7
     ],
     "l30": [
-     1.43,
-     14
+     1.51,
+     13
     ],
     "season": [
      1.35,
@@ -12272,17 +12293,17 @@
     "model": 1.39,
     "espn": 1.56,
     "pace": 1.14,
-    "l15": 1.49
+    "l15": 1.41
    },
-   "cons": 1.44,
-   "dis": 0.29,
+   "cons": 1.4,
+   "dis": 0.3,
    "exp_game": 1.39,
    "gp": 25,
    "fp": 28.6,
    "f": [
     2.5,
-    1.49,
-    1.21
+    1.41,
+    1.28
    ],
    "hot": false,
    "out": "",
@@ -12292,12 +12313,12 @@
      3
     ],
     "l15": [
-     1.49,
-     8
+     1.41,
+     7
     ],
     "l30": [
-     1.21,
-     14
+     1.28,
+     13
     ],
     "season": [
      1.14,
@@ -12306,6 +12327,398 @@
    },
    "g_this": 2,
    "g_next": 4,
+   "waiver": ""
+  },
+  {
+   "id": 5080156,
+   "name": "Denton Mateychuk",
+   "pos": "D",
+   "group": "D",
+   "team": "CBJ",
+   "injury": "",
+   "rate": 1.47,
+   "src": {
+    "sheet": 1.58,
+    "model": 1.47,
+    "espn": null,
+    "pace": 1.33,
+    "l15": 1.53
+   },
+   "cons": 1.47,
+   "dis": 0.09,
+   "exp_game": 1.36,
+   "gp": 32,
+   "fp": 42.6,
+   "f": [
+    2.3,
+    1.53,
+    1.31
+   ],
+   "hot": false,
+   "out": "",
+   "form": {
+    "l7": [
+     2.3,
+     3
+    ],
+    "l15": [
+     1.53,
+     7
+    ],
+    "l30": [
+     1.31,
+     10
+    ],
+    "season": [
+     1.33,
+     32
+    ]
+   },
+   "g_this": 2,
+   "g_next": 4,
+   "waiver": ""
+  },
+  {
+   "id": 5560,
+   "name": "Mats Zuccarello",
+   "pos": "LW/RW",
+   "group": "F",
+   "team": "LA",
+   "injury": "",
+   "rate": 1.3,
+   "src": {
+    "sheet": 1.36,
+    "model": 1.3,
+    "espn": 1.63,
+    "pace": 1.16,
+    "l15": 1.26
+   },
+   "cons": 1.28,
+   "dis": 0.37,
+   "exp_game": 1.22,
+   "gp": 26,
+   "fp": 30.2,
+   "f": [
+    2.23,
+    1.26,
+    1.38
+   ],
+   "hot": false,
+   "out": "",
+   "form": {
+    "l7": [
+     2.23,
+     3
+    ],
+    "l15": [
+     1.26,
+     7
+    ],
+    "l30": [
+     1.38,
+     13
+    ],
+    "season": [
+     1.16,
+     26
+    ]
+   },
+   "g_this": 1,
+   "g_next": 3,
+   "waiver": ""
+  },
+  {
+   "id": 2593311,
+   "name": "Erik Haula",
+   "pos": "C",
+   "group": "F",
+   "team": "LA",
+   "injury": "",
+   "rate": 1.31,
+   "src": {
+    "sheet": 1.22,
+    "model": 1.31,
+    "espn": 1.35,
+    "pace": 1.46,
+    "l15": 1.64
+   },
+   "cons": 1.4,
+   "dis": 0.11,
+   "exp_game": 1.29,
+   "gp": 35,
+   "fp": 51.1,
+   "f": [
+    2.2,
+    1.64,
+    1.65
+   ],
+   "hot": true,
+   "out": "",
+   "form": {
+    "l7": [
+     2.2,
+     3
+    ],
+    "l15": [
+     1.64,
+     7
+    ],
+    "l30": [
+     1.65,
+     13
+    ],
+    "season": [
+     1.46,
+     35
+    ]
+   },
+   "g_this": 1,
+   "g_next": 3,
+   "waiver": ""
+  },
+  {
+   "id": 4565246,
+   "name": "Connor McMichael",
+   "pos": "C",
+   "group": "F",
+   "team": "STL",
+   "injury": "",
+   "rate": 1.31,
+   "src": {
+    "sheet": 1.44,
+    "model": 1.31,
+    "espn": 1.37,
+    "pace": 1.09,
+    "l15": 1.41
+   },
+   "cons": 1.34,
+   "dis": 0.21,
+   "exp_game": 1.31,
+   "gp": 34,
+   "fp": 37.1,
+   "f": [
+    2.13,
+    1.41,
+    1.12
+   ],
+   "hot": false,
+   "out": "",
+   "form": {
+    "l7": [
+     2.13,
+     3
+    ],
+    "l15": [
+     1.41,
+     7
+    ],
+    "l30": [
+     1.12,
+     12
+    ],
+    "season": [
+     1.09,
+     34
+    ]
+   },
+   "g_this": 1,
+   "g_next": 4,
+   "waiver": ""
+  },
+  {
+   "id": 4697438,
+   "name": "JJ Peterka",
+   "pos": "RW",
+   "group": "F",
+   "team": "BOS",
+   "injury": "",
+   "rate": 1.63,
+   "src": {
+    "sheet": 1.63,
+    "model": 1.63,
+    "espn": 1.37,
+    "pace": 1.63,
+    "l15": 1.74
+   },
+   "cons": 1.63,
+   "dis": 0.16,
+   "exp_game": 1.63,
+   "gp": 37,
+   "fp": 60.3,
+   "f": [
+    2.0,
+    1.74,
+    2.17
+   ],
+   "hot": true,
+   "out": "",
+   "form": {
+    "l7": [
+     2.0,
+     3
+    ],
+    "l15": [
+     1.74,
+     7
+    ],
+    "l30": [
+     2.17,
+     13
+    ],
+    "season": [
+     1.63,
+     37
+    ]
+   },
+   "g_this": 2,
+   "g_next": 3,
+   "waiver": ""
+  },
+  {
+   "id": 4233878,
+   "name": "Dylan Samberg",
+   "pos": "D",
+   "group": "D",
+   "team": "WPG",
+   "injury": "",
+   "rate": 1.54,
+   "src": {
+    "sheet": 1.49,
+    "model": 1.54,
+    "espn": null,
+    "pace": 1.59,
+    "l15": 1.72
+   },
+   "cons": 1.59,
+   "dis": 0.03,
+   "exp_game": 1.46,
+   "gp": 39,
+   "fp": 62.1,
+   "f": [
+    1.97,
+    1.72,
+    1.68
+   ],
+   "hot": false,
+   "out": "",
+   "form": {
+    "l7": [
+     1.97,
+     3
+    ],
+    "l15": [
+     1.72,
+     5
+    ],
+    "l30": [
+     1.68,
+     13
+    ],
+    "season": [
+     1.59,
+     39
+    ]
+   },
+   "g_this": 1,
+   "g_next": 3,
+   "waiver": ""
+  },
+  {
+   "id": 4233884,
+   "name": "Mario Ferraro",
+   "pos": "D",
+   "group": "D",
+   "team": "WPG",
+   "injury": "",
+   "rate": 1.33,
+   "src": {
+    "sheet": 1.26,
+    "model": 1.33,
+    "espn": 1.5,
+    "pace": 1.39,
+    "l15": 1.38
+   },
+   "cons": 1.39,
+   "dis": 0.12,
+   "exp_game": 1.33,
+   "gp": 39,
+   "fp": 54.4,
+   "f": [
+    1.93,
+    1.38,
+    1.41
+   ],
+   "hot": false,
+   "out": "",
+   "form": {
+    "l7": [
+     1.93,
+     3
+    ],
+    "l15": [
+     1.38,
+     5
+    ],
+    "l30": [
+     1.41,
+     13
+    ],
+    "season": [
+     1.39,
+     39
+    ]
+   },
+   "g_this": 1,
+   "g_next": 3,
+   "waiver": ""
+  },
+  {
+   "id": 3115035,
+   "name": "Christian Dvorak",
+   "pos": "C",
+   "group": "F",
+   "team": "PHI",
+   "injury": "",
+   "rate": 1.35,
+   "src": {
+    "sheet": 1.27,
+    "model": 1.35,
+    "espn": 1.39,
+    "pace": 1.46,
+    "l15": 2.57
+   },
+   "cons": 1.43,
+   "dis": 0.08,
+   "exp_game": 1.28,
+   "gp": 39,
+   "fp": 57.0,
+   "f": [
+    3.25,
+    2.57,
+    1.72
+   ],
+   "hot": true,
+   "out": "",
+   "form": {
+    "l7": [
+     3.25,
+     2
+    ],
+    "l15": [
+     2.57,
+     6
+    ],
+    "l30": [
+     1.72,
+     12
+    ],
+    "season": [
+     1.46,
+     39
+    ]
+   },
+   "g_this": 1,
+   "g_next": 3,
    "waiver": ""
   },
   {
@@ -12329,24 +12742,24 @@
    "gp": 35,
    "fp": 48.1,
    "f": [
-    2.33,
+    0.35,
     2.27,
-    1.62
+    1.74
    ],
    "hot": true,
    "out": "",
    "form": {
     "l7": [
-     2.33,
-     3
+     0.35,
+     2
     ],
     "l15": [
      2.27,
      6
     ],
     "l30": [
-     1.62,
-     13
+     1.74,
+     12
     ],
     "season": [
      1.37,
@@ -12358,52 +12771,101 @@
    "waiver": ""
   },
   {
-   "id": 3151784,
-   "name": "Gustav Forsling",
-   "pos": "D",
-   "group": "D",
-   "team": "FLA",
+   "id": 4874870,
+   "name": "Josh Doan",
+   "pos": "LW/RW",
+   "group": "F",
+   "team": "BUF",
    "injury": "",
-   "rate": 1.23,
+   "rate": 1.54,
    "src": {
-    "sheet": 1.37,
-    "model": 1.23,
-    "espn": 1.29,
-    "pace": 1.09,
-    "l15": 2.07
+    "sheet": 1.72,
+    "model": 1.54,
+    "espn": 1.45,
+    "pace": 1.27,
+    "l15": 2.13
    },
-   "cons": 1.26,
-   "dis": 0.16,
-   "exp_game": 1.23,
-   "gp": 36,
-   "fp": 39.2,
+   "cons": 1.5,
+   "dis": 0.18,
+   "exp_game": 1.45,
+   "gp": 37,
+   "fp": 47.0,
    "f": [
-    2.7,
-    2.07,
-    1.44
+    4.35,
+    2.13,
+    1.81
    ],
    "hot": true,
    "out": "",
    "form": {
     "l7": [
-     2.7,
+     4.35,
      2
     ],
     "l15": [
-     2.07,
+     2.13,
      6
     ],
     "l30": [
-     1.44,
-     13
+     1.81,
+     12
     ],
     "season": [
-     1.09,
-     36
+     1.27,
+     37
     ]
    },
    "g_this": 1,
-   "g_next": 4,
+   "g_next": 3,
+   "waiver": ""
+  },
+  {
+   "id": 5149158,
+   "name": "Dmitri Simashev",
+   "pos": "D",
+   "group": "D",
+   "team": "UTA",
+   "injury": "",
+   "rate": 1.18,
+   "src": {
+    "sheet": 0.98,
+    "model": 1.18,
+    "espn": null,
+    "pace": 1.37,
+    "l15": 2.12
+   },
+   "cons": 1.37,
+   "dis": 0.14,
+   "exp_game": 0.89,
+   "gp": 39,
+   "fp": 53.4,
+   "f": [
+    1.25,
+    2.12,
+    1.77
+   ],
+   "hot": true,
+   "out": "",
+   "form": {
+    "l7": [
+     1.25,
+     2
+    ],
+    "l15": [
+     2.12,
+     6
+    ],
+    "l30": [
+     1.77,
+     13
+    ],
+    "season": [
+     1.37,
+     39
+    ]
+   },
+   "g_this": 1,
+   "g_next": 3,
    "waiver": ""
   },
   {
@@ -12427,763 +12889,28 @@
    "gp": 38,
    "fp": 58.3,
    "f": [
-    1.1,
+    0.25,
     2.05,
-    1.83
+    1.77
    ],
    "hot": true,
    "out": "",
    "form": {
     "l7": [
-     1.1,
-     3
+     0.25,
+     2
     ],
     "l15": [
      2.05,
      6
     ],
     "l30": [
-     1.83,
-     13
+     1.77,
+     12
     ],
     "season": [
      1.53,
      38
-    ]
-   },
-   "g_this": 1,
-   "g_next": 3,
-   "waiver": ""
-  },
-  {
-   "id": 3042055,
-   "name": "Shea Theodore",
-   "pos": "D",
-   "group": "D",
-   "team": "VGK",
-   "injury": "",
-   "rate": 1.73,
-   "src": {
-    "sheet": 1.93,
-    "model": 1.73,
-    "espn": 1.6,
-    "pace": 1.54,
-    "l15": 2.0
-   },
-   "cons": 1.67,
-   "dis": 0.12,
-   "exp_game": 1.61,
-   "gp": 38,
-   "fp": 58.4,
-   "f": [
-    1.9,
-    2.0,
-    1.87
-   ],
-   "hot": false,
-   "out": "",
-   "form": {
-    "l7": [
-     1.9,
-     3
-    ],
-    "l15": [
-     2.0,
-     6
-    ],
-    "l30": [
-     1.87,
-     12
-    ],
-    "season": [
-     1.54,
-     38
-    ]
-   },
-   "g_this": 1,
-   "g_next": 4,
-   "waiver": ""
-  },
-  {
-   "id": 4697413,
-   "name": "Mavrik Bourque",
-   "pos": "C/RW",
-   "group": "F",
-   "team": "NSH",
-   "injury": "",
-   "rate": 1.26,
-   "src": {
-    "sheet": 1.34,
-    "model": 1.26,
-    "espn": 1.16,
-    "pace": 1.13,
-    "l15": 2.0
-   },
-   "cons": 1.21,
-   "dis": 0.11,
-   "exp_game": 1.26,
-   "gp": 32,
-   "fp": 36.2,
-   "f": [
-    1.37,
-    2.0,
-    1.86
-   ],
-   "hot": true,
-   "out": "",
-   "form": {
-    "l7": [
-     1.37,
-     3
-    ],
-    "l15": [
-     2.0,
-     6
-    ],
-    "l30": [
-     1.86,
-     13
-    ],
-    "season": [
-     1.13,
-     32
-    ]
-   },
-   "g_this": 1,
-   "g_next": 4,
-   "waiver": ""
-  },
-  {
-   "id": 4697438,
-   "name": "JJ Peterka",
-   "pos": "RW",
-   "group": "F",
-   "team": "BOS",
-   "injury": "",
-   "rate": 1.63,
-   "src": {
-    "sheet": 1.63,
-    "model": 1.63,
-    "espn": 1.37,
-    "pace": 1.63,
-    "l15": 1.99
-   },
-   "cons": 1.63,
-   "dis": 0.16,
-   "exp_game": 1.63,
-   "gp": 37,
-   "fp": 60.3,
-   "f": [
-    2.0,
-    1.99,
-    2.06
-   ],
-   "hot": true,
-   "out": "",
-   "form": {
-    "l7": [
-     2.0,
-     3
-    ],
-    "l15": [
-     1.99,
-     8
-    ],
-    "l30": [
-     2.06,
-     14
-    ],
-    "season": [
-     1.63,
-     37
-    ]
-   },
-   "g_this": 2,
-   "g_next": 3,
-   "waiver": ""
-  },
-  {
-   "id": 5136616,
-   "name": "T.J. Hughes",
-   "pos": "RW",
-   "group": "F",
-   "team": "COL",
-   "injury": "",
-   "rate": 0.58,
-   "src": {
-    "sheet": null,
-    "model": 0.58,
-    "espn": null,
-    "pace": 1.48,
-    "l15": 1.88
-   },
-   "cons": 1.48,
-   "dis": 0.61,
-   "exp_game": 0.55,
-   "gp": 36,
-   "fp": 53.4,
-   "f": [
-    3.7,
-    1.88,
-    1.98
-   ],
-   "hot": true,
-   "out": "",
-   "form": {
-    "l7": [
-     3.7,
-     2
-    ],
-    "l15": [
-     1.88,
-     5
-    ],
-    "l30": [
-     1.98,
-     13
-    ],
-    "season": [
-     1.48,
-     36
-    ]
-   },
-   "g_this": 1,
-   "g_next": 3,
-   "waiver": ""
-  },
-  {
-   "id": 5202,
-   "name": "Brayden McNabb",
-   "pos": "D",
-   "group": "D",
-   "team": "VGK",
-   "injury": "",
-   "rate": 1.59,
-   "src": {
-    "sheet": 1.59,
-    "model": 1.59,
-    "espn": null,
-    "pace": 1.6,
-    "l15": 1.32
-   },
-   "cons": 1.59,
-   "dis": 0.0,
-   "exp_game": 1.57,
-   "gp": 38,
-   "fp": 60.8,
-   "f": [
-    1.83,
-    1.32,
-    1.97
-   ],
-   "hot": false,
-   "out": "",
-   "form": {
-    "l7": [
-     1.83,
-     3
-    ],
-    "l15": [
-     1.32,
-     6
-    ],
-    "l30": [
-     1.97,
-     12
-    ],
-    "season": [
-     1.6,
-     38
-    ]
-   },
-   "g_this": 1,
-   "g_next": 4,
-   "waiver": ""
-  },
-  {
-   "id": 3942924,
-   "name": "Matt Roy",
-   "pos": "D",
-   "group": "D",
-   "team": "WSH",
-   "injury": "",
-   "rate": 1.59,
-   "src": {
-    "sheet": 1.47,
-    "model": 1.59,
-    "espn": null,
-    "pace": 1.74,
-    "l15": 1.57
-   },
-   "cons": 1.59,
-   "dis": 0.1,
-   "exp_game": 1.59,
-   "gp": 28,
-   "fp": 48.8,
-   "f": [
-    1.3,
-    1.57,
-    1.95
-   ],
-   "hot": false,
-   "out": "",
-   "form": {
-    "l7": [
-     1.3,
-     2
-    ],
-    "l15": [
-     1.57,
-     6
-    ],
-    "l30": [
-     1.95,
-     13
-    ],
-    "season": [
-     1.74,
-     28
-    ]
-   },
-   "g_this": 1,
-   "g_next": 4,
-   "waiver": ""
-  },
-  {
-   "id": 3904190,
-   "name": "Jonas Siegenthaler",
-   "pos": "D",
-   "group": "D",
-   "team": "NJ",
-   "injury": "",
-   "rate": 1.31,
-   "src": {
-    "sheet": 1.23,
-    "model": 1.31,
-    "espn": null,
-    "pace": 1.38,
-    "l15": 1.25
-   },
-   "cons": 1.31,
-   "dis": 0.06,
-   "exp_game": 1.24,
-   "gp": 38,
-   "fp": 52.4,
-   "f": [
-    1.47,
-    1.25,
-    1.86
-   ],
-   "hot": true,
-   "out": "",
-   "form": {
-    "l7": [
-     1.47,
-     3
-    ],
-    "l15": [
-     1.25,
-     6
-    ],
-    "l30": [
-     1.86,
-     14
-    ],
-    "season": [
-     1.38,
-     38
-    ]
-   },
-   "g_this": 2,
-   "g_next": 3,
-   "waiver": ""
-  },
-  {
-   "id": 5149158,
-   "name": "Dmitri Simashev",
-   "pos": "D",
-   "group": "D",
-   "team": "UTA",
-   "injury": "",
-   "rate": 1.18,
-   "src": {
-    "sheet": 0.98,
-    "model": 1.18,
-    "espn": null,
-    "pace": 1.37,
-    "l15": 1.97
-   },
-   "cons": 1.37,
-   "dis": 0.14,
-   "exp_game": 0.89,
-   "gp": 39,
-   "fp": 53.4,
-   "f": [
-    1.25,
-    1.97,
-    1.81
-   ],
-   "hot": true,
-   "out": "",
-   "form": {
-    "l7": [
-     1.25,
-     2
-    ],
-    "l15": [
-     1.97,
-     7
-    ],
-    "l30": [
-     1.81,
-     14
-    ],
-    "season": [
-     1.37,
-     39
-    ]
-   },
-   "g_this": 1,
-   "g_next": 3,
-   "waiver": ""
-  },
-  {
-   "id": 4565255,
-   "name": "Shane Pinto",
-   "pos": "C/RW",
-   "group": "F",
-   "team": "OTT",
-   "injury": "",
-   "rate": 1.76,
-   "src": {
-    "sheet": 1.69,
-    "model": 1.76,
-    "espn": 1.68,
-    "pace": 1.86,
-    "l15": 1.84
-   },
-   "cons": 1.8,
-   "dis": 0.1,
-   "exp_game": 1.65,
-   "gp": 38,
-   "fp": 70.5,
-   "f": [
-    1.0,
-    1.84,
-    1.77
-   ],
-   "hot": false,
-   "out": "",
-   "form": {
-    "l7": [
-     1.0,
-     2
-    ],
-    "l15": [
-     1.84,
-     5
-    ],
-    "l30": [
-     1.77,
-     13
-    ],
-    "season": [
-     1.86,
-     38
-    ]
-   },
-   "g_this": 1,
-   "g_next": 3,
-   "waiver": ""
-  },
-  {
-   "id": 3114741,
-   "name": "Nikolaj Ehlers",
-   "pos": "LW",
-   "group": "F",
-   "team": "CAR",
-   "injury": "",
-   "rate": 1.84,
-   "src": {
-    "sheet": 1.89,
-    "model": 1.84,
-    "espn": 1.83,
-    "pace": 1.74,
-    "l15": 1.4
-   },
-   "cons": 1.79,
-   "dis": 0.05,
-   "exp_game": 1.84,
-   "gp": 28,
-   "fp": 48.8,
-   "f": [
-    1.15,
-    1.4,
-    null
-   ],
-   "hot": false,
-   "out": "",
-   "form": {
-    "l7": [
-     1.15,
-     2
-    ],
-    "l15": [
-     1.4,
-     5
-    ],
-    "l30": [
-     1.4,
-     5
-    ],
-    "season": [
-     1.74,
-     28
-    ]
-   },
-   "g_this": 1,
-   "g_next": 4,
-   "waiver": ""
-  },
-  {
-   "id": 4781553,
-   "name": "Kent Johnson",
-   "pos": "LW/RW",
-   "group": "F",
-   "team": "CBJ",
-   "injury": "",
-   "rate": 1.44,
-   "src": {
-    "sheet": 1.26,
-    "model": 1.44,
-    "espn": 1.27,
-    "pace": 1.74,
-    "l15": 1.05
-   },
-   "cons": 1.36,
-   "dis": 0.34,
-   "exp_game": 1.36,
-   "gp": 36,
-   "fp": 62.5,
-   "f": [
-    1.07,
-    1.05,
-    1.29
-   ],
-   "hot": false,
-   "out": "",
-   "form": {
-    "l7": [
-     1.07,
-     3
-    ],
-    "l15": [
-     1.05,
-     8
-    ],
-    "l30": [
-     1.29,
-     14
-    ],
-    "season": [
-     1.74,
-     36
-    ]
-   },
-   "g_this": 2,
-   "g_next": 4,
-   "waiver": ""
-  },
-  {
-   "id": 4997137,
-   "name": "Ian Moore",
-   "pos": "D",
-   "group": "D",
-   "team": "ANA",
-   "injury": "",
-   "rate": 1.33,
-   "src": {
-    "sheet": 1.14,
-    "model": 1.33,
-    "espn": null,
-    "pace": 1.72,
-    "l15": 1.31
-   },
-   "cons": 1.33,
-   "dis": 0.29,
-   "exp_game": 1.26,
-   "gp": 19,
-   "fp": 32.6,
-   "f": [
-    1.3,
-    1.31,
-    1.45
-   ],
-   "hot": false,
-   "out": "",
-   "form": {
-    "l7": [
-     1.3,
-     3
-    ],
-    "l15": [
-     1.31,
-     7
-    ],
-    "l30": [
-     1.45,
-     14
-    ],
-    "season": [
-     1.72,
-     19
-    ]
-   },
-   "g_this": 1,
-   "g_next": 3,
-   "waiver": ""
-  },
-  {
-   "id": 3899933,
-   "name": "Dylan Strome",
-   "pos": "C",
-   "group": "F",
-   "team": "WSH",
-   "injury": "",
-   "rate": 1.76,
-   "src": {
-    "sheet": 1.79,
-    "model": 1.76,
-    "espn": 1.72,
-    "pace": 1.71,
-    "l15": 1.57
-   },
-   "cons": 1.72,
-   "dis": 0.03,
-   "exp_game": 1.76,
-   "gp": 34,
-   "fp": 58.3,
-   "f": [
-    1.75,
-    1.57,
-    1.62
-   ],
-   "hot": false,
-   "out": "",
-   "form": {
-    "l7": [
-     1.75,
-     2
-    ],
-    "l15": [
-     1.57,
-     6
-    ],
-    "l30": [
-     1.62,
-     13
-    ],
-    "season": [
-     1.71,
-     34
-    ]
-   },
-   "g_this": 1,
-   "g_next": 4,
-   "waiver": ""
-  },
-  {
-   "id": 3899979,
-   "name": "Brock Boeser",
-   "pos": "RW",
-   "group": "F",
-   "team": "VAN",
-   "injury": "",
-   "rate": 1.7,
-   "src": {
-    "sheet": 1.7,
-    "model": 1.7,
-    "espn": 1.68,
-    "pace": 1.71,
-    "l15": 0.5
-   },
-   "cons": 1.69,
-   "dis": 0.02,
-   "exp_game": 1.7,
-   "gp": 39,
-   "fp": 66.6,
-   "f": [
-    1.15,
-    0.5,
-    0.68
-   ],
-   "hot": false,
-   "out": "",
-   "form": {
-    "l7": [
-     1.15,
-     2
-    ],
-    "l15": [
-     0.5,
-     6
-    ],
-    "l30": [
-     0.68,
-     13
-    ],
-    "season": [
-     1.71,
-     39
-    ]
-   },
-   "g_this": 1,
-   "g_next": 4,
-   "waiver": ""
-  },
-  {
-   "id": 3904183,
-   "name": "Roope Hintz",
-   "pos": "C",
-   "group": "F",
-   "team": "DAL",
-   "injury": "",
-   "rate": 1.79,
-   "src": {
-    "sheet": 1.86,
-    "model": 1.79,
-    "espn": 1.9,
-    "pace": 1.68,
-    "l15": 1.23
-   },
-   "cons": 1.73,
-   "dis": 0.13,
-   "exp_game": 1.7,
-   "gp": 36,
-   "fp": 60.4,
-   "f": [
-    0.8,
-    1.23,
-    1.35
-   ],
-   "hot": false,
-   "out": "",
-   "form": {
-    "l7": [
-     0.8,
-     3
-    ],
-    "l15": [
-     1.23,
-     6
-    ],
-    "l30": [
-     1.35,
-     13
-    ],
-    "season": [
-     1.68,
-     36
     ]
    },
    "g_this": 1,
@@ -13240,6 +12967,545 @@
    "waiver": ""
   },
   {
+   "id": 5080211,
+   "name": "Luca Del Bel Belluz",
+   "pos": "C",
+   "group": "F",
+   "team": "CBJ",
+   "injury": "",
+   "rate": 0.38,
+   "src": {
+    "sheet": null,
+    "model": 0.38,
+    "espn": null,
+    "pace": 1.17,
+    "l15": 1.94
+   },
+   "cons": 1.17,
+   "dis": 0.67,
+   "exp_game": 0.36,
+   "gp": 27,
+   "fp": 31.5,
+   "f": [
+    1.1,
+    1.94,
+    1.6
+   ],
+   "hot": true,
+   "out": "",
+   "form": {
+    "l7": [
+     1.1,
+     3
+    ],
+    "l15": [
+     1.94,
+     7
+    ],
+    "l30": [
+     1.6,
+     13
+    ],
+    "season": [
+     1.17,
+     27
+    ]
+   },
+   "g_this": 2,
+   "g_next": 4,
+   "waiver": ""
+  },
+  {
+   "id": 3942292,
+   "name": "Vladislav Gavrikov",
+   "pos": "D",
+   "group": "D",
+   "team": "NYR",
+   "injury": "",
+   "rate": 1.4,
+   "src": {
+    "sheet": 1.34,
+    "model": 1.4,
+    "espn": 1.49,
+    "pace": 1.46,
+    "l15": 1.89
+   },
+   "cons": 1.47,
+   "dis": 0.06,
+   "exp_game": 1.4,
+   "gp": 38,
+   "fp": 55.5,
+   "f": [
+    1.7,
+    1.89,
+    1.34
+   ],
+   "hot": true,
+   "out": "",
+   "form": {
+    "l7": [
+     1.7,
+     2
+    ],
+    "l15": [
+     1.89,
+     7
+    ],
+    "l30": [
+     1.34,
+     14
+    ],
+    "season": [
+     1.46,
+     38
+    ]
+   },
+   "g_this": 1,
+   "g_next": 3,
+   "waiver": ""
+  },
+  {
+   "id": 4419682,
+   "name": "Noah Cates",
+   "pos": "C",
+   "group": "F",
+   "team": "PHI",
+   "injury": "",
+   "rate": 1.24,
+   "src": {
+    "sheet": 1.32,
+    "model": 1.24,
+    "espn": 1.35,
+    "pace": 1.12,
+    "l15": 1.8
+   },
+   "cons": 1.29,
+   "dis": 0.17,
+   "exp_game": 1.23,
+   "gp": 39,
+   "fp": 43.8,
+   "f": [
+    3.25,
+    1.8,
+    1.26
+   ],
+   "hot": true,
+   "out": "",
+   "form": {
+    "l7": [
+     3.25,
+     2
+    ],
+    "l15": [
+     1.8,
+     6
+    ],
+    "l30": [
+     1.26,
+     12
+    ],
+    "season": [
+     1.12,
+     39
+    ]
+   },
+   "g_this": 1,
+   "g_next": 3,
+   "waiver": ""
+  },
+  {
+   "id": 3042063,
+   "name": "Ryan Hartman",
+   "pos": "C",
+   "group": "F",
+   "team": "MIN",
+   "injury": "",
+   "rate": 1.66,
+   "src": {
+    "sheet": 1.87,
+    "model": 1.66,
+    "espn": 1.8,
+    "pace": 1.34,
+    "l15": 2.66
+   },
+   "cons": 1.73,
+   "dis": 0.27,
+   "exp_game": 1.61,
+   "gp": 39,
+   "fp": 52.3,
+   "f": [
+    0.9,
+    2.66,
+    2.14
+   ],
+   "hot": true,
+   "out": "",
+   "form": {
+    "l7": [
+     0.9,
+     2
+    ],
+    "l15": [
+     2.66,
+     5
+    ],
+    "l30": [
+     2.14,
+     12
+    ],
+    "season": [
+     1.34,
+     39
+    ]
+   },
+   "g_this": 1,
+   "g_next": 3,
+   "waiver": ""
+  },
+  {
+   "id": 5202,
+   "name": "Brayden McNabb",
+   "pos": "D",
+   "group": "D",
+   "team": "VGK",
+   "injury": "",
+   "rate": 1.59,
+   "src": {
+    "sheet": 1.59,
+    "model": 1.59,
+    "espn": null,
+    "pace": 1.6,
+    "l15": 1.32
+   },
+   "cons": 1.59,
+   "dis": 0.0,
+   "exp_game": 1.57,
+   "gp": 38,
+   "fp": 60.8,
+   "f": [
+    1.85,
+    1.32,
+    1.97
+   ],
+   "hot": false,
+   "out": "",
+   "form": {
+    "l7": [
+     1.85,
+     2
+    ],
+    "l15": [
+     1.32,
+     5
+    ],
+    "l30": [
+     1.97,
+     12
+    ],
+    "season": [
+     1.6,
+     38
+    ]
+   },
+   "g_this": 1,
+   "g_next": 4,
+   "waiver": ""
+  },
+  {
+   "id": 5136616,
+   "name": "T.J. Hughes",
+   "pos": "RW",
+   "group": "F",
+   "team": "COL",
+   "injury": "",
+   "rate": 0.58,
+   "src": {
+    "sheet": null,
+    "model": 0.58,
+    "espn": null,
+    "pace": 1.48,
+    "l15": 1.88
+   },
+   "cons": 1.48,
+   "dis": 0.61,
+   "exp_game": 0.55,
+   "gp": 36,
+   "fp": 53.4,
+   "f": [
+    null,
+    1.88,
+    1.91
+   ],
+   "hot": true,
+   "out": "",
+   "form": {
+    "l7": [
+     4.0,
+     1
+    ],
+    "l15": [
+     1.88,
+     5
+    ],
+    "l30": [
+     1.91,
+     12
+    ],
+    "season": [
+     1.48,
+     36
+    ]
+   },
+   "g_this": 1,
+   "g_next": 3,
+   "waiver": ""
+  },
+  {
+   "id": 3904190,
+   "name": "Jonas Siegenthaler",
+   "pos": "D",
+   "group": "D",
+   "team": "NJ",
+   "injury": "",
+   "rate": 1.31,
+   "src": {
+    "sheet": 1.23,
+    "model": 1.31,
+    "espn": null,
+    "pace": 1.38,
+    "l15": 1.25
+   },
+   "cons": 1.31,
+   "dis": 0.06,
+   "exp_game": 1.24,
+   "gp": 38,
+   "fp": 52.4,
+   "f": [
+    1.47,
+    1.25,
+    1.9
+   ],
+   "hot": true,
+   "out": "",
+   "form": {
+    "l7": [
+     1.47,
+     3
+    ],
+    "l15": [
+     1.25,
+     6
+    ],
+    "l30": [
+     1.9,
+     13
+    ],
+    "season": [
+     1.38,
+     38
+    ]
+   },
+   "g_this": 2,
+   "g_next": 3,
+   "waiver": ""
+  },
+  {
+   "id": 4565255,
+   "name": "Shane Pinto",
+   "pos": "C/RW",
+   "group": "F",
+   "team": "OTT",
+   "injury": "",
+   "rate": 1.76,
+   "src": {
+    "sheet": 1.69,
+    "model": 1.76,
+    "espn": 1.68,
+    "pace": 1.86,
+    "l15": 1.0
+   },
+   "cons": 1.72,
+   "dis": 0.1,
+   "exp_game": 1.65,
+   "gp": 38,
+   "fp": 70.5,
+   "f": [
+    null,
+    1.0,
+    1.88
+   ],
+   "hot": false,
+   "out": "",
+   "form": {
+    "l7": [
+     0.3,
+     1
+    ],
+    "l15": [
+     1.0,
+     4
+    ],
+    "l30": [
+     1.88,
+     12
+    ],
+    "season": [
+     1.86,
+     38
+    ]
+   },
+   "g_this": 1,
+   "g_next": 3,
+   "waiver": ""
+  },
+  {
+   "id": 3042055,
+   "name": "Shea Theodore",
+   "pos": "D",
+   "group": "D",
+   "team": "VGK",
+   "injury": "",
+   "rate": 1.73,
+   "src": {
+    "sheet": 1.93,
+    "model": 1.73,
+    "espn": 1.6,
+    "pace": 1.54,
+    "l15": 2.24
+   },
+   "cons": 1.67,
+   "dis": 0.12,
+   "exp_game": 1.61,
+   "gp": 38,
+   "fp": 58.4,
+   "f": [
+    1.95,
+    2.24,
+    1.87
+   ],
+   "hot": false,
+   "out": "",
+   "form": {
+    "l7": [
+     1.95,
+     2
+    ],
+    "l15": [
+     2.24,
+     5
+    ],
+    "l30": [
+     1.87,
+     12
+    ],
+    "season": [
+     1.54,
+     38
+    ]
+   },
+   "g_this": 1,
+   "g_next": 4,
+   "waiver": ""
+  },
+  {
+   "id": 4697391,
+   "name": "Marco Rossi",
+   "pos": "C",
+   "group": "F",
+   "team": "VAN",
+   "injury": "",
+   "rate": 1.57,
+   "src": {
+    "sheet": 1.72,
+    "model": 1.57,
+    "espn": 1.59,
+    "pace": 1.33,
+    "l15": 1.78
+   },
+   "cons": 1.58,
+   "dis": 0.17,
+   "exp_game": 1.49,
+   "gp": 37,
+   "fp": 49.1,
+   "f": [
+    2.25,
+    1.78,
+    1.84
+   ],
+   "hot": false,
+   "out": "",
+   "form": {
+    "l7": [
+     2.25,
+     2
+    ],
+    "l15": [
+     1.78,
+     5
+    ],
+    "l30": [
+     1.84,
+     12
+    ],
+    "season": [
+     1.33,
+     37
+    ]
+   },
+   "g_this": 1,
+   "g_next": 4,
+   "waiver": ""
+  },
+  {
+   "id": 4697413,
+   "name": "Mavrik Bourque",
+   "pos": "C/RW",
+   "group": "F",
+   "team": "NSH",
+   "injury": "",
+   "rate": 1.26,
+   "src": {
+    "sheet": 1.34,
+    "model": 1.26,
+    "espn": 1.16,
+    "pace": 1.13,
+    "l15": 1.76
+   },
+   "cons": 1.21,
+   "dis": 0.11,
+   "exp_game": 1.26,
+   "gp": 32,
+   "fp": 36.2,
+   "f": [
+    0.2,
+    1.76,
+    1.81
+   ],
+   "hot": true,
+   "out": "",
+   "form": {
+    "l7": [
+     0.2,
+     2
+    ],
+    "l15": [
+     1.76,
+     5
+    ],
+    "l30": [
+     1.81,
+     12
+    ],
+    "season": [
+     1.13,
+     32
+    ]
+   },
+   "g_this": 1,
+   "g_next": 4,
+   "waiver": ""
+  },
+  {
    "id": 2562600,
    "name": "Jonas Brodin",
    "pos": "D",
@@ -13260,28 +13526,371 @@
    "gp": 37,
    "fp": 60.7,
    "f": [
-    0.43,
+    0.4,
     0.47,
-    1.74
+    1.8
    ],
    "hot": false,
    "out": "",
    "form": {
     "l7": [
-     0.43,
-     3
+     0.4,
+     2
     ],
     "l15": [
      0.47,
      4
     ],
     "l30": [
-     1.74,
-     11
+     1.8,
+     10
     ],
     "season": [
      1.64,
      37
+    ]
+   },
+   "g_this": 1,
+   "g_next": 3,
+   "waiver": ""
+  },
+  {
+   "id": 3114741,
+   "name": "Nikolaj Ehlers",
+   "pos": "LW",
+   "group": "F",
+   "team": "CAR",
+   "injury": "",
+   "rate": 1.84,
+   "src": {
+    "sheet": 1.89,
+    "model": 1.84,
+    "espn": 1.83,
+    "pace": 1.74,
+    "l15": 1.4
+   },
+   "cons": 1.79,
+   "dis": 0.05,
+   "exp_game": 1.84,
+   "gp": 28,
+   "fp": 48.8,
+   "f": [
+    null,
+    1.4,
+    null
+   ],
+   "hot": false,
+   "out": "",
+   "form": {
+    "l7": [
+     1.0,
+     1
+    ],
+    "l15": [
+     1.4,
+     5
+    ],
+    "l30": [
+     1.4,
+     5
+    ],
+    "season": [
+     1.74,
+     28
+    ]
+   },
+   "g_this": 1,
+   "g_next": 4,
+   "waiver": ""
+  },
+  {
+   "id": 3942924,
+   "name": "Matt Roy",
+   "pos": "D",
+   "group": "D",
+   "team": "WSH",
+   "injury": "",
+   "rate": 1.59,
+   "src": {
+    "sheet": 1.47,
+    "model": 1.59,
+    "espn": null,
+    "pace": 1.74,
+    "l15": 1.12
+   },
+   "cons": 1.59,
+   "dis": 0.1,
+   "exp_game": 1.59,
+   "gp": 28,
+   "fp": 48.8,
+   "f": [
+    1.3,
+    1.12,
+    1.68
+   ],
+   "hot": false,
+   "out": "",
+   "form": {
+    "l7": [
+     1.3,
+     2
+    ],
+    "l15": [
+     1.12,
+     5
+    ],
+    "l30": [
+     1.68,
+     12
+    ],
+    "season": [
+     1.74,
+     28
+    ]
+   },
+   "g_this": 1,
+   "g_next": 4,
+   "waiver": ""
+  },
+  {
+   "id": 4781553,
+   "name": "Kent Johnson",
+   "pos": "LW/RW",
+   "group": "F",
+   "team": "CBJ",
+   "injury": "",
+   "rate": 1.44,
+   "src": {
+    "sheet": 1.26,
+    "model": 1.44,
+    "espn": 1.27,
+    "pace": 1.74,
+    "l15": 1.19
+   },
+   "cons": 1.36,
+   "dis": 0.34,
+   "exp_game": 1.36,
+   "gp": 36,
+   "fp": 62.5,
+   "f": [
+    1.07,
+    1.19,
+    1.21
+   ],
+   "hot": false,
+   "out": "",
+   "form": {
+    "l7": [
+     1.07,
+     3
+    ],
+    "l15": [
+     1.19,
+     7
+    ],
+    "l30": [
+     1.21,
+     13
+    ],
+    "season": [
+     1.74,
+     36
+    ]
+   },
+   "g_this": 2,
+   "g_next": 4,
+   "waiver": ""
+  },
+  {
+   "id": 4997137,
+   "name": "Ian Moore",
+   "pos": "D",
+   "group": "D",
+   "team": "ANA",
+   "injury": "",
+   "rate": 1.33,
+   "src": {
+    "sheet": 1.14,
+    "model": 1.33,
+    "espn": null,
+    "pace": 1.72,
+    "l15": 1.25
+   },
+   "cons": 1.33,
+   "dis": 0.29,
+   "exp_game": 1.26,
+   "gp": 19,
+   "fp": 32.6,
+   "f": [
+    1.6,
+    1.25,
+    1.32
+   ],
+   "hot": false,
+   "out": "",
+   "form": {
+    "l7": [
+     1.6,
+     2
+    ],
+    "l15": [
+     1.25,
+     6
+    ],
+    "l30": [
+     1.32,
+     13
+    ],
+    "season": [
+     1.72,
+     19
+    ]
+   },
+   "g_this": 1,
+   "g_next": 3,
+   "waiver": ""
+  },
+  {
+   "id": 3899933,
+   "name": "Dylan Strome",
+   "pos": "C",
+   "group": "F",
+   "team": "WSH",
+   "injury": "",
+   "rate": 1.76,
+   "src": {
+    "sheet": 1.79,
+    "model": 1.76,
+    "espn": 1.72,
+    "pace": 1.71,
+    "l15": 1.66
+   },
+   "cons": 1.72,
+   "dis": 0.03,
+   "exp_game": 1.76,
+   "gp": 34,
+   "fp": 58.3,
+   "f": [
+    1.75,
+    1.66,
+    1.54
+   ],
+   "hot": false,
+   "out": "",
+   "form": {
+    "l7": [
+     1.75,
+     2
+    ],
+    "l15": [
+     1.66,
+     5
+    ],
+    "l30": [
+     1.54,
+     12
+    ],
+    "season": [
+     1.71,
+     34
+    ]
+   },
+   "g_this": 1,
+   "g_next": 4,
+   "waiver": ""
+  },
+  {
+   "id": 3899979,
+   "name": "Brock Boeser",
+   "pos": "RW",
+   "group": "F",
+   "team": "VAN",
+   "injury": "",
+   "rate": 1.7,
+   "src": {
+    "sheet": 1.7,
+    "model": 1.7,
+    "espn": 1.68,
+    "pace": 1.71,
+    "l15": 0.58
+   },
+   "cons": 1.69,
+   "dis": 0.02,
+   "exp_game": 1.7,
+   "gp": 39,
+   "fp": 66.6,
+   "f": [
+    1.15,
+    0.58,
+    0.73
+   ],
+   "hot": false,
+   "out": "",
+   "form": {
+    "l7": [
+     1.15,
+     2
+    ],
+    "l15": [
+     0.58,
+     5
+    ],
+    "l30": [
+     0.73,
+     12
+    ],
+    "season": [
+     1.71,
+     39
+    ]
+   },
+   "g_this": 1,
+   "g_next": 4,
+   "waiver": ""
+  },
+  {
+   "id": 3904183,
+   "name": "Roope Hintz",
+   "pos": "C",
+   "group": "F",
+   "team": "DAL",
+   "injury": "",
+   "rate": 1.79,
+   "src": {
+    "sheet": 1.86,
+    "model": 1.79,
+    "espn": 1.9,
+    "pace": 1.68,
+    "l15": 1.23
+   },
+   "cons": 1.73,
+   "dis": 0.13,
+   "exp_game": 1.7,
+   "gp": 36,
+   "fp": 60.4,
+   "f": [
+    0.8,
+    1.23,
+    1.38
+   ],
+   "hot": false,
+   "out": "",
+   "form": {
+    "l7": [
+     0.8,
+     3
+    ],
+    "l15": [
+     1.23,
+     6
+    ],
+    "l30": [
+     1.38,
+     12
+    ],
+    "season": [
+     1.68,
+     36
     ]
    },
    "g_this": 1,
@@ -13301,16 +13910,16 @@
     "model": 1.41,
     "espn": 1.3,
     "pace": 1.63,
-    "l15": 1.29
+    "l15": 1.37
    },
-   "cons": 1.35,
+   "cons": 1.39,
    "dis": 0.24,
    "exp_game": 1.36,
    "gp": 36,
    "fp": 58.7,
    "f": [
     0.8,
-    1.29,
+    1.37,
     1.19
    ],
    "hot": false,
@@ -13321,12 +13930,12 @@
      3
     ],
     "l15": [
-     1.29,
-     8
+     1.37,
+     7
     ],
     "l30": [
      1.19,
-     14
+     13
     ],
     "season": [
      1.63,
@@ -13352,17 +13961,17 @@
     "model": 0.65,
     "espn": null,
     "pace": 2.11,
-    "l15": 1.31
+    "l15": 1.25
    },
-   "cons": 1.31,
-   "dis": 1.11,
+   "cons": 1.25,
+   "dis": 1.16,
    "exp_game": 0.62,
    "gp": 17,
    "fp": 35.8,
    "f": [
-    1.03,
-    1.31,
-    2.21
+    0.9,
+    1.25,
+    2.33
    ],
    "hot": true,
    "out": "",
@@ -13422,7 +14031,7 @@
    "f": [
     0.57,
     0.77,
-    2.02
+    2.08
    ],
    "hot": true,
    "out": "",
@@ -13444,17 +14053,17 @@
     "model": 2.11,
     "espn": 2.15,
     "pace": 1.72,
-    "l15": 1.84
+    "l15": 1.72
    },
-   "cons": 1.97,
+   "cons": 1.92,
    "dis": 0.22,
    "exp_game": 2.08,
    "gp": 33,
    "fp": 56.9,
    "f": [
     1.7,
-    1.84,
-    1.75
+    1.72,
+    1.58
    ],
    "hot": false,
    "out": "",
@@ -13476,17 +14085,17 @@
     "model": 0.65,
     "espn": null,
     "pace": 2.11,
-    "l15": 1.31
+    "l15": 1.25
    },
-   "cons": 1.31,
-   "dis": 1.11,
+   "cons": 1.25,
+   "dis": 1.16,
    "exp_game": 0.62,
    "gp": 17,
    "fp": 35.8,
    "f": [
-    1.03,
-    1.31,
-    2.21
+    0.9,
+    1.25,
+    2.33
    ],
    "hot": true,
    "out": "",
@@ -13550,7 +14159,7 @@
    "f": [
     0.57,
     0.77,
-    2.02
+    2.08
    ],
    "hot": true,
    "out": "",
@@ -13572,17 +14181,17 @@
     "model": 1.71,
     "espn": 1.29,
     "pace": 2.11,
-    "l15": 1.53
+    "l15": 1.57
    },
-   "cons": 1.62,
+   "cons": 1.64,
    "dis": 0.5,
    "exp_game": 1.61,
    "gp": 37,
    "fp": 78.0,
    "f": [
-    1.63,
-    1.53,
-    1.93
+    0.95,
+    1.57,
+    1.83
    ],
    "hot": false,
    "out": "",
@@ -13604,7 +14213,7 @@
     "model": 1.74,
     "espn": 1.57,
     "pace": 1.85,
-    "l15": 2.54
+    "l15": 2.88
    },
    "cons": 1.8,
    "dis": 0.16,
@@ -13612,9 +14221,9 @@
    "gp": 36,
    "fp": 66.7,
    "f": [
-    3.07,
-    2.54,
-    2.25
+    2.25,
+    2.88,
+    2.29
    ],
    "hot": true,
    "out": "",
@@ -13636,7 +14245,7 @@
     "model": 2.27,
     "espn": 2.44,
     "pace": 2.3,
-    "l15": 2.07
+    "l15": 2.2
    },
    "cons": 2.28,
    "dis": 0.08,
@@ -13644,8 +14253,8 @@
    "gp": 34,
    "fp": 78.3,
    "f": [
-    1.53,
-    2.07,
+    2.15,
+    2.2,
     2.35
    ],
    "hot": false,
@@ -13668,7 +14277,7 @@
     "model": 1.82,
     "espn": 2.04,
     "pace": 1.9,
-    "l15": 1.07
+    "l15": 1.37
    },
    "cons": 1.86,
    "dis": 0.12,
@@ -13677,13 +14286,13 @@
    "fp": 58.9,
    "f": [
     null,
-    1.07,
-    2.12
+    null,
+    1.94
    ],
    "hot": false,
    "out": "",
    "ros": 63.1,
-   "cost": 71.9,
+   "cost": 71.8,
    "po_games": 7,
    "light": 17
   },
@@ -13700,7 +14309,7 @@
     "model": 1.88,
     "espn": 1.86,
     "pace": 2.11,
-    "l15": 0.9
+    "l15": 0.78
    },
    "cons": 1.87,
    "dis": 0.13,
@@ -13708,9 +14317,9 @@
    "gp": 38,
    "fp": 80.0,
    "f": [
-    1.47,
-    0.9,
-    1.77
+    2.15,
+    0.78,
+    1.61
    ],
    "hot": false,
    "out": "",
@@ -13732,7 +14341,7 @@
     "model": 1.99,
     "espn": 2.08,
     "pace": 1.98,
-    "l15": 2.18
+    "l15": 2.62
    },
    "cons": 2.04,
    "dis": 0.05,
@@ -13741,8 +14350,8 @@
    "fp": 73.2,
    "f": [
     3.1,
-    2.18,
-    2.3
+    2.62,
+    2.35
    ],
    "hot": false,
    "out": "",
@@ -13764,7 +14373,7 @@
     "model": 1.98,
     "espn": 1.79,
     "pace": 1.99,
-    "l15": 1.65
+    "l15": 1.68
    },
    "cons": 1.89,
    "dis": 0.11,
@@ -13772,9 +14381,9 @@
    "gp": 39,
    "fp": 77.8,
    "f": [
-    1.6,
-    1.65,
-    1.56
+    1.0,
+    1.68,
+    1.58
    ],
    "hot": false,
    "out": "",
@@ -13796,19 +14405,19 @@
     "model": 1.87,
     "espn": 1.47,
     "pace": 2.18,
-    "l15": 1.7
+    "l15": 1.66
    },
-   "cons": 1.79,
+   "cons": 1.77,
    "dis": 0.4,
    "exp_game": 1.73,
    "gp": 34,
    "fp": 74.2,
    "f": [
     3.5,
-    1.7,
-    2.35
+    1.66,
+    2.2
    ],
-   "hot": true,
+   "hot": false,
    "out": "",
    "ros": 67.6,
    "cost": 77.0,
@@ -13836,9 +14445,9 @@
    "gp": 37,
    "fp": 63.2,
    "f": [
-    2.27,
+    3.0,
     2.74,
-    1.84
+    1.83
    ],
    "hot": true,
    "out": "",
@@ -13860,17 +14469,17 @@
     "model": 2.11,
     "espn": 2.15,
     "pace": 1.72,
-    "l15": 1.84
+    "l15": 1.72
    },
-   "cons": 1.97,
+   "cons": 1.92,
    "dis": 0.22,
    "exp_game": 2.08,
    "gp": 33,
    "fp": 56.9,
    "f": [
     1.7,
-    1.84,
-    1.75
+    1.72,
+    1.58
    ],
    "hot": false,
    "out": "",
@@ -13892,7 +14501,7 @@
     "model": 2.14,
     "espn": 2.41,
     "pace": 2.12,
-    "l15": 0.83
+    "l15": 0.74
    },
    "cons": 2.13,
    "dis": 0.13,
@@ -13901,8 +14510,8 @@
    "fp": 72.2,
    "f": [
     0.65,
-    0.83,
-    1.67
+    0.74,
+    1.38
    ],
    "hot": false,
    "out": "",
@@ -13934,7 +14543,7 @@
    "f": [
     2.47,
     2.12,
-    2.96
+    3.15
    ],
    "hot": false,
    "out": "",
@@ -13988,17 +14597,17 @@
     "model": 2.65,
     "espn": 2.01,
     "pace": 3.1,
-    "l15": 2.97
+    "l15": 2.98
    },
-   "cons": 2.81,
+   "cons": 2.82,
    "dis": 0.39,
    "exp_game": 2.65,
    "gp": 38,
    "fp": 117.9,
    "f": [
-    2.43,
-    2.97,
-    2.58
+    3.55,
+    2.98,
+    2.56
    ],
    "hot": false,
    "out": "",
@@ -14028,9 +14637,9 @@
    "gp": 37,
    "fp": 87.3,
    "f": [
-    2.53,
+    2.9,
     2.83,
-    2.33
+    2.24
    ],
    "hot": false,
    "out": "",
@@ -14062,7 +14671,7 @@
    "f": [
     2.8,
     2.6,
-    2.94
+    3.15
    ],
    "hot": false,
    "out": "",
@@ -14084,16 +14693,16 @@
     "model": 2.67,
     "espn": 2.41,
     "pace": 2.91,
-    "l15": 2.45
+    "l15": 2.36
    },
-   "cons": 2.56,
+   "cons": 2.54,
    "dis": 0.19,
    "exp_game": 2.67,
    "gp": 39,
    "fp": 113.3,
    "f": [
     2.7,
-    2.45,
+    2.36,
     2.41
    ],
    "hot": false,
@@ -14104,7 +14713,304 @@
    "light": 18
   }
  ],
- "goalies_today": [],
+ "goalies_today": [
+  {
+   "id": 4587952,
+   "name": "Dustin Wolf",
+   "pos": "G",
+   "group": "G",
+   "team": "CGY",
+   "injury": "",
+   "rate": 3.33,
+   "src": {
+    "sheet": 3.99,
+    "model": 3.33,
+    "espn": 3.48,
+    "pace": 2.58,
+    "l15": 2.25
+   },
+   "cons": 2.96,
+   "dis": 0.3,
+   "exp_game": 2.23,
+   "gp": 23,
+   "fp": 59.4,
+   "f": [
+    1.7,
+    2.25,
+    2.33
+   ],
+   "hot": false,
+   "out": "",
+   "opp": "VAN",
+   "confirmed": "",
+   "exp": 3.2,
+   "opp_gf": 2.62,
+   "win": 0.616,
+   "ml": -180,
+   "total": 6.5,
+   "opp_goals": 2.86,
+   "waiver": ""
+  },
+  {
+   "id": 4697686,
+   "name": "Jakub Dobes",
+   "pos": "G",
+   "group": "G",
+   "team": "MTL",
+   "injury": "",
+   "rate": 3.63,
+   "src": {
+    "sheet": 4.29,
+    "model": 3.63,
+    "espn": 4.32,
+    "pace": 2.49,
+    "l15": 4.83
+   },
+   "cons": 3.97,
+   "dis": 0.46,
+   "exp_game": 2.22,
+   "gp": 15,
+   "fp": 37.3,
+   "f": [
+    null,
+    null,
+    null
+   ],
+   "hot": false,
+   "out": "",
+   "opp": "TOR",
+   "confirmed": "",
+   "exp": 2.6,
+   "opp_gf": 2.83,
+   "win": 0.622,
+   "ml": -185,
+   "total": 6.5,
+   "opp_goals": 2.74,
+   "waiver": ""
+  },
+  {
+   "id": 5571,
+   "name": "Sergei Bobrovsky",
+   "pos": "G",
+   "group": "G",
+   "team": "TOR",
+   "injury": "",
+   "rate": 3.3,
+   "src": {
+    "sheet": 4.15,
+    "model": 3.3,
+    "espn": 3.42,
+    "pace": 2.21,
+    "l15": 2.13
+   },
+   "cons": 2.75,
+   "dis": 0.44,
+   "exp_game": 2.1,
+   "gp": 20,
+   "fp": 44.1,
+   "f": [
+    2.2,
+    null,
+    2.42
+   ],
+   "hot": false,
+   "out": "",
+   "opp": "MTL",
+   "confirmed": "",
+   "exp": 2.1,
+   "opp_gf": 3.03,
+   "win": 0.378,
+   "ml": 154,
+   "total": 6.5,
+   "opp_goals": 3.53,
+   "waiver": ""
+  },
+  {
+   "id": 2590824,
+   "name": "John Gibson",
+   "pos": "G",
+   "group": "G",
+   "team": "DET",
+   "injury": "",
+   "rate": 3.08,
+   "src": {
+    "sheet": 4.19,
+    "model": 3.08,
+    "espn": 3.93,
+    "pace": 1.56,
+    "l15": null
+   },
+   "cons": 3.08,
+   "dis": 0.77,
+   "exp_game": 2.06,
+   "gp": 19,
+   "fp": 29.7,
+   "f": [
+    null,
+    null,
+    null
+   ],
+   "hot": false,
+   "out": "",
+   "opp": "NSH",
+   "confirmed": "",
+   "exp": 2.1,
+   "opp_gf": 3.19,
+   "win": 0.437,
+   "ml": 120,
+   "total": 5.5,
+   "opp_goals": 3.1,
+   "waiver": ""
+  },
+  {
+   "id": 3036851,
+   "name": "Anton Forsberg",
+   "pos": "G",
+   "group": "G",
+   "team": "LA",
+   "injury": "",
+   "rate": 3.71,
+   "src": {
+    "sheet": 4.17,
+    "model": 3.71,
+    "espn": 4.56,
+    "pace": 2.93,
+    "l15": 3.38
+   },
+   "cons": 3.54,
+   "dis": 0.46,
+   "exp_game": 2.04,
+   "gp": 15,
+   "fp": 44.0,
+   "f": [
+    3.25,
+    3.38,
+    4.22
+   ],
+   "hot": false,
+   "out": "",
+   "opp": "UTA",
+   "confirmed": "",
+   "exp": 2.1,
+   "opp_gf": 3.2,
+   "win": 0.474,
+   "ml": 102,
+   "total": 6.5,
+   "opp_goals": 3.25,
+   "waiver": ""
+  },
+  {
+   "id": 4894366,
+   "name": "Jet Greaves",
+   "pos": "G",
+   "group": "G",
+   "team": "CBJ",
+   "injury": "",
+   "rate": 3.84,
+   "src": {
+    "sheet": 4.49,
+    "model": 3.84,
+    "espn": 4.02,
+    "pace": 2.96,
+    "l15": 2.4
+   },
+   "cons": 3.4,
+   "dis": 0.31,
+   "exp_game": 2.58,
+   "gp": 19,
+   "fp": 56.2,
+   "f": [
+    3.9,
+    2.4,
+    4.23
+   ],
+   "hot": false,
+   "out": "",
+   "opp": "WSH",
+   "confirmed": "",
+   "exp": 2.1,
+   "opp_gf": 3.48,
+   "win": 0.369,
+   "ml": 160,
+   "total": 6.5,
+   "opp_goals": 3.59,
+   "waiver": ""
+  },
+  {
+   "id": 5111,
+   "name": "Jake Allen",
+   "pos": "G",
+   "group": "G",
+   "team": "NJ",
+   "injury": "",
+   "rate": 3.9,
+   "src": {
+    "sheet": 4.16,
+    "model": 3.9,
+    "espn": 4.04,
+    "pace": 3.43,
+    "l15": null
+   },
+   "cons": 3.9,
+   "dis": 0.16,
+   "exp_game": 2.14,
+   "gp": 14,
+   "fp": 48.0,
+   "f": [
+    null,
+    null,
+    null
+   ],
+   "hot": false,
+   "out": "",
+   "opp": "BUF",
+   "confirmed": "",
+   "exp": 1.8,
+   "opp_gf": 3.32,
+   "win": 0.563,
+   "ml": -142,
+   "total": 6.5,
+   "opp_goals": 3.08,
+   "waiver": ""
+  },
+  {
+   "id": 3939714,
+   "name": "Adin Hill",
+   "pos": "G",
+   "group": "G",
+   "team": "VGK",
+   "injury": "",
+   "rate": 3.97,
+   "src": {
+    "sheet": 3.94,
+    "model": 3.97,
+    "espn": 3.08,
+    "pace": 3.99,
+    "l15": 3.2
+   },
+   "cons": 3.58,
+   "dis": 0.25,
+   "exp_game": 1.69,
+   "gp": 19,
+   "fp": 75.9,
+   "f": [
+    null,
+    null,
+    4.8
+   ],
+   "hot": false,
+   "out": "",
+   "opp": "SJ",
+   "confirmed": "",
+   "exp": 1.8,
+   "opp_gf": 2.95,
+   "win": 0.6,
+   "ml": -166,
+   "total": 6.5,
+   "opp_goals": 2.91,
+   "waiver": ""
+  }
+ ],
  "recent": {
   "yesterday": "Tue Dec 22",
   "day": [
@@ -14129,7 +15035,7 @@
     "gp": 16,
     "fp": 38.5,
     "f": [
-     4.0,
+     null,
      3.98,
      3.56
     ],
@@ -14168,7 +15074,7 @@
     "out": "",
     "pts": 6.0,
     "line": "2 G, 3 SOG, 1 BLK, 7 HIT",
-    "own_chg": 0.1
+    "own_chg": 0.2
    },
    {
     "id": 3114994,
@@ -14193,7 +15099,7 @@
     "f": [
      6.6,
      null,
-     2.54
+     3.37
     ],
     "hot": false,
     "out": "",
@@ -14214,7 +15120,7 @@
      "model": 1.08,
      "espn": null,
      "pace": 3.09,
-     "l15": 4.2
+     "l15": 4.87
     },
     "cons": 3.09,
     "dis": 0.65,
@@ -14222,8 +15128,8 @@
     "gp": 14,
     "fp": 43.3,
     "f": [
-     5.3,
-     4.2,
+     null,
+     null,
      3.78
     ],
     "hot": false,
@@ -14253,15 +15159,15 @@
     "gp": 12,
     "fp": 48.1,
     "f": [
-     2.7,
+     null,
      3.65,
-     3.17
+     3.56
     ],
     "hot": false,
     "out": "",
     "pts": 5.8,
     "line": "1 W, 24 SV, 2 GA",
-    "own_chg": 0.0
+    "own_chg": -0.0
    },
    {
     "id": 3036851,
@@ -14307,23 +15213,23 @@
      "model": 1.39,
      "espn": 1.56,
      "pace": 1.14,
-     "l15": 1.49
+     "l15": 1.41
     },
-    "cons": 1.44,
-    "dis": 0.29,
+    "cons": 1.4,
+    "dis": 0.3,
     "exp_game": 1.39,
     "gp": 25,
     "fp": 28.6,
     "f": [
      2.5,
-     1.49,
-     1.21
+     1.41,
+     1.28
     ],
     "hot": false,
     "out": "",
     "pts": 5.2,
     "line": "1 G, 1 A, 2 SOG, 3 BLK",
-    "own_chg": 0.0
+    "own_chg": 0.1
    },
    {
     "id": 3759,
@@ -14354,7 +15260,7 @@
     "out": "",
     "pts": 4.4,
     "line": "1 W, 17 SV, 2 GA",
-    "own_chg": 0.0
+    "own_chg": -0.0
    },
    {
     "id": 4565224,
@@ -14377,9 +15283,9 @@
     "gp": 36,
     "fp": 36.9,
     "f": [
-     3.23,
+     3.75,
      1.64,
-     1.13
+     1.17
     ],
     "hot": true,
     "out": "",
@@ -14443,7 +15349,7 @@
     "f": [
      6.6,
      null,
-     2.54
+     3.37
     ],
     "hot": false,
     "out": "",
@@ -14474,106 +15380,13 @@
     "f": [
      4.03,
      2.23,
-     1.78
+     1.9
     ],
     "hot": true,
     "out": "",
     "pts": 12.1,
     "line": "3 G, 2 A, 8 SOG, 3 BLK, 8 HIT",
     "own_chg": 0.0
-   },
-   {
-    "id": 4874870,
-    "name": "Josh Doan",
-    "pos": "LW/RW",
-    "group": "F",
-    "team": "BUF",
-    "injury": "",
-    "rate": 1.54,
-    "src": {
-     "sheet": 1.72,
-     "model": 1.54,
-     "espn": 1.45,
-     "pace": 1.27,
-     "l15": 2.14
-    },
-    "cons": 1.5,
-    "dis": 0.18,
-    "exp_game": 1.45,
-    "gp": 37,
-    "fp": 47.0,
-    "f": [
-     3.83,
-     2.14,
-     1.75
-    ],
-    "hot": true,
-    "out": "",
-    "pts": 11.5,
-    "line": "3 G, 2 A, 14 SOG, 2 BLK, 6 HIT",
-    "own_chg": 0.1
-   },
-   {
-    "id": 5188344,
-    "name": "Quinn Finley",
-    "pos": "LW",
-    "group": "F",
-    "team": "NYI",
-    "injury": "",
-    "rate": 0.2,
-    "src": {
-     "sheet": null,
-     "model": 0.2,
-     "espn": null,
-     "pace": 2.03,
-     "l15": 2.03
-    },
-    "cons": 2.03,
-    "dis": 0.9,
-    "exp_game": 0.19,
-    "gp": 6,
-    "fp": 12.2,
-    "f": [
-     3.63,
-     2.03,
-     2.03
-    ],
-    "hot": true,
-    "out": "",
-    "pts": 10.9,
-    "line": "3 G, 2 A, 6 SOG, 3 HIT",
-    "own_chg": 0.4
-   },
-   {
-    "id": 4736758,
-    "name": "Colten Ellis",
-    "pos": "G",
-    "group": "G",
-    "team": "BUF",
-    "injury": "",
-    "rate": 1.08,
-    "src": {
-     "sheet": null,
-     "model": 1.08,
-     "espn": null,
-     "pace": 3.09,
-     "l15": 4.2
-    },
-    "cons": 3.09,
-    "dis": 0.65,
-    "exp_game": 0.79,
-    "gp": 14,
-    "fp": 43.3,
-    "f": [
-     5.3,
-     4.2,
-     3.78
-    ],
-    "hot": false,
-    "out": "",
-    "pts": 10.6,
-    "line": "2 W, 53 SV, 6 GA",
-    "own_chg": -0.0
    },
    {
     "id": 4894703,
@@ -14588,7 +15401,7 @@
      "model": 1.11,
      "espn": null,
      "pace": 2.18,
-     "l15": 2.5
+     "l15": 4.07
     },
     "cons": 2.18,
     "dis": 0.49,
@@ -14597,8 +15410,8 @@
     "fp": 58.8,
     "f": [
      5.0,
-     2.5,
-     1.3
+     null,
+     1.56
     ],
     "hot": false,
     "out": "",
@@ -14607,66 +15420,159 @@
     "own_chg": 0.0
    },
    {
-    "id": 3115035,
-    "name": "Christian Dvorak",
-    "pos": "C",
-    "group": "F",
-    "team": "PHI",
+    "id": 3939714,
+    "name": "Adin Hill",
+    "pos": "G",
+    "group": "G",
+    "team": "VGK",
     "injury": "",
-    "rate": 1.35,
+    "rate": 3.97,
     "src": {
-     "sheet": 1.27,
-     "model": 1.35,
-     "espn": 1.39,
-     "pace": 1.46,
-     "l15": 2.57
+     "sheet": 3.94,
+     "model": 3.97,
+     "espn": 3.08,
+     "pace": 3.99,
+     "l15": 3.2
     },
-    "cons": 1.43,
-    "dis": 0.08,
-    "exp_game": 1.28,
-    "gp": 39,
-    "fp": 57.0,
+    "cons": 3.58,
+    "dis": 0.25,
+    "exp_game": 1.69,
+    "gp": 19,
+    "fp": 75.9,
     "f": [
-     3.23,
-     2.57,
-     1.7
+     null,
+     null,
+     4.8
     ],
-    "hot": true,
+    "hot": false,
     "out": "",
-    "pts": 9.7,
-    "line": "3 G, 2 A, 6 SOG, 1 BLK, 1 HIT",
-    "own_chg": 0.1
+    "pts": 8.8,
+    "line": "1 W, 34 SV, 1 GA",
+    "own_chg": 0.2
    },
    {
-    "id": 4565224,
-    "name": "Kirby Dach",
-    "pos": "C/RW",
+    "id": 4874870,
+    "name": "Josh Doan",
+    "pos": "LW/RW",
     "group": "F",
-    "team": "DET",
+    "team": "BUF",
     "injury": "",
-    "rate": 1.12,
+    "rate": 1.54,
     "src": {
-     "sheet": 1.18,
-     "model": 1.12,
-     "espn": null,
-     "pace": 1.02,
-     "l15": 1.64
+     "sheet": 1.72,
+     "model": 1.54,
+     "espn": 1.45,
+     "pace": 1.27,
+     "l15": 2.13
     },
-    "cons": 1.12,
-    "dis": 0.09,
-    "exp_game": 0.89,
-    "gp": 36,
-    "fp": 36.9,
+    "cons": 1.5,
+    "dis": 0.18,
+    "exp_game": 1.45,
+    "gp": 37,
+    "fp": 47.0,
     "f": [
-     3.23,
-     1.64,
-     1.13
+     4.35,
+     2.13,
+     1.81
     ],
     "hot": true,
     "out": "",
-    "pts": 9.7,
-    "line": "1 G, 5 A, 4 SOG, 1 BLK, 3 HIT",
-    "own_chg": 0.0
+    "pts": 8.7,
+    "line": "3 G, 1 A, 8 SOG, 1 BLK, 4 HIT",
+    "own_chg": 0.2
+   },
+   {
+    "id": 5174160,
+    "name": "Dennis Hildeby",
+    "pos": "G",
+    "group": "G",
+    "team": "TB",
+    "injury": "",
+    "rate": 3.78,
+    "src": {
+     "sheet": 3.93,
+     "model": 3.78,
+     "espn": null,
+     "pace": 3.43,
+     "l15": 4.65
+    },
+    "cons": 3.78,
+    "dis": 0.09,
+    "exp_game": 1.15,
+    "gp": 11,
+    "fp": 37.7,
+    "f": [
+     null,
+     4.65,
+     null
+    ],
+    "hot": false,
+    "out": "",
+    "pts": 8.6,
+    "line": "1 W, 33 SV, 1 GA",
+    "own_chg": -0.1
+   },
+   {
+    "id": 4316970,
+    "name": "Morgan Barron",
+    "pos": "C",
+    "group": "F",
+    "team": "WPG",
+    "injury": "",
+    "rate": 1.38,
+    "src": {
+     "sheet": 1.17,
+     "model": 1.38,
+     "espn": null,
+     "pace": 1.68,
+     "l15": 2.02
+    },
+    "cons": 1.68,
+    "dis": 0.18,
+    "exp_game": 1.34,
+    "gp": 39,
+    "fp": 65.5,
+    "f": [
+     2.63,
+     2.02,
+     1.78
+    ],
+    "hot": true,
+    "out": "",
+    "pts": 7.9,
+    "line": "2 G, 1 A, 11 SOG, 2 BLK, 8 HIT",
+    "own_chg": 0.3
+   },
+   {
+    "id": 4894366,
+    "name": "Jet Greaves",
+    "pos": "G",
+    "group": "G",
+    "team": "CBJ",
+    "injury": "",
+    "rate": 3.84,
+    "src": {
+     "sheet": 4.49,
+     "model": 3.84,
+     "espn": 4.02,
+     "pace": 2.96,
+     "l15": 2.4
+    },
+    "cons": 3.4,
+    "dis": 0.31,
+    "exp_game": 2.58,
+    "gp": 19,
+    "fp": 56.2,
+    "f": [
+     3.9,
+     2.4,
+     4.23
+    ],
+    "hot": false,
+    "out": "",
+    "pts": 7.8,
+    "line": "2 W, 49 SV, 8 GA",
+    "own_chg": 0.1
    }
   ]
  },
@@ -14674,22 +15580,28 @@
   "mine": [],
   "around": [
    {
-    "player": "Rasmus Andersson",
-    "summary": "Andersson (lower body) won't play versus the Ducks on Tuesday.",
+    "player": "Gabriel Vilardi",
+    "summary": "Vilardi (undisclosed) was placed on injured reserve Friday, per the NHL media site.",
     "credit": "Rotowire via ESPN",
-    "link": "https://www.espn.com/nhl/player/news/_/id/3904186",
+    "link": "https://www.espn.com/nhl/player/news/_/id/4233583",
     "insider": "",
     "kinds": [
      "injury"
     ],
-    "date": "Dec 22 9:22PM",
-    "owner": "PuttinOnTheFoil",
-    "team": "VGK",
-    "group": "D",
-    "status": "DAY_TO_DAY"
+    "date": "Dec 25 6:12PM",
+    "owner": "McDISHHH",
+    "team": "WPG",
+    "group": "F",
+    "status": "INJURY_RESERVE"
    }
   ],
   "headlines": [
+   {
+    "title": "Vancouver Canucks Gameday Preview #40: Returning From The Holiday Break To Battle The Calgary Flames",
+    "link": "https://sports.yahoo.com/nhl/articles/vancouver-canucks-gameday-preview-40-120029550.html",
+    "source": "Yahoo Sports",
+    "date": "Dec 26"
+   },
    {
     "title": "Three Goaltenders The Ottawa Senators Should Have On Their Trade Radar",
     "link": "https://sports.yahoo.com/nhl/articles/three-goaltenders-ottawa-senators-trade-170518101.html",
@@ -14707,23 +15619,13 @@
     "link": "https://www.espn.com/nhl/story/_/id/50863951/stars-forward-robertson-exits-first-period-injury",
     "source": "ESPN",
     "date": "Dec 23"
-   },
-   {
-    "title": "Tye Kartye, among Rangers' leading scorers, agrees to 4-year extension",
-    "link": "https://www.espn.com/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension",
-    "source": "ESPN",
-    "date": "Dec 23"
-   },
-   {
-    "title": "Stars beat Flames 5-2 but lose top scorer Jason Robertson to injury",
-    "link": "https://sports.yahoo.com/nhl/articles/stars-beat-flames-5-2-040227904.html",
-    "source": "Yahoo Sports",
-    "date": "Dec 22"
    }
   ]
  },
  "notes": [
-  "Week 13 vs Timmy's Tenacious Team: projected 95-84, 74% to win (starts left 25 vs 24)."
+  "Week 13 vs Timmy's Tenacious Team: projected 95-84, 74% to win (starts left 25 vs 24).",
+  "Next week (Dec 28 - Jan 3) vs Matt's Monstrous Team: projected 172-141, 85% to win (starts 85 vs 67).",
+  "Vegas tonight: PIT 2.5 goals vs CAR (usual 3.2, -15% skater pts)."
  ],
  "player_news": {
   "Macklin Celebrini": [
@@ -15545,7 +16447,7 @@
   }
  },
  "trade_deadline": "Feb 26, 2027",
- "days_to_deadline": 63,
+ "days_to_deadline": 62,
  "cadence": {
   "takes_days": "Mon & Thu",
   "daily_at": "8:00 AM and 5:00 PM ET"
@@ -15601,10 +16503,10 @@
   "windows": 73,
   "best": "model",
   "first_grade": "2026-10-08",
-  "snapshots": 79
+  "snapshots": 80
  },
  "flags": {
-  "Sidney Crosby": 0.43,
+  "Sidney Crosby": 0.39,
   "Jake Sanderson": 0.25,
   "Jesper Bratt": 0.32,
   "Victor Hedman": 1.04,
@@ -15612,24 +16514,24 @@
   "Spencer Knight": 0.34,
   "Devon Levi": 0.53,
   "William Nylander": 0.32,
-  "Rasmus Andersson": 0.35,
-  "Logan Cooley": 0.28,
-  "Bryan Rust": 0.36,
+  "Rasmus Andersson": 0.33,
+  "Logan Cooley": 0.29,
+  "Bryan Rust": 0.33,
   "Jackson Blake": 0.32,
-  "Philip Broberg": 0.35,
+  "Philip Broberg": 0.34,
   "Logan Stankoven": 0.41,
   "Alex Laferriere": 0.46,
   "Zach Benson": 0.47,
   "Lukas Dostal": 0.74,
-  "Aleksander Barkov": 0.27,
+  "Aleksander Barkov": 0.28,
   "Brock Faber": 0.35,
-  "Beckett Sennecke": 0.35,
+  "Beckett Sennecke": 0.4,
   "Vasily Podkolzin": 0.4,
   "Cole Perfetti": 0.29,
   "Seth Jones": 0.29,
   "Arseny Gritsyuk": 0.28,
   "Luke Hughes": 0.31,
-  "Noah Dobson": 0.61,
+  "Noah Dobson": 0.6,
   "Kirill Marchenko": 0.34,
   "Linus Ullmark": 0.27,
   "Devon Toews": 0.32,
@@ -15637,28 +16539,28 @@
   "Jack Quinn": 0.5,
   "Victor Olofsson": 0.5,
   "Ryan Leonard": 0.4,
-  "Stian Solberg": 1.11,
+  "Stian Solberg": 1.16,
   "Connor Brown": 0.59,
-  "Leon Draisaitl": 0.25,
+  "Leon Draisaitl": 0.26,
   "Vincent Trocheck": 0.4,
   "Jack Roslovic": 0.3,
-  "Joel Farabee": 0.4,
-  "Mike Matheson": 0.27,
+  "Joel Farabee": 0.45,
+  "Mike Matheson": 0.28,
   "Michal Postava": 0.79,
   "Alexis Lafreniere": 0.3,
-  "Trevor Connelly": 0.82,
-  "Cole Caufield": 0.4,
+  "Trevor Connelly": 0.75,
+  "Cole Caufield": 0.36,
   "Sebastian Aho": 0.27,
   "Owen Tippett": 0.29,
   "Zach Hyman": 0.58,
-  "Alex Ovechkin": 0.96,
+  "Alex Ovechkin": 0.98,
   "Gavin McKenna": 0.34,
   "Patrick Kane": 0.28,
   "Tom Wilson": 0.55,
   "Darnell Nurse": 0.26,
   "Brad Marchand": 0.51,
   "Bowen Byram": 0.41,
-  "Filip Gustavsson": 1.03,
+  "Filip Gustavsson": 0.74,
   "Ivan Demidov": 0.44,
   "Kent Johnson": 0.34,
   "Kevin Fiala": 0.46,
@@ -15668,23 +16570,22 @@
   "Valeri Nichushkin": 0.41,
   "Sergei Bobrovsky": 0.44,
   "Jet Greaves": 0.31,
-  "Ivan Provorov": 0.29,
+  "Ivan Provorov": 0.3,
   "Adin Hill": 0.25,
   "Ryan Hartman": 0.27,
   "Dan Vladar": 0.37,
   "Esa Lindell": 0.3,
-  "Tyler Bertuzzi": 0.41,
+  "Tyler Bertuzzi": 0.4,
   "Joey Daccord": 0.5,
-  "Alex Lyon": 0.55,
   "Anton Forsberg": 0.46,
+  "Alex Lyon": 0.55,
   "Eeli Tolvanen": 0.45,
-  "Boone Jenner": 0.25,
-  "Dustin Wolf": 0.26,
+  "Boone Jenner": 0.27,
+  "Dustin Wolf": 0.3,
   "Chris Kreider": 0.39,
   "Emmitt Finnie": 0.32,
   "Porter Martone": 0.34,
-  "Tommy Novak": 0.26,
-  "Declan Carlile": 0.63,
+  "Declan Carlile": 0.58,
   "Ian Moore": 0.29,
   "Michael Brandsegg-Nygard": 0.6,
   "Mats Zuccarello": 0.37,
@@ -15692,8 +16593,8 @@
   "Maxim Tsyplakov": 0.82,
   "Aliaksei Protas": 0.32,
   "Anthony Mantha": 0.63,
+  "Rasmus Sandin": 0.28,
   "Alexander Wennberg": 0.36,
-  "Rasmus Sandin": 0.29,
   "T.J. Hughes": 0.61,
   "Mark Jankowski": 0.3,
   "Philipp Grubauer": 0.4,
@@ -15701,27 +16602,27 @@
   "Troy Terry": 0.67,
   "Michael Misa": 0.31,
   "Trevor Moore": 0.26,
-  "Cam Fowler": 0.45,
-  "Kevin Lankinen": 1.39,
-  "Michael Amadio": 0.26,
+  "Cam Fowler": 0.43,
+  "Kevin Lankinen": 1.41,
+  "Michael Amadio": 0.3,
   "Ilya Nabokov": 0.84,
   "Oliver Ekman-Larsson": 0.79,
   "Logan Stanley": 0.53,
   "Jonathan Huberdeau": 0.73,
-  "Kailer Yamamoto": 1.68,
+  "Kailer Yamamoto": 1.58,
   "Arber Xhekaj": 0.51,
   "Kyle Palmieri": 0.33,
-  "Tim Washe": 0.27,
   "Jordan Binnington": 0.6,
+  "Tim Washe": 0.27,
+  "Quinn Finley": 0.9,
   "Judd Caulfield": 0.6,
   "Frederik Andersen": 0.4,
-  "Quinn Finley": 0.9,
-  "Sean Monahan": 0.43,
+  "Sean Monahan": 0.44,
   "Ryan Donato": 0.37,
-  "Tony DeAngelo": 0.32,
-  "Jacob Melanson": 0.75,
-  "Matt Savoie": 1.22,
+  "Tony DeAngelo": 0.31,
   "Egor Chinakhov": 0.31,
+  "Jacob Melanson": 0.86,
+  "Matt Savoie": 1.22,
   "William Carrier": 0.25,
   "Berkly Catton": 0.36,
   "Leevi Merilainen": 0.49,
@@ -15732,7 +16633,7 @@
   "Tyler Seguin": 0.48,
   "Sam O'Reilly": 0.79,
   "Teuvo Teravainen": 0.28,
-  "Andrew Peeke": 0.7,
+  "Andrew Peeke": 0.82,
   "Oliver Kapanen": 0.27,
   "Mathieu Olivier": 0.31,
   "Colten Ellis": 0.65,
@@ -15744,20 +16645,20 @@
   "Collin Graf": 0.56,
   "Sean Couturier": 0.32,
   "Casey DeSmith": 0.56,
-  "Conor Garland": 0.47,
+  "Conor Garland": 0.6,
   "Viggo Bjorck": 0.59,
   "Luke Schenn": 0.58,
   "Dmitri Voronkov": 0.89,
   "Anton Silaev": 0.73,
   "Sebastian Cossa": 0.4,
-  "Peyton Krebs": 0.28,
   "Erik Gustafsson": 0.78,
+  "Peyton Krebs": 0.28,
   "Lenni Hameenaho": 0.4,
-  "Mathieu Joseph": 0.73,
+  "Mathieu Joseph": 0.62,
+  "Drew Commesso": 1.24,
   "Keegan Kolesar": 0.31,
-  "Drew Commesso": 0.88,
   "Samuel Ersson": 0.26,
-  "Connor Dewar": 0.31,
+  "Connor Dewar": 0.29,
   "Charlie Lindgren": 0.69,
   "Pontus Holmberg": 0.27,
   "Corey Perry": 0.34,
@@ -15765,26 +16666,25 @@
   "Troy Stecher": 0.54,
   "Justin Sourdif": 0.26,
   "Justin Brazeau": 0.79,
-  "Jeff Malott": 0.27,
-  "Kevin Stenlund": 0.74,
+  "Kevin Stenlund": 0.7,
   "Carter Yakemchuk": 1.09,
   "Roger McQueen": 1.1,
-  "Frederic Brunet": 0.63,
+  "Frederic Brunet": 0.7,
   "Florian Xhekaj": 1.22,
   "Stephen Halliday": 1.47,
-  "Ryan Winterton": 0.26,
   "Rutger McGroarty": 0.73,
   "Michael Carcone": 0.32,
-  "Yanni Gourde": 0.25,
+  "Yanni Gourde": 0.27,
   "Ty Mueller": 0.79,
-  "Matthew Poitras": 0.64,
+  "Ryan Winterton": 0.26,
+  "Matthew Poitras": 0.79,
   "Alberts Smits": 1.06,
   "Sam Steel": 0.78,
   "Max Domi": 0.3,
-  "Beck Malenstyn": 0.89,
+  "Beck Malenstyn": 0.86,
   "Oliver Bonk": 0.83,
-  "Jesper Boqvist": 0.27,
   "Max Crozier": 0.59,
+  "Jesper Boqvist": 0.27,
   "Axel Sandin-Pellikka": 1.46
  },
  "disagree_threshold": 0.25,
