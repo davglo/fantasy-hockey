@@ -1,5 +1,5 @@
 {
- "generated": "Mon Dec 28, 8:00 AM",
+ "generated": "Mon Dec 28, 5:00 PM",
  "league": {
   "name": "The Healthy Scratches",
   "size": 8,
@@ -31,11 +31,11 @@
  "me": {
   "id": 5,
   "name": "Jabroni Beaters",
-  "grade": "A-",
-  "rank": 2,
-  "playoff_odds": 0.996,
+  "grade": "A",
+  "rank": 1,
+  "playoff_odds": 0.998,
   "posture": "Contender: hold producing starters; buy at your biggest need.",
-  "headline": "Jabroni Beaters: #2 of 8 in projected strength, 100% playoff odds. Weakest group: G (#4 quality, #5 rest of season).",
+  "headline": "Jabroni Beaters: #1 of 8 in projected strength, 100% playoff odds. Weakest group: G (#4 quality, #2 rest of season).",
   "urgent": "Add Bowen Byram (D), drop Stian Solberg: +51 rest-of-season pts (playoff weeks x2), -4 over the next two weeks."
  },
  "period": {
@@ -53,9 +53,9 @@
    "t": 0,
    "pf": 1837.9,
    "pa": 1628.3,
-   "strength": 138.7,
-   "odds": 0.996,
-   "exp_wins": 17.3
+   "strength": 142.0,
+   "odds": 0.998,
+   "exp_wins": 17.9
   },
   {
    "id": 2,
@@ -66,7 +66,7 @@
    "pf": 1701.7,
    "pa": 1612.9,
    "strength": 136.4,
-   "odds": 0.985,
+   "odds": 0.987,
    "exp_wins": 16.6
   },
   {
@@ -78,8 +78,8 @@
    "pf": 1788.6,
    "pa": 1617.7,
    "strength": 140.1,
-   "odds": 0.983,
-   "exp_wins": 16.1
+   "odds": 0.984,
+   "exp_wins": 15.9
   },
   {
    "id": 6,
@@ -89,9 +89,9 @@
    "t": 0,
    "pf": 1892.0,
    "pa": 1730.5,
-   "strength": 134.1,
-   "odds": 0.912,
-   "exp_wins": 14.4
+   "strength": 133.6,
+   "odds": 0.909,
+   "exp_wins": 14.3
   },
   {
    "id": 1,
@@ -101,9 +101,9 @@
    "t": 0,
    "pf": 1635.4,
    "pa": 1704.9,
-   "strength": 132.7,
-   "odds": 0.099,
-   "exp_wins": 11.4
+   "strength": 132.6,
+   "odds": 0.096,
+   "exp_wins": 11.3
   },
   {
    "id": 3,
@@ -114,8 +114,8 @@
    "pf": 1664.9,
    "pa": 1768.2,
    "strength": 129.4,
-   "odds": 0.024,
-   "exp_wins": 9.7
+   "odds": 0.025,
+   "exp_wins": 9.6
   },
   {
    "id": 8,
@@ -127,7 +127,7 @@
    "pa": 1805.4,
    "strength": 124.3,
    "odds": 0.001,
-   "exp_wins": 7.4
+   "exp_wins": 7.3
   },
   {
    "id": 7,
@@ -137,7 +137,7 @@
    "t": 0,
    "pf": 1598.0,
    "pa": 1830.2,
-   "strength": 127.0,
+   "strength": 126.9,
    "odds": 0.001,
    "exp_wins": 7.2
   }
@@ -147,44 +147,44 @@
   "opp_id": 4,
   "actual_me": 0.0,
   "actual_opp": 0.0,
-  "proj_me": 146.2,
+  "proj_me": 158.9,
   "proj_opp": 140.3,
-  "win_prob": 0.582,
-  "starts_me": 72,
+  "win_prob": 0.735,
+  "starts_me": 78,
   "starts_opp": 68,
   "days": [
    {
     "date": "Mon Dec 28",
-    "me": 21.1,
-    "opp": 20.9,
-    "me_starts": 10,
+    "me": 26.2,
+    "opp": 21.0,
+    "me_starts": 12,
     "opp_starts": 10,
-    "stake": 42.1
+    "stake": 47.2
    },
    {
     "date": "Tue Dec 29",
-    "me": 27.6,
+    "me": 26.8,
     "opp": 32.4,
     "me_starts": 14,
     "opp_starts": 16,
-    "stake": 60.0,
+    "stake": 59.2,
     "swing": true
    },
    {
     "date": "Wed Dec 30",
-    "me": 14.6,
+    "me": 18.8,
     "opp": 10.3,
-    "me_starts": 7,
+    "me_starts": 9,
     "opp_starts": 5,
-    "stake": 24.8
+    "stake": 29.1
    },
    {
     "date": "Thu Dec 31",
-    "me": 15.2,
+    "me": 17.4,
     "opp": 31.5,
-    "me_starts": 8,
+    "me_starts": 9,
     "opp_starts": 15,
-    "stake": 46.7
+    "stake": 48.8
    },
    {
     "date": "Fri Jan 1",
@@ -192,15 +192,15 @@
     "opp": 5.6,
     "me_starts": 9,
     "opp_starts": 3,
-    "stake": 24.5
+    "stake": 24.4
    },
    {
     "date": "Sat Jan 2",
-    "me": 36.0,
+    "me": 38.1,
     "opp": 35.8,
-    "me_starts": 17,
+    "me_starts": 18,
     "opp_starts": 17,
-    "stake": 71.7,
+    "stake": 73.8,
     "swing": true
    },
    {
@@ -219,19 +219,19 @@
   "opp_id": 7,
   "actual_me": 0.0,
   "actual_opp": 0.0,
-  "proj_me": 155.8,
-  "proj_opp": 137.4,
-  "win_prob": 0.736,
+  "proj_me": 156.3,
+  "proj_opp": 137.3,
+  "win_prob": 0.742,
   "starts_me": 77,
   "starts_opp": 72,
   "days": [
    {
     "date": "Mon Jan 4",
-    "me": 27.1,
+    "me": 27.4,
     "opp": 13.0,
     "me_starts": 13,
     "opp_starts": 8,
-    "stake": 40.1
+    "stake": 40.3
    },
    {
     "date": "Tue Jan 5",
@@ -244,11 +244,11 @@
    },
    {
     "date": "Wed Jan 6",
-    "me": 15.4,
+    "me": 15.7,
     "opp": 6.1,
     "me_starts": 7,
     "opp_starts": 3,
-    "stake": 21.5
+    "stake": 21.7
    },
    {
     "date": "Thu Jan 7",
@@ -291,19 +291,19 @@
   "opp_id": 3,
   "actual_me": 0.0,
   "actual_opp": 0.0,
-  "proj_me": 141.9,
-  "proj_opp": 141.2,
-  "win_prob": 0.509,
-  "starts_me": 69,
+  "proj_me": 148.3,
+  "proj_opp": 141.3,
+  "win_prob": 0.596,
+  "starts_me": 72,
   "starts_opp": 72,
   "days": [
    {
     "date": "Mon Jan 11",
-    "me": 4.8,
+    "me": 7.0,
     "opp": 6.0,
-    "me_starts": 2,
+    "me_starts": 3,
     "opp_starts": 3,
-    "stake": 10.8
+    "stake": 13.0
    },
    {
     "date": "Tue Jan 12",
@@ -315,11 +315,11 @@
    },
    {
     "date": "Wed Jan 13",
-    "me": 22.3,
+    "me": 24.5,
     "opp": 18.0,
-    "me_starts": 10,
+    "me_starts": 11,
     "opp_starts": 9,
-    "stake": 40.4
+    "stake": 42.5
    },
    {
     "date": "Thu Jan 14",
@@ -332,11 +332,11 @@
    },
    {
     "date": "Fri Jan 15",
-    "me": 8.3,
+    "me": 10.4,
     "opp": 12.9,
-    "me_starts": 4,
+    "me_starts": 5,
     "opp_starts": 6,
-    "stake": 21.2
+    "stake": 23.3
    },
    {
     "date": "Sat Jan 16",
@@ -365,7 +365,7 @@
    "issues": [
     {
      "severity": "check",
-     "text": "Elias Pettersson is starting but listed INJURY_RESERVE - confirm he's eligible tonight."
+     "text": "Confirm Anton Forsberg starts in net (no confirmed-starter feed)."
     }
    ],
    "gain": 0.0,
@@ -463,7 +463,7 @@
      "pos": "D",
      "group": "D",
      "team": "WSH",
-     "injury": "INJURY_RESERVE",
+     "injury": "",
      "rate": 2.1,
      "src": {
       "sheet": 2.09,
@@ -483,7 +483,7 @@
       null
      ],
      "hot": false,
-     "out": "return date unknown",
+     "out": "",
      "opp": "EDM"
     },
     {
@@ -551,23 +551,23 @@
      "group": "F",
      "team": "VGK",
      "injury": "",
-     "rate": 2.25,
+     "rate": 2.26,
      "src": {
       "sheet": 2.24,
-      "model": 2.25,
+      "model": 2.26,
       "espn": 2.44,
-      "pace": 2.25,
-      "l15": 1.36
+      "pace": 2.29,
+      "l15": 1.73
      },
-     "cons": 2.25,
-     "dis": 0.09,
-     "exp_game": 1.86,
-     "gp": 35,
-     "fp": 78.8,
+     "cons": 2.28,
+     "dis": 0.08,
+     "exp_game": 1.88,
+     "gp": 36,
+     "fp": 82.4,
      "f": [
-      1.6,
-      1.36,
-      2.31
+      2.1,
+      1.73,
+      2.46
      ],
      "hot": false,
      "out": "",
@@ -609,23 +609,23 @@
      "group": "F",
      "team": "MIN",
      "injury": "",
-     "rate": 1.97,
+     "rate": 1.95,
      "src": {
       "sheet": 1.97,
-      "model": 1.97,
+      "model": 1.95,
       "espn": 1.79,
-      "pace": 1.96,
-      "l15": 1.28
+      "pace": 1.92,
+      "l15": 1.12
      },
-     "cons": 1.88,
-     "dis": 0.09,
-     "exp_game": 1.82,
-     "gp": 40,
-     "fp": 78.5,
+     "cons": 1.86,
+     "dis": 0.08,
+     "exp_game": 1.81,
+     "gp": 41,
+     "fp": 78.8,
      "f": [
-      1.1,
-      1.28,
-      1.21
+      0.83,
+      1.12,
+      1.14
      ],
      "hot": false,
      "out": "",
@@ -717,18 +717,49 @@
      "hot": false,
      "out": "return date unknown",
      "opp": "LA"
+    },
+    {
+     "id": 3036851,
+     "name": "Anton Forsberg",
+     "pos": "G",
+     "group": "G",
+     "team": "LA",
+     "injury": "",
+     "rate": 3.92,
+     "src": {
+      "sheet": 4.17,
+      "model": 3.92,
+      "espn": 4.56,
+      "pace": 3.51,
+      "l15": 5.73
+     },
+     "cons": 4.24,
+     "dis": 0.25,
+     "exp_game": 2.15,
+     "gp": 16,
+     "fp": 56.2,
+     "f": [
+      8.9,
+      5.73,
+      5.36
+     ],
+     "hot": false,
+     "out": "",
+     "opp": "VAN"
     }
    ],
    "best": [
+    "Anton Forsberg",
     "Macklin Celebrini",
     "Alex Tuch",
     "Joel Eriksson Ek",
-    "Mark Stone",
     "Ryan Leonard",
+    "Mark Stone",
     "Jack Quinn",
     "Moritz Seider",
     "Evan Bouchard",
     "Brandt Clarke",
+    "Jakob Chychrun",
     "Justin Faulk"
    ]
   },
@@ -742,22 +773,22 @@
     },
     {
      "severity": "fix",
-     "text": "Start Matty Beniers (SEA vs PHI) for Alex Tuch (no game)."
+     "text": "Start Matty Beniers (SEA vs PHI) for Jakob Chychrun (no game)."
     },
     {
      "severity": "fix",
-     "text": "Start Kent Johnson (CBJ vs MTL) for Brandt Clarke (no game)."
+     "text": "Start Kent Johnson (CBJ vs MTL) for Alex Tuch (no game)."
     },
     {
      "severity": "fix",
-     "text": "Start Connor Brown (NJ vs UTA) for Joel Eriksson Ek (no game)."
+     "text": "Start Connor Brown (NJ vs UTA) for Brandt Clarke (no game)."
     },
     {
      "severity": "check",
      "text": "Confirm Connor Hellebuyck starts in net (no confirmed-starter feed)."
     }
    ],
-   "gain": 6.3,
+   "gain": 6.2,
    "playing": [
     {
      "id": 5206628,
@@ -940,23 +971,23 @@
      "group": "F",
      "team": "VGK",
      "injury": "",
-     "rate": 2.25,
+     "rate": 2.26,
      "src": {
       "sheet": 2.24,
-      "model": 2.25,
+      "model": 2.26,
       "espn": 2.44,
-      "pace": 2.25,
-      "l15": 1.36
+      "pace": 2.29,
+      "l15": 1.73
      },
-     "cons": 2.25,
-     "dis": 0.09,
-     "exp_game": 1.86,
-     "gp": 35,
-     "fp": 78.8,
+     "cons": 2.28,
+     "dis": 0.08,
+     "exp_game": 1.88,
+     "gp": 36,
+     "fp": 82.4,
      "f": [
-      1.6,
-      1.36,
-      2.31
+      2.1,
+      1.73,
+      2.46
      ],
      "hot": false,
      "out": "",
@@ -1201,9 +1232,9 @@
     "Cutter Gauthier",
     "Jack Hughes",
     "Dylan Guenther",
-    "Robert Thomas",
     "Mark Stone",
     "Mikael Granlund",
+    "Robert Thomas",
     "Matty Beniers",
     "Kent Johnson",
     "Moritz Seider",
@@ -1390,7 +1421,7 @@
    "pos": "G",
    "group": "G",
    "team": "BOS",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "rate": 3.67,
    "src": {
     "sheet": 4.18,
@@ -1410,9 +1441,9 @@
     1.23
    ],
    "hot": false,
-   "out": "return date unknown",
+   "out": "",
    "ros": 86.1,
-   "slot": "G",
+   "slot": "BE",
    "g_this": 3,
    "g_next": 3,
    "luck": "",
@@ -1521,12 +1552,46 @@
    "light": 20
   },
   {
+   "id": 3036851,
+   "name": "Anton Forsberg",
+   "pos": "G",
+   "group": "G",
+   "team": "LA",
+   "injury": "",
+   "rate": 3.92,
+   "src": {
+    "sheet": 4.17,
+    "model": 3.92,
+    "espn": 4.56,
+    "pace": 3.51,
+    "l15": 5.73
+   },
+   "cons": 4.24,
+   "dis": 0.25,
+   "exp_game": 2.15,
+   "gp": 16,
+   "fp": 56.2,
+   "f": [
+    8.9,
+    5.73,
+    5.36
+   ],
+   "hot": false,
+   "out": "",
+   "ros": 81.7,
+   "slot": "G",
+   "g_this": 3,
+   "g_next": 3,
+   "luck": "",
+   "light": 20
+  },
+  {
    "id": 4024950,
    "name": "Jakob Chychrun",
    "pos": "D",
    "group": "D",
    "team": "WSH",
-   "injury": "INJURY_RESERVE",
+   "injury": "",
    "rate": 2.1,
    "src": {
     "sheet": 2.09,
@@ -1546,9 +1611,9 @@
     null
    ],
    "hot": false,
-   "out": "return date unknown",
+   "out": "",
    "ros": 79.8,
-   "slot": "IR",
+   "slot": "D",
    "g_this": 4,
    "g_next": 4,
    "luck": "Buy-low: 4% sh",
@@ -1582,7 +1647,7 @@
    "hot": false,
    "out": "return date unknown",
    "ros": 75.3,
-   "slot": "F",
+   "slot": "IR",
    "g_this": 4,
    "g_next": 3,
    "luck": "",
@@ -1663,31 +1728,31 @@
    "group": "F",
    "team": "VGK",
    "injury": "",
-   "rate": 2.25,
+   "rate": 2.26,
    "src": {
     "sheet": 2.24,
-    "model": 2.25,
+    "model": 2.26,
     "espn": 2.44,
-    "pace": 2.25,
-    "l15": 1.36
+    "pace": 2.29,
+    "l15": 1.73
    },
-   "cons": 2.25,
-   "dis": 0.09,
-   "exp_game": 1.86,
-   "gp": 35,
-   "fp": 78.8,
+   "cons": 2.28,
+   "dis": 0.08,
+   "exp_game": 1.88,
+   "gp": 36,
+   "fp": 82.4,
    "f": [
-    1.6,
-    1.36,
-    2.31
+    2.1,
+    1.73,
+    2.46
    ],
    "hot": false,
    "out": "",
-   "ros": 67.1,
+   "ros": 67.5,
    "slot": "F",
    "g_this": 4,
    "g_next": 3,
-   "luck": "Sell-high risk: 24% sh",
+   "luck": "Sell-high risk: 25% sh",
    "light": 16
   },
   {
@@ -1820,7 +1885,7 @@
    "hot": false,
    "out": "",
    "ros": 64.0,
-   "slot": "UTIL",
+   "slot": "F",
    "g_this": 3,
    "g_next": 3,
    "luck": "Cold streak: L15 -28% vs model",
@@ -1833,31 +1898,31 @@
    "group": "F",
    "team": "MIN",
    "injury": "",
-   "rate": 1.97,
+   "rate": 1.95,
    "src": {
     "sheet": 1.97,
-    "model": 1.97,
+    "model": 1.95,
     "espn": 1.79,
-    "pace": 1.96,
-    "l15": 1.28
+    "pace": 1.92,
+    "l15": 1.12
    },
-   "cons": 1.88,
-   "dis": 0.09,
-   "exp_game": 1.82,
-   "gp": 40,
-   "fp": 78.5,
+   "cons": 1.86,
+   "dis": 0.08,
+   "exp_game": 1.81,
+   "gp": 41,
+   "fp": 78.8,
    "f": [
-    1.1,
-    1.28,
-    1.21
+    0.83,
+    1.12,
+    1.14
    ],
    "hot": false,
    "out": "",
-   "ros": 62.0,
+   "ros": 61.5,
    "slot": "F",
    "g_this": 3,
    "g_next": 3,
-   "luck": "",
+   "luck": "Cold streak: L15 -43% vs model",
    "light": 14
   },
   {
@@ -2024,7 +2089,7 @@
    "hot": true,
    "out": "",
    "ros": 22.2,
-   "slot": "D",
+   "slot": "UTIL",
    "g_this": 3,
    "g_next": 3,
    "luck": "Hot streak: L15 +70% vs model",
@@ -2060,8 +2125,8 @@
    "hot": false,
    "out": "return date unknown",
    "ros": 63.5,
-   "score": 51.2,
-   "gain": 51.2,
+   "score": 51.3,
+   "gain": 51.3,
    "week_gain": -3.8,
    "drop": "Stian Solberg",
    "g_this": 3,
@@ -2105,8 +2170,8 @@
    "hot": false,
    "out": "return date unknown",
    "ros": 72.2,
-   "score": 49.6,
-   "gain": 49.7,
+   "score": 49.8,
+   "gain": 49.8,
    "week_gain": -3.8,
    "drop": "Stian Solberg",
    "g_this": 3,
@@ -2117,7 +2182,7 @@
    "status": "FREEAGENT",
    "light": 21,
    "alt_drops": [
-    "Connor Brown (+38)",
+    "Connor Brown (+39)",
     "Kent Johnson (+27)"
    ],
    "waiver": ""
@@ -2150,14 +2215,14 @@
    "hot": false,
    "out": "",
    "ros": 67.3,
-   "score": 47.2,
-   "gain": 47.1,
+   "score": 47.4,
+   "gain": 47.2,
    "week_gain": 9.0,
    "drop": "Stian Solberg",
    "g_this": 4,
    "g_next": 4,
    "po_games": 8,
-   "own_chg": 0.3,
+   "own_chg": 0.9,
    "luck": "",
    "status": "FREEAGENT",
    "light": 25,
@@ -2173,7 +2238,7 @@
    "pos": "D",
    "group": "D",
    "team": "WSH",
-   "injury": "",
+   "injury": "DAY_TO_DAY",
    "rate": 1.58,
    "src": {
     "sheet": 1.47,
@@ -2196,13 +2261,13 @@
    "out": "",
    "ros": 59.9,
    "score": 46.5,
-   "gain": 46.5,
-   "week_gain": 8.8,
+   "gain": 46.6,
+   "week_gain": 7.5,
    "drop": "Stian Solberg",
    "g_this": 4,
    "g_next": 4,
    "po_games": 8,
-   "own_chg": -0.4,
+   "own_chg": -0.6,
    "luck": "",
    "status": "FREEAGENT",
    "light": 25,
@@ -2240,20 +2305,20 @@
    "hot": false,
    "out": "",
    "ros": 66.8,
-   "score": 46.3,
-   "gain": 46.4,
-   "week_gain": 8.8,
+   "score": 46.4,
+   "gain": 46.5,
+   "week_gain": 8.9,
    "drop": "Stian Solberg",
    "g_this": 4,
    "g_next": 4,
    "po_games": 8,
-   "own_chg": -0.3,
+   "own_chg": -0.0,
    "luck": "",
    "status": "FREEAGENT",
    "light": 25,
    "alt_drops": [
-    "Connor Brown (+34)",
-    "Kent Johnson (+21)"
+    "Connor Brown (+35)",
+    "Kent Johnson (+22)"
    ],
    "waiver": ""
   },
@@ -2285,14 +2350,14 @@
    "hot": false,
    "out": "return date unknown",
    "ros": 65.5,
-   "score": 46.0,
-   "gain": 46.1,
+   "score": 45.9,
+   "gain": 45.9,
    "week_gain": -3.8,
    "drop": "Stian Solberg",
    "g_this": 4,
    "g_next": 2,
    "po_games": 7,
-   "own_chg": -0.4,
+   "own_chg": -0.3,
    "luck": "",
    "status": "FREEAGENT",
    "light": 17,
@@ -2331,13 +2396,13 @@
    "out": "",
    "ros": 69.2,
    "score": 43.7,
-   "gain": 43.7,
-   "week_gain": 7.8,
+   "gain": 43.6,
+   "week_gain": 7.7,
    "drop": "Stian Solberg",
    "g_this": 4,
    "g_next": 3,
    "po_games": 7,
-   "own_chg": 0.3,
+   "own_chg": 0.6,
    "luck": "",
    "status": "FREEAGENT",
    "light": 16,
@@ -2377,12 +2442,12 @@
    "ros": 57.3,
    "score": 43.0,
    "gain": 43.0,
-   "week_gain": 8.2,
+   "week_gain": 6.9,
    "drop": "Stian Solberg",
    "g_this": 4,
    "g_next": 4,
    "po_games": 8,
-   "own_chg": -0.1,
+   "own_chg": -0.0,
    "luck": "",
    "status": "FREEAGENT",
    "light": 25,
@@ -2420,20 +2485,65 @@
    "hot": false,
    "out": "",
    "ros": 55.7,
-   "score": 42.9,
-   "gain": 42.9,
-   "week_gain": 5.8,
+   "score": 43.0,
+   "gain": 43.0,
+   "week_gain": 4.5,
    "drop": "Stian Solberg",
    "g_this": 3,
    "g_next": 3,
    "po_games": 7,
-   "own_chg": -0.3,
+   "own_chg": -0.1,
    "luck": "Buy-low: 2% sh",
    "status": "FREEAGENT",
    "light": 15,
    "alt_drops": [
     "Connor Brown (+26)",
     "Kent Johnson (+16)"
+   ],
+   "waiver": ""
+  },
+  {
+   "id": 3042055,
+   "name": "Shea Theodore",
+   "pos": "D",
+   "group": "D",
+   "team": "VGK",
+   "injury": "",
+   "rate": 1.77,
+   "src": {
+    "sheet": 1.93,
+    "model": 1.77,
+    "espn": 1.6,
+    "pace": 1.63,
+    "l15": 2.7
+   },
+   "cons": 1.7,
+   "dis": 0.1,
+   "exp_game": 1.64,
+   "gp": 40,
+   "fp": 65.1,
+   "f": [
+    2.65,
+    2.7,
+    2.16
+   ],
+   "hot": true,
+   "out": "",
+   "ros": 59.2,
+   "score": 41.8,
+   "gain": 41.4,
+   "week_gain": 6.3,
+   "drop": "Stian Solberg",
+   "g_this": 4,
+   "g_next": 3,
+   "po_games": 6,
+   "own_chg": 1.9,
+   "luck": "Hot streak: L15 +52% vs model",
+   "status": "FREEAGENT",
+   "light": 16,
+   "alt_drops": [
+    "Connor Brown (+27)",
+    "Kent Johnson (+14)"
    ],
    "waiver": ""
   },
@@ -2465,9 +2575,9 @@
    "hot": false,
    "out": "",
    "ros": 66.8,
-   "score": 41.5,
-   "gain": 41.4,
-   "week_gain": 7.0,
+   "score": 41.7,
+   "gain": 41.5,
+   "week_gain": 7.2,
    "drop": "Stian Solberg",
    "g_this": 3,
    "g_next": 3,
@@ -2488,7 +2598,7 @@
    "pos": "RW",
    "group": "F",
    "team": "WSH",
-   "injury": "DAY_TO_DAY",
+   "injury": "OUT",
    "rate": 1.65,
    "src": {
     "sheet": 1.76,
@@ -2508,67 +2618,22 @@
     null
    ],
    "hot": false,
-   "out": "",
+   "out": "return date unknown",
    "ros": 62.8,
    "score": 41.1,
-   "gain": 41.1,
-   "week_gain": 8.0,
+   "gain": 41.2,
+   "week_gain": 8.1,
    "drop": "Stian Solberg",
    "g_this": 4,
    "g_next": 4,
    "po_games": 8,
-   "own_chg": -0.3,
+   "own_chg": -0.4,
    "luck": "",
    "status": "FREEAGENT",
    "light": 25,
    "alt_drops": [
     "Connor Brown (+29)",
     "Kent Johnson (+16)"
-   ],
-   "waiver": ""
-  },
-  {
-   "id": 3042055,
-   "name": "Shea Theodore",
-   "pos": "D",
-   "group": "D",
-   "team": "VGK",
-   "injury": "",
-   "rate": 1.76,
-   "src": {
-    "sheet": 1.93,
-    "model": 1.76,
-    "espn": 1.6,
-    "pace": 1.59,
-    "l15": 2.66
-   },
-   "cons": 1.68,
-   "dis": 0.1,
-   "exp_game": 1.63,
-   "gp": 39,
-   "fp": 62.2,
-   "f": [
-    2.57,
-    2.66,
-    2.1
-   ],
-   "hot": false,
-   "out": "",
-   "ros": 58.7,
-   "score": 40.9,
-   "gain": 40.7,
-   "week_gain": 7.5,
-   "drop": "Stian Solberg",
-   "g_this": 4,
-   "g_next": 3,
-   "po_games": 6,
-   "own_chg": 0.8,
-   "luck": "",
-   "status": "FREEAGENT",
-   "light": 16,
-   "alt_drops": [
-    "Connor Brown (+26)",
-    "Kent Johnson (+13)"
    ],
    "waiver": ""
   },
@@ -2600,14 +2665,14 @@
    "hot": false,
    "out": "",
    "ros": 54.9,
-   "score": 40.6,
+   "score": 40.8,
    "gain": 39.8,
-   "week_gain": 7.7,
+   "week_gain": 6.4,
    "drop": "Stian Solberg",
    "g_this": 4,
    "g_next": 4,
    "po_games": 8,
-   "own_chg": 3.8,
+   "own_chg": 7.1,
    "luck": "",
    "status": "FREEAGENT",
    "light": 25,
@@ -2623,7 +2688,7 @@
    "pos": "C/LW",
    "group": "F",
    "team": "PIT",
-   "injury": "DAY_TO_DAY",
+   "injury": "",
    "rate": 1.82,
    "src": {
     "sheet": 1.77,
@@ -2645,14 +2710,14 @@
    "hot": false,
    "out": "",
    "ros": 61.4,
-   "score": 40.5,
-   "gain": 40.6,
-   "week_gain": 6.4,
+   "score": 40.4,
+   "gain": 40.4,
+   "week_gain": 6.3,
    "drop": "Stian Solberg",
    "g_this": 4,
    "g_next": 2,
    "po_games": 7,
-   "own_chg": -0.4,
+   "own_chg": -0.1,
    "luck": "",
    "status": "FREEAGENT",
    "light": 17,
@@ -2697,7 +2762,7 @@
    "g_this": 3,
    "g_next": 3,
    "po_games": 7,
-   "own_chg": -0.0,
+   "own_chg": -0.1,
    "luck": "Cold streak: L15 -43% vs model",
    "status": "FREEAGENT",
    "light": 16,
@@ -2735,14 +2800,14 @@
    "hot": false,
    "out": "",
    "ros": 53.2,
-   "score": 38.9,
-   "gain": 38.9,
-   "week_gain": 8.7,
+   "score": 39.1,
+   "gain": 39.0,
+   "week_gain": 7.4,
    "drop": "Stian Solberg",
    "g_this": 4,
    "g_next": 4,
    "po_games": 7,
-   "own_chg": 0.0,
+   "own_chg": 0.4,
    "luck": "Buy-low: 2% sh",
    "status": "FREEAGENT",
    "light": 14,
@@ -2759,35 +2824,35 @@
    "group": "D",
    "team": "VGK",
    "injury": "",
-   "rate": 1.59,
+   "rate": 1.6,
    "src": {
     "sheet": 1.59,
-    "model": 1.59,
+    "model": 1.6,
     "espn": null,
-    "pace": 1.59,
-    "l15": 1.38
+    "pace": 1.62,
+    "l15": 1.57
    },
-   "cons": 1.59,
-   "dis": 0.0,
-   "exp_game": 1.57,
-   "gp": 39,
-   "fp": 62.2,
+   "cons": 1.6,
+   "dis": 0.01,
+   "exp_game": 1.58,
+   "gp": 40,
+   "fp": 64.7,
    "f": [
-    1.7,
-    1.38,
-    1.94
+    1.9,
+    1.57,
+    1.98
    ],
    "hot": false,
    "out": "",
-   "ros": 56.6,
-   "score": 38.0,
-   "gain": 38.0,
-   "week_gain": 7.1,
+   "ros": 57.0,
+   "score": 38.6,
+   "gain": 38.6,
+   "week_gain": 5.9,
    "drop": "Stian Solberg",
    "g_this": 4,
    "g_next": 3,
    "po_games": 6,
-   "own_chg": -0.2,
+   "own_chg": 0.3,
    "luck": "Buy-low: 2% sh",
    "status": "FREEAGENT",
    "light": 16,
@@ -2825,20 +2890,20 @@
    "hot": false,
    "out": "return date unknown",
    "ros": 57.4,
-   "score": 37.0,
-   "gain": 37.2,
+   "score": 37.1,
+   "gain": 37.3,
    "week_gain": 5.0,
    "drop": "Stian Solberg",
    "g_this": 3,
    "g_next": 3,
    "po_games": 7,
-   "own_chg": -0.9,
+   "own_chg": -0.8,
    "luck": "",
    "status": "FREEAGENT",
    "light": 14,
    "alt_drops": [
     "Connor Brown (+23)",
-    "Kent Johnson (+12)"
+    "Kent Johnson (+13)"
    ],
    "waiver": ""
   },
@@ -2870,20 +2935,65 @@
    "hot": false,
    "out": "",
    "ros": 54.8,
-   "score": 36.6,
-   "gain": 36.6,
-   "week_gain": 7.2,
+   "score": 36.7,
+   "gain": 36.7,
+   "week_gain": 7.3,
    "drop": "Stian Solberg",
    "g_this": 3,
    "g_next": 4,
    "po_games": 6,
-   "own_chg": -0.0,
+   "own_chg": -0.5,
    "luck": "",
    "status": "FREEAGENT",
    "light": 14,
    "alt_drops": [
     "Connor Brown (+23)",
     "Kent Johnson (+10)"
+   ],
+   "waiver": ""
+  },
+  {
+   "id": 4697383,
+   "name": "Quinton Byfield",
+   "pos": "C",
+   "group": "F",
+   "team": "LA",
+   "injury": "",
+   "rate": 1.63,
+   "src": {
+    "sheet": 1.79,
+    "model": 1.63,
+    "espn": 1.63,
+    "pace": 1.36,
+    "l15": 0.93
+   },
+   "cons": 1.5,
+   "dis": 0.18,
+   "exp_game": 1.63,
+   "gp": 32,
+   "fp": 43.5,
+   "f": [
+    2.05,
+    0.93,
+    1.64
+   ],
+   "hot": false,
+   "out": "",
+   "ros": 62.0,
+   "score": 35.2,
+   "gain": 35.0,
+   "week_gain": 4.9,
+   "drop": "Stian Solberg",
+   "g_this": 3,
+   "g_next": 3,
+   "po_games": 7,
+   "own_chg": 0.7,
+   "luck": "Cold streak: L15 -43% vs model",
+   "status": "FREEAGENT",
+   "light": 20,
+   "alt_drops": [
+    "Connor Brown (+26)",
+    "Kent Johnson (+13)"
    ],
    "waiver": ""
   },
@@ -2915,14 +3025,14 @@
    "hot": false,
    "out": "",
    "ros": 62.8,
-   "score": 35.2,
-   "gain": 35.2,
-   "week_gain": 6.7,
+   "score": 35.0,
+   "gain": 35.0,
+   "week_gain": 6.5,
    "drop": "Stian Solberg",
    "g_this": 3,
    "g_next": 4,
    "po_games": 6,
-   "own_chg": -0.0,
+   "own_chg": -0.2,
    "luck": "Cold streak: L15 -45% vs model",
    "status": "WAIVERS",
    "light": 21,
@@ -2931,51 +3041,6 @@
     "Kent Johnson (+12)"
    ],
    "waiver": "clears Tue 3am"
-  },
-  {
-   "id": 4697383,
-   "name": "Quinton Byfield",
-   "pos": "C",
-   "group": "F",
-   "team": "LA",
-   "injury": "",
-   "rate": 1.63,
-   "src": {
-    "sheet": 1.79,
-    "model": 1.63,
-    "espn": 1.63,
-    "pace": 1.36,
-    "l15": 0.93
-   },
-   "cons": 1.5,
-   "dis": 0.18,
-   "exp_game": 1.63,
-   "gp": 32,
-   "fp": 43.5,
-   "f": [
-    2.05,
-    0.93,
-    1.64
-   ],
-   "hot": false,
-   "out": "",
-   "ros": 62.0,
-   "score": 35.0,
-   "gain": 35.0,
-   "week_gain": 4.9,
-   "drop": "Stian Solberg",
-   "g_this": 3,
-   "g_next": 3,
-   "po_games": 7,
-   "own_chg": 0.1,
-   "luck": "Cold streak: L15 -43% vs model",
-   "status": "FREEAGENT",
-   "light": 20,
-   "alt_drops": [
-    "Connor Brown (+25)",
-    "Kent Johnson (+13)"
-   ],
-   "waiver": ""
   },
   {
    "id": 4352770,
@@ -3006,13 +3071,13 @@
    "out": "",
    "ros": 52.8,
    "score": 34.6,
-   "gain": 34.6,
-   "week_gain": 6.1,
+   "gain": 34.5,
+   "week_gain": 4.7,
    "drop": "Stian Solberg",
    "g_this": 4,
    "g_next": 3,
    "po_games": 7,
-   "own_chg": 0.0,
+   "own_chg": 0.2,
    "luck": "Buy-low: 3% sh",
    "status": "FREEAGENT",
    "light": 16,
@@ -3051,13 +3116,13 @@
    "out": "",
    "ros": 63.4,
    "score": 34.4,
-   "gain": 34.4,
+   "gain": 34.3,
    "week_gain": 6.5,
    "drop": "Stian Solberg",
    "g_this": 4,
    "g_next": 3,
    "po_games": 6,
-   "own_chg": 0.2,
+   "own_chg": 0.4,
    "luck": "",
    "status": "FREEAGENT",
    "light": 18,
@@ -3095,14 +3160,14 @@
    "hot": false,
    "out": "",
    "ros": 54.9,
-   "score": 34.3,
+   "score": 34.4,
    "gain": 34.4,
-   "week_gain": 6.6,
+   "week_gain": 5.2,
    "drop": "Stian Solberg",
    "g_this": 3,
    "g_next": 4,
    "po_games": 6,
-   "own_chg": -0.4,
+   "own_chg": -0.1,
    "luck": "Cold streak: L15 -51% vs model",
    "status": "FREEAGENT",
    "light": 15,
@@ -3140,14 +3205,14 @@
    "hot": false,
    "out": "",
    "ros": 59.7,
-   "score": 32.4,
-   "gain": 32.3,
-   "week_gain": 4.8,
+   "score": 32.2,
+   "gain": 32.2,
+   "week_gain": 4.7,
    "drop": "Stian Solberg",
    "g_this": 3,
    "g_next": 3,
    "po_games": 6,
-   "own_chg": 0.5,
+   "own_chg": 0.3,
    "luck": "Sell-high risk: 17% sh",
    "status": "FREEAGENT",
    "light": 15,
@@ -4088,7 +4153,7 @@
     "status": "FREEAGENT"
    }
   ],
-  "adds_used": 0,
+  "adds_used": 1,
   "adds_limit": 6,
   "this": {
    "label": "Matchup 14 (Dec 28-Jan 3)",
@@ -4096,9 +4161,9 @@
     {
      "period": 91,
      "date": "Mon Dec 28",
-     "G": 2,
-     "skater": 6,
-     "starts": 10,
+     "G": 1,
+     "skater": 5,
+     "starts": 12,
      "nhl": true
     },
     {
@@ -4112,33 +4177,33 @@
     {
      "period": 93,
      "date": "Wed Dec 30",
-     "G": 2,
-     "skater": 10,
-     "starts": 6,
+     "G": 0,
+     "skater": 9,
+     "starts": 9,
      "nhl": true
     },
     {
      "period": 94,
      "date": "Thu Dec 31",
      "G": 2,
-     "skater": 8,
-     "starts": 8,
+     "skater": 7,
+     "starts": 9,
      "nhl": true
     },
     {
      "period": 95,
      "date": "Fri Jan 1",
-     "G": 1,
+     "G": 0,
      "skater": 9,
-     "starts": 8,
+     "starts": 9,
      "nhl": true
     },
     {
      "period": 96,
      "date": "Sat Jan 2",
-     "G": 1,
-     "skater": 1,
-     "starts": 16,
+     "G": 0,
+     "skater": 0,
+     "starts": 18,
      "nhl": true
     },
     {
@@ -4152,25 +4217,11 @@
    ],
    "moves": [
     {
-     "add": "Rasmus Sandin",
-     "add_pos": "D",
-     "add_team": "WSH",
-     "drop": "Stian Solberg",
-     "gain": 6.2,
-     "days": [
-      "Mon 28",
-      "Wed 30",
-      "Thu 31",
-      "Sat 2"
-     ],
-     "waivers": false
-    },
-    {
      "add": "Jet Greaves",
      "add_pos": "G",
      "add_team": "CBJ",
-     "drop": "Connor Brown",
-     "gain": 5.3,
+     "drop": "Stian Solberg",
+     "gain": 5.7,
      "days": [
       "Tue 29",
       "Thu 31",
@@ -4180,11 +4231,25 @@
      "waivers": false
     },
     {
+     "add": "Rasmus Sandin",
+     "add_pos": "D",
+     "add_team": "WSH",
+     "drop": "Connor Brown",
+     "gain": 4.5,
+     "days": [
+      "Mon 28",
+      "Wed 30",
+      "Thu 31",
+      "Sat 2"
+     ],
+     "waivers": false
+    },
+    {
      "add": "Shea Theodore",
      "add_pos": "D",
      "add_team": "VGK",
      "drop": "Jack Quinn",
-     "gain": 3.2,
+     "gain": 3.4,
      "days": [
       "Mon 28",
       "Tue 29",
@@ -4194,16 +4259,16 @@
      "waivers": false
     },
     {
-     "add": "Kiefer Sherwood",
+     "add": "Evgeni Malkin",
      "add_pos": "F",
-     "add_team": "SJ",
-     "drop": "Joel Eriksson Ek",
-     "gain": 2.4,
+     "add_team": "PIT",
+     "drop": "Kent Johnson",
+     "gain": 2.6,
      "days": [
-      "Mon 28",
       "Tue 29",
+      "Thu 31",
       "Fri 1",
-      "Sat 2"
+      "Sun 3"
      ],
      "waivers": false
     }
@@ -4215,25 +4280,25 @@
     {
      "period": 98,
      "date": "Mon Jan 4",
+     "G": 0,
+     "skater": 5,
+     "starts": 13,
+     "nhl": true
+    },
+    {
+     "period": 99,
+     "date": "Tue Jan 5",
      "G": 1,
      "skater": 6,
      "starts": 11,
      "nhl": true
     },
     {
-     "period": 99,
-     "date": "Tue Jan 5",
-     "G": 2,
-     "skater": 6,
-     "starts": 10,
-     "nhl": true
-    },
-    {
      "period": 100,
      "date": "Wed Jan 6",
-     "G": 2,
-     "skater": 12,
-     "starts": 4,
+     "G": 0,
+     "skater": 11,
+     "starts": 7,
      "nhl": true
     },
     {
@@ -4248,24 +4313,24 @@
      "period": 102,
      "date": "Fri Jan 8",
      "G": 2,
-     "skater": 6,
-     "starts": 10,
+     "skater": 5,
+     "starts": 11,
      "nhl": true
     },
     {
      "period": 103,
      "date": "Sat Jan 9",
-     "G": 1,
+     "G": 0,
      "skater": 4,
-     "starts": 13,
+     "starts": 14,
      "nhl": true
     },
     {
      "period": 104,
      "date": "Sun Jan 10",
      "G": 2,
-     "skater": 11,
-     "starts": 5,
+     "skater": 10,
+     "starts": 6,
      "nhl": true
     }
    ],
@@ -5067,80 +5132,81 @@
     182
    ],
    "mine": {
-    "UTA": [
-     "Guenther"
-    ],
-    "CBJ": [
-     "Johnson"
+    "EDM": [
+     "Bouchard"
     ],
     "COL": [
      "Blackwood"
-    ],
-    "SJ": [
-     "Celebrini"
-    ],
-    "BUF": [
-     "Quinn"
-    ],
-    "DET": [
-     "Faulk",
-     "Seider"
-    ],
-    "BOS": [
-     "Swayman"
-    ],
-    "EDM": [
-     "Bouchard"
     ],
     "ANA": [
      "Gauthier",
      "Granlund",
      "Solberg"
     ],
-    "NJ": [
-     "Brown",
-     "Hellebuyck",
-     "Hughes"
-    ],
-    "MIN": [
-     "Ek"
-    ],
-    "VGK": [
-     "Stone"
-    ],
     "SEA": [
      "Beniers"
+    ],
+    "SJ": [
+     "Celebrini"
     ],
     "WSH": [
      "Chychrun",
      "Leonard",
      "Tuch"
     ],
+    "BUF": [
+     "Quinn"
+    ],
+    "CBJ": [
+     "Johnson"
+    ],
+    "MIN": [
+     "Ek"
+    ],
+    "VAN": [
+     "Pettersson"
+    ],
     "LA": [
-     "Clarke"
+     "Clarke",
+     "Forsberg"
+    ],
+    "BOS": [
+     "Swayman"
+    ],
+    "NJ": [
+     "Brown",
+     "Hellebuyck",
+     "Hughes"
+    ],
+    "UTA": [
+     "Guenther"
     ],
     "STL": [
      "Thomas"
     ],
-    "VAN": [
-     "Pettersson"
+    "DET": [
+     "Faulk",
+     "Seider"
+    ],
+    "VGK": [
+     "Stone"
     ]
    },
    "my_playing": [
     5,
+    18,
+    9,
+    16,
+    6,
     16,
     8,
-    15,
-    5,
-    15,
     7,
-    6,
-    12,
-    8,
-    10,
-    6,
-    18,
-    10
+    13,
+    9,
+    11,
+    7,
+    20,
+    11
    ]
   },
   "weight": 2.0,
@@ -5405,24 +5471,24 @@
   "avg_games": 6.4,
   "teams": [
    {
-    "name": "PuttinOnTheFoil",
-    "me": false,
+    "name": "Jabroni Beaters",
+    "me": true,
     "weeks": [
-     136.9,
-     149.0
+     152.1,
+     154.7
     ],
-    "total": 285.9,
-    "odds": 0.985
+    "total": 306.8,
+    "odds": 0.998
    },
    {
     "name": "Mike's Magnificent Team",
     "me": false,
     "weeks": [
      134.5,
-     148.4
+     148.5
     ],
     "total": 282.9,
-    "odds": 0.024
+    "odds": 0.025
    },
    {
     "name": "Matt's Monstrous Team",
@@ -5432,37 +5498,37 @@
      147.6
     ],
     "total": 282.2,
-    "odds": 0.983
+    "odds": 0.984
    },
    {
-    "name": "Jabroni Beaters",
-    "me": true,
+    "name": "PuttinOnTheFoil",
+    "me": false,
     "weeks": [
-     141.6,
-     139.9
+     131.7,
+     144.4
     ],
-    "total": 281.5,
-    "odds": 0.996
+    "total": 276.2,
+    "odds": 0.987
    },
    {
     "name": "Torts Illustrated",
     "me": false,
     "weeks": [
-     135.7,
+     135.3,
      138.6
     ],
-    "total": 274.2,
-    "odds": 0.912
+    "total": 273.8,
+    "odds": 0.909
    },
    {
     "name": "McDISHHH",
     "me": false,
     "weeks": [
-     125.2,
+     125.1,
      134.6
     ],
-    "total": 259.8,
-    "odds": 0.099
+    "total": 259.7,
+    "odds": 0.096
    },
    {
     "name": "Timmy's Tenacious Team",
@@ -5478,10 +5544,10 @@
     "name": "Angie\u2019s Bear Balls",
     "me": false,
     "weeks": [
-     123.8,
+     123.7,
      130.8
     ],
-    "total": 254.6,
+    "total": 254.5,
     "odds": 0.001
    }
   ],
@@ -5697,6 +5763,16 @@
     "total": 7
    },
    {
+    "name": "Anton Forsberg",
+    "group": "G",
+    "team": "LA",
+    "weeks": [
+     3,
+     4
+    ],
+    "total": 7
+   },
+   {
     "name": "Jakob Chychrun",
     "group": "D",
     "team": "WSH",
@@ -5734,10 +5810,10 @@
    "name": "McDISHHH",
    "me": false,
    "need": "G",
-   "surplus": "F",
+   "surplus": "D",
    "ranks": {
     "F": {
-     "q": 1,
+     "q": 2,
      "ros": 4,
      "ros_pts": 957
     },
@@ -5754,7 +5830,7 @@
     "Total": {
      "q": 3,
      "ros": 5,
-     "ros_pts": 1640
+     "ros_pts": 1639
     }
    },
    "players": [
@@ -5849,36 +5925,6 @@
      "slot": "F"
     },
     {
-     "id": 4320548,
-     "name": "Quinn Hughes",
-     "pos": "D",
-     "group": "D",
-     "team": "MIN",
-     "injury": "",
-     "rate": 2.47,
-     "src": {
-      "sheet": 2.46,
-      "model": 2.47,
-      "espn": 2.25,
-      "pace": 2.49,
-      "l15": 2.92
-     },
-     "cons": 2.48,
-     "dis": 0.1,
-     "exp_game": 2.44,
-     "gp": 34,
-     "fp": 84.6,
-     "f": [
-      2.95,
-      2.92,
-      1.97
-     ],
-     "hot": false,
-     "out": "",
-     "ros": 83.0,
-     "slot": "D"
-    },
-    {
      "id": 4233594,
      "name": "Nick Suzuki",
      "pos": "C",
@@ -5909,33 +5955,63 @@
      "slot": "F"
     },
     {
+     "id": 4320548,
+     "name": "Quinn Hughes",
+     "pos": "D",
+     "group": "D",
+     "team": "MIN",
+     "injury": "",
+     "rate": 2.46,
+     "src": {
+      "sheet": 2.46,
+      "model": 2.46,
+      "espn": 2.25,
+      "pace": 2.45,
+      "l15": 2.65
+     },
+     "cons": 2.46,
+     "dis": 0.09,
+     "exp_game": 2.43,
+     "gp": 35,
+     "fp": 85.9,
+     "f": [
+      2.4,
+      2.65,
+      1.91
+     ],
+     "hot": false,
+     "out": "",
+     "ros": 82.5,
+     "slot": "D"
+    },
+    {
      "id": 3899937,
      "name": "Mitch Marner",
      "pos": "RW",
      "group": "F",
      "team": "VGK",
      "injury": "",
-     "rate": 2.21,
+     "rate": 2.2,
      "src": {
       "sheet": 2.1,
-      "model": 2.21,
+      "model": 2.2,
       "espn": 2.09,
-      "pace": 2.37,
-      "l15": 3.16
+      "pace": 2.36,
+      "l15": 2.93
      },
-     "cons": 2.29,
+     "cons": 2.28,
      "dis": 0.12,
-     "exp_game": 2.21,
-     "gp": 37,
-     "fp": 87.7,
+     "exp_game": 2.2,
+     "gp": 38,
+     "fp": 89.5,
      "f": [
-      3.03,
-      3.16,
-      2.73
+      2.72,
+      2.93,
+      2.66
      ],
-     "hot": false,
+     "hot": true,
      "out": "",
-     "ros": 79.5,
+     "ros": 79.4,
      "slot": "F"
     },
     {
@@ -6484,28 +6560,28 @@
    "id": 2,
    "name": "PuttinOnTheFoil",
    "me": false,
-   "need": "D",
+   "need": "F",
    "surplus": "G",
    "ranks": {
     "F": {
-     "q": 4,
-     "ros": 5,
-     "ros_pts": 955
+     "q": 5,
+     "ros": 6,
+     "ros_pts": 929
     },
     "D": {
      "q": 7,
      "ros": 4,
-     "ros_pts": 450
+     "ros_pts": 458
     },
     "G": {
      "q": 1,
-     "ros": 2,
+     "ros": 3,
      "ros_pts": 269
     },
     "Total": {
      "q": 5,
-     "ros": 3,
-     "ros_pts": 1674
+     "ros": 4,
+     "ros_pts": 1656
     }
    },
    "players": [
@@ -6537,7 +6613,7 @@
      "hot": false,
      "out": "",
      "ros": 113.6,
-     "slot": "G"
+     "slot": "BE"
     },
     {
      "id": 5452,
@@ -6576,27 +6652,27 @@
      "group": "F",
      "team": "MIN",
      "injury": "",
-     "rate": 2.77,
+     "rate": 2.79,
      "src": {
       "sheet": 2.71,
-      "model": 2.77,
+      "model": 2.79,
       "espn": 2.54,
-      "pace": 2.87,
-      "l15": 2.77
+      "pace": 2.92,
+      "l15": 3.28
      },
-     "cons": 2.77,
-     "dis": 0.12,
-     "exp_game": 2.6,
-     "gp": 37,
-     "fp": 106.1,
+     "cons": 2.86,
+     "dis": 0.13,
+     "exp_game": 2.62,
+     "gp": 38,
+     "fp": 110.9,
      "f": [
-      1.45,
-      null,
-      1.7
+      2.57,
+      3.28,
+      2.01
      ],
      "hot": false,
      "out": "",
-     "ros": 88.5,
+     "ros": 89.2,
      "slot": "F"
     },
     {
@@ -6635,7 +6711,7 @@
      "pos": "LW",
      "group": "F",
      "team": "TB",
-     "injury": "",
+     "injury": "OUT",
      "rate": 2.34,
      "src": {
       "sheet": 2.26,
@@ -6655,7 +6731,7 @@
       null
      ],
      "hot": false,
-     "out": "",
+     "out": "return date unknown",
      "ros": 84.1,
      "slot": "F"
     },
@@ -6717,7 +6793,7 @@
      "hot": false,
      "out": "",
      "ros": 76.8,
-     "slot": "BE"
+     "slot": "G"
     },
     {
      "id": 5080143,
@@ -6837,7 +6913,7 @@
      "hot": false,
      "out": "",
      "ros": 69.8,
-     "slot": "F"
+     "slot": "UTIL"
     },
     {
      "id": 5149186,
@@ -6867,7 +6943,7 @@
      "hot": true,
      "out": "",
      "ros": 68.4,
-     "slot": "UTIL"
+     "slot": "F"
     },
     {
      "id": 5216918,
@@ -6897,7 +6973,7 @@
      "hot": true,
      "out": "",
      "ros": 66.9,
-     "slot": "BE"
+     "slot": "D"
     },
     {
      "id": 3988803,
@@ -6957,7 +7033,7 @@
      "hot": true,
      "out": "",
      "ros": 65.8,
-     "slot": "UTIL"
+     "slot": "F"
     },
     {
      "id": 2591155,
@@ -7017,7 +7093,7 @@
      "hot": false,
      "out": "",
      "ros": 60.5,
-     "slot": "F"
+     "slot": "UTIL"
     },
     {
      "id": 3025662,
@@ -7047,7 +7123,7 @@
      "hot": false,
      "out": "",
      "ros": 60.2,
-     "slot": "BE"
+     "slot": "D"
     },
     {
      "id": 4565229,
@@ -7107,7 +7183,7 @@
      "hot": false,
      "out": "",
      "ros": 58.4,
-     "slot": "D"
+     "slot": "BE"
     },
     {
      "id": 3904186,
@@ -7115,7 +7191,7 @@
      "pos": "D",
      "group": "D",
      "team": "VGK",
-     "injury": "DAY_TO_DAY",
+     "injury": "OUT",
      "rate": 1.62,
      "src": {
       "sheet": 1.72,
@@ -7170,6 +7246,36 @@
      "slot": "D"
     },
     {
+     "id": 4316970,
+     "name": "Morgan Barron",
+     "pos": "C",
+     "group": "F",
+     "team": "WPG",
+     "injury": "",
+     "rate": 1.4,
+     "src": {
+      "sheet": 1.17,
+      "model": 1.4,
+      "espn": null,
+      "pace": 1.72,
+      "l15": 2.48
+     },
+     "cons": 1.72,
+     "dis": 0.19,
+     "exp_game": 1.37,
+     "gp": 40,
+     "fp": 68.9,
+     "f": [
+      3.25,
+      2.48,
+      1.96
+     ],
+     "hot": true,
+     "out": "",
+     "ros": 47.8,
+     "slot": "F"
+    },
+    {
      "id": 5080173,
      "name": "Sam Rinzel",
      "pos": "D",
@@ -7197,37 +7303,7 @@
      "hot": false,
      "out": "",
      "ros": 45.1,
-     "slot": "D"
-    },
-    {
-     "id": 4915349,
-     "name": "Juraj Slafkovsky",
-     "pos": "LW/RW",
-     "group": "F",
-     "team": "MTL",
-     "injury": "OUT",
-     "rate": 2.0,
-     "src": {
-      "sheet": 2.09,
-      "model": 2.0,
-      "espn": 2.17,
-      "pace": 1.88,
-      "l15": 2.3
-     },
-     "cons": 2.09,
-     "dis": 0.14,
-     "exp_game": 2.0,
-     "gp": 39,
-     "fp": 73.2,
-     "f": [
-      0.55,
-      2.3,
-      2.56
-     ],
-     "hot": true,
-     "out": "back ~Jan 24 per note of Dec 27",
-     "ros": 42.0,
-     "slot": "F"
+     "slot": "BE"
     }
    ]
   },
@@ -7250,13 +7326,13 @@
     },
     "G": {
      "q": 3,
-     "ros": 3,
+     "ros": 4,
      "ros_pts": 256
     },
     "Total": {
      "q": 4,
      "ros": 6,
-     "ros_pts": 1569
+     "ros_pts": 1570
     }
    },
    "players": [
@@ -7266,7 +7342,7 @@
      "pos": "G",
      "group": "G",
      "team": "NYI",
-     "injury": "OUT",
+     "injury": "DAY_TO_DAY",
      "rate": 4.54,
      "src": {
       "sheet": 4.42,
@@ -7286,7 +7362,7 @@
       4.21
      ],
      "hot": false,
-     "out": "return date unknown",
+     "out": "",
      "ros": 109.7,
      "slot": "G"
     },
@@ -7348,7 +7424,7 @@
      "hot": false,
      "out": "",
      "ros": 89.2,
-     "slot": "BE"
+     "slot": "G"
     },
     {
      "id": 3648002,
@@ -7357,27 +7433,27 @@
      "group": "F",
      "team": "VGK",
      "injury": "",
-     "rate": 2.49,
+     "rate": 2.48,
      "src": {
       "sheet": 2.55,
-      "model": 2.49,
+      "model": 2.48,
       "espn": 2.4,
-      "pace": 2.41,
-      "l15": 1.42
+      "pace": 2.39,
+      "l15": 1.48
      },
      "cons": 2.4,
      "dis": 0.04,
-     "exp_game": 2.43,
-     "gp": 39,
-     "fp": 93.9,
+     "exp_game": 2.42,
+     "gp": 40,
+     "fp": 95.7,
      "f": [
-      1.6,
-      1.42,
-      2.04
+      1.65,
+      1.48,
+      2.02
      ],
      "hot": false,
      "out": "",
-     "ros": 87.4,
+     "ros": 87.2,
      "slot": "F"
     },
     {
@@ -7438,7 +7514,7 @@
      "hot": false,
      "out": "",
      "ros": 82.5,
-     "slot": "F"
+     "slot": "UTIL"
     },
     {
      "id": 4565262,
@@ -7528,7 +7604,7 @@
      "hot": false,
      "out": "",
      "ros": 74.6,
-     "slot": "BE"
+     "slot": "F"
     },
     {
      "id": 4588165,
@@ -7558,7 +7634,7 @@
      "hot": false,
      "out": "",
      "ros": 68.8,
-     "slot": "G"
+     "slot": "BE"
     },
     {
      "id": 3041992,
@@ -7618,7 +7694,7 @@
      "hot": false,
      "out": "",
      "ros": 67.1,
-     "slot": "D"
+     "slot": "UTIL"
     },
     {
      "id": 4874720,
@@ -7648,7 +7724,7 @@
      "hot": true,
      "out": "",
      "ros": 64.0,
-     "slot": "UTIL"
+     "slot": "D"
     },
     {
      "id": 5149155,
@@ -7678,7 +7754,7 @@
      "hot": false,
      "out": "",
      "ros": 61.1,
-     "slot": "BE"
+     "slot": "F"
     },
     {
      "id": 5361709,
@@ -7747,27 +7823,27 @@
      "group": "D",
      "team": "MIN",
      "injury": "",
-     "rate": 1.71,
+     "rate": 1.72,
      "src": {
       "sheet": 1.89,
-      "model": 1.71,
+      "model": 1.72,
       "espn": 1.94,
-      "pace": 1.37,
-      "l15": 1.28
+      "pace": 1.41,
+      "l15": 1.4
      },
-     "cons": 1.54,
-     "dis": 0.37,
-     "exp_game": 1.71,
-     "gp": 19,
-     "fp": 26.1,
+     "cons": 1.56,
+     "dis": 0.34,
+     "exp_game": 1.72,
+     "gp": 20,
+     "fp": 28.1,
      "f": [
-      1.0,
-      1.28,
-      1.27
+      1.33,
+      1.4,
+      1.32
      ],
      "hot": false,
      "out": "",
-     "ros": 58.3,
+     "ros": 58.5,
      "slot": "BE"
     },
     {
@@ -7798,7 +7874,7 @@
      "hot": false,
      "out": "",
      "ros": 58.0,
-     "slot": "UTIL"
+     "slot": "F"
     },
     {
      "id": 4565231,
@@ -7858,7 +7934,7 @@
      "hot": false,
      "out": "",
      "ros": 54.3,
-     "slot": "F"
+     "slot": "BE"
     },
     {
      "id": 5149231,
@@ -7888,7 +7964,7 @@
      "hot": false,
      "out": "",
      "ros": 50.4,
-     "slot": "F"
+     "slot": "BE"
     },
     {
      "id": 4915855,
@@ -7927,27 +8003,27 @@
      "group": "F",
      "team": "VGK",
      "injury": "",
-     "rate": 1.37,
+     "rate": 1.39,
      "src": {
       "sheet": 1.29,
-      "model": 1.37,
+      "model": 1.39,
       "espn": 1.43,
-      "pace": 1.5,
-      "l15": 1.24
+      "pace": 1.53,
+      "l15": 1.47
      },
-     "cons": 1.4,
-     "dis": 0.09,
-     "exp_game": 1.12,
-     "gp": 39,
-     "fp": 58.5,
+     "cons": 1.45,
+     "dis": 0.1,
+     "exp_game": 1.13,
+     "gp": 40,
+     "fp": 61.1,
      "f": [
-      1.5,
-      1.24,
-      1.97
+      1.77,
+      1.47,
+      2.02
      ],
      "hot": true,
      "out": "",
-     "ros": 40.4,
+     "ros": 40.8,
      "slot": "BE"
     }
    ]
@@ -7960,7 +8036,7 @@
    "surplus": "F",
    "ranks": {
     "F": {
-     "q": 2,
+     "q": 1,
      "ros": 1,
      "ros_pts": 1152
     },
@@ -8279,7 +8355,7 @@
      "hot": true,
      "out": "",
      "ros": 73.4,
-     "slot": "F"
+     "slot": "BE"
     },
     {
      "id": 3042016,
@@ -8323,22 +8399,22 @@
       "sheet": 1.93,
       "model": 1.92,
       "espn": 1.9,
-      "pace": 1.92,
+      "pace": 1.91,
       "l15": 1.78
      },
      "cons": 1.91,
      "dis": 0.01,
      "exp_game": 1.88,
-     "gp": 39,
-     "fp": 74.8,
+     "gp": 40,
+     "fp": 76.6,
      "f": [
-      1.6,
+      1.65,
       1.78,
-      1.69
+      1.7
      ],
      "hot": false,
      "out": "",
-     "ros": 67.6,
+     "ros": 67.5,
      "slot": "F"
     },
     {
@@ -8519,7 +8595,7 @@
      "hot": true,
      "out": "",
      "ros": 62.5,
-     "slot": "BE"
+     "slot": "F"
     },
     {
      "id": 4272905,
@@ -8752,13 +8828,13 @@
     },
     "G": {
      "q": 4,
-     "ros": 5,
-     "ros_pts": 242
+     "ros": 2,
+     "ros_pts": 283
     },
     "Total": {
      "q": 1,
      "ros": 1,
-     "ros_pts": 1691
+     "ros_pts": 1732
     }
    },
    "players": [
@@ -8918,7 +8994,7 @@
      "pos": "G",
      "group": "G",
      "team": "BOS",
-     "injury": "OUT",
+     "injury": "DAY_TO_DAY",
      "rate": 3.67,
      "src": {
       "sheet": 4.18,
@@ -8938,9 +9014,9 @@
       1.23
      ],
      "hot": false,
-     "out": "return date unknown",
+     "out": "",
      "ros": 86.1,
-     "slot": "G"
+     "slot": "BE"
     },
     {
      "id": 3114766,
@@ -9033,12 +9109,42 @@
      "slot": "D"
     },
     {
+     "id": 3036851,
+     "name": "Anton Forsberg",
+     "pos": "G",
+     "group": "G",
+     "team": "LA",
+     "injury": "",
+     "rate": 3.92,
+     "src": {
+      "sheet": 4.17,
+      "model": 3.92,
+      "espn": 4.56,
+      "pace": 3.51,
+      "l15": 5.73
+     },
+     "cons": 4.24,
+     "dis": 0.25,
+     "exp_game": 2.15,
+     "gp": 16,
+     "fp": 56.2,
+     "f": [
+      8.9,
+      5.73,
+      5.36
+     ],
+     "hot": false,
+     "out": "",
+     "ros": 81.7,
+     "slot": "G"
+    },
+    {
      "id": 4024950,
      "name": "Jakob Chychrun",
      "pos": "D",
      "group": "D",
      "team": "WSH",
-     "injury": "INJURY_RESERVE",
+     "injury": "",
      "rate": 2.1,
      "src": {
       "sheet": 2.09,
@@ -9058,9 +9164,9 @@
       null
      ],
      "hot": false,
-     "out": "return date unknown",
+     "out": "",
      "ros": 79.8,
-     "slot": "IR"
+     "slot": "D"
     },
     {
      "id": 4233566,
@@ -9090,7 +9196,7 @@
      "hot": false,
      "out": "return date unknown",
      "ros": 75.3,
-     "slot": "F"
+     "slot": "IR"
     },
     {
      "id": 4874723,
@@ -9159,27 +9265,27 @@
      "group": "F",
      "team": "VGK",
      "injury": "",
-     "rate": 2.25,
+     "rate": 2.26,
      "src": {
       "sheet": 2.24,
-      "model": 2.25,
+      "model": 2.26,
       "espn": 2.44,
-      "pace": 2.25,
-      "l15": 1.36
+      "pace": 2.29,
+      "l15": 1.73
      },
-     "cons": 2.25,
-     "dis": 0.09,
-     "exp_game": 1.86,
-     "gp": 35,
-     "fp": 78.8,
+     "cons": 2.28,
+     "dis": 0.08,
+     "exp_game": 1.88,
+     "gp": 36,
+     "fp": 82.4,
      "f": [
-      1.6,
-      1.36,
-      2.31
+      2.1,
+      1.73,
+      2.46
      ],
      "hot": false,
      "out": "",
-     "ros": 67.1,
+     "ros": 67.5,
      "slot": "F"
     },
     {
@@ -9300,7 +9406,7 @@
      "hot": false,
      "out": "",
      "ros": 64.0,
-     "slot": "UTIL"
+     "slot": "F"
     },
     {
      "id": 3904091,
@@ -9309,27 +9415,27 @@
      "group": "F",
      "team": "MIN",
      "injury": "",
-     "rate": 1.97,
+     "rate": 1.95,
      "src": {
       "sheet": 1.97,
-      "model": 1.97,
+      "model": 1.95,
       "espn": 1.79,
-      "pace": 1.96,
-      "l15": 1.28
+      "pace": 1.92,
+      "l15": 1.12
      },
-     "cons": 1.88,
-     "dis": 0.09,
-     "exp_game": 1.82,
-     "gp": 40,
-     "fp": 78.5,
+     "cons": 1.86,
+     "dis": 0.08,
+     "exp_game": 1.81,
+     "gp": 41,
+     "fp": 78.8,
      "f": [
-      1.1,
-      1.28,
-      1.21
+      0.83,
+      1.12,
+      1.14
      ],
      "hot": false,
      "out": "",
-     "ros": 62.0,
+     "ros": 61.5,
      "slot": "F"
     },
     {
@@ -9480,7 +9586,7 @@
      "hot": true,
      "out": "",
      "ros": 22.2,
-     "slot": "D"
+     "slot": "UTIL"
     }
    ]
   },
@@ -9492,7 +9598,7 @@
    "surplus": "F",
    "ranks": {
     "F": {
-     "q": 5,
+     "q": 4,
      "ros": 3,
      "ros_pts": 1014
     },
@@ -9504,12 +9610,12 @@
     "G": {
      "q": 5,
      "ros": 6,
-     "ros_pts": 236
+     "ros_pts": 231
     },
     "Total": {
      "q": 2,
-     "ros": 4,
-     "ros_pts": 1667
+     "ros": 3,
+     "ros_pts": 1662
     }
    },
    "players": [
@@ -9721,7 +9827,7 @@
      "hot": false,
      "out": "",
      "ros": 78.5,
-     "slot": "G"
+     "slot": "BE"
     },
     {
      "id": 5037,
@@ -9819,7 +9925,7 @@
      "pos": "C",
      "group": "F",
      "team": "CBJ",
-     "injury": "OUT",
+     "injury": "DAY_TO_DAY",
      "rate": 1.96,
      "src": {
       "sheet": 2.1,
@@ -10204,34 +10310,34 @@
      "slot": "BE"
     },
     {
-     "id": 4392765,
-     "name": "Michael DiPietro",
+     "id": 4736758,
+     "name": "Colten Ellis",
      "pos": "G",
      "group": "G",
-     "team": "BOS",
+     "team": "BUF",
      "injury": "",
-     "rate": 4.27,
+     "rate": 1.23,
      "src": {
-      "sheet": 3.9,
-      "model": 4.27,
+      "sheet": null,
+      "model": 1.23,
       "espn": null,
-      "pace": 4.94,
-      "l15": 4.36
+      "pace": 3.35,
+      "l15": 5.4
      },
-     "cons": 4.36,
-     "dis": 0.15,
-     "exp_game": 1.3,
-     "gp": 14,
-     "fp": 69.2,
+     "cons": 3.35,
+     "dis": 0.63,
+     "exp_game": 0.9,
+     "gp": 15,
+     "fp": 50.3,
      "f": [
-      7.2,
-      4.36,
-      4.97
+      6.5,
+      5.4,
+      4.24
      ],
      "hot": false,
      "out": "",
-     "ros": 45.5,
-     "slot": "BE"
+     "ros": 33.2,
+     "slot": "G"
     },
     {
      "id": 3041994,
@@ -10285,12 +10391,12 @@
     "G": {
      "q": 6,
      "ros": 8,
-     "ros_pts": 186
+     "ros_pts": 185
     },
     "Total": {
      "q": 6,
      "ros": 7,
-     "ros_pts": 1550
+     "ros_pts": 1549
     }
    },
    "players": [
@@ -10361,27 +10467,27 @@
      "group": "F",
      "team": "MIN",
      "injury": "",
-     "rate": 2.61,
+     "rate": 2.62,
      "src": {
       "sheet": 2.64,
-      "model": 2.61,
+      "model": 2.62,
       "espn": 2.64,
-      "pace": 2.55,
-      "l15": 2.88
+      "pace": 2.59,
+      "l15": 3.07
      },
-     "cons": 2.62,
-     "dis": 0.04,
-     "exp_game": 2.61,
-     "gp": 40,
-     "fp": 102.0,
+     "cons": 2.63,
+     "dis": 0.02,
+     "exp_game": 2.62,
+     "gp": 41,
+     "fp": 106.0,
      "f": [
-      2.1,
-      2.88,
-      2.18
+      2.73,
+      3.07,
+      2.32
      ],
      "hot": false,
      "out": "",
-     "ros": 88.6,
+     "ros": 89.1,
      "slot": "F"
     },
     {
@@ -10565,36 +10671,6 @@
      "slot": "D"
     },
     {
-     "id": 4064582,
-     "name": "Carter Hart",
-     "pos": "G",
-     "group": "G",
-     "team": "VGK",
-     "injury": "",
-     "rate": 3.65,
-     "src": {
-      "sheet": 4.1,
-      "model": 3.65,
-      "espn": 3.76,
-      "pace": 3.07,
-      "l15": null
-     },
-     "cons": 3.65,
-     "dis": 0.19,
-     "exp_game": 2.0,
-     "gp": 20,
-     "fp": 61.4,
-     "f": [
-      null,
-      null,
-      null
-     ],
-     "hot": false,
-     "out": "",
-     "ros": 72.2,
-     "slot": "G"
-    },
-    {
      "id": 5208,
      "name": "Ryan O'Reilly",
      "pos": "C",
@@ -10653,6 +10729,36 @@
      "out": "",
      "ros": 71.3,
      "slot": "BE"
+    },
+    {
+     "id": 4064582,
+     "name": "Carter Hart",
+     "pos": "G",
+     "group": "G",
+     "team": "VGK",
+     "injury": "",
+     "rate": 3.59,
+     "src": {
+      "sheet": 4.1,
+      "model": 3.59,
+      "espn": 3.76,
+      "pace": 2.96,
+      "l15": 2.37
+     },
+     "cons": 3.28,
+     "dis": 0.24,
+     "exp_game": 1.97,
+     "gp": 21,
+     "fp": 62.2,
+     "f": [
+      2.1,
+      null,
+      2.13
+     ],
+     "hot": false,
+     "out": "",
+     "ros": 71.0,
+     "slot": "G"
     },
     {
      "id": 4268466,
@@ -10816,22 +10922,22 @@
       "sheet": 1.52,
       "model": 1.63,
       "espn": 1.68,
-      "pace": 1.78,
-      "l15": 1.6
+      "pace": 1.77,
+      "l15": 1.53
      },
      "cons": 1.65,
      "dis": 0.09,
      "exp_game": 1.61,
-     "gp": 40,
-     "fp": 71.3,
+     "gp": 41,
+     "fp": 72.5,
      "f": [
-      1.45,
-      1.6,
-      1.7
+      1.37,
+      1.53,
+      1.66
      ],
      "hot": false,
      "out": "",
-     "ros": 54.8,
+     "ros": 54.6,
      "slot": "BE"
     },
     {
@@ -10996,22 +11102,22 @@
       "sheet": null,
       "model": 0.63,
       "espn": null,
-      "pace": 1.54,
-      "l15": 1.48
+      "pace": 1.52,
+      "l15": 1.35
      },
-     "cons": 1.48,
-     "dis": 0.61,
+     "cons": 1.35,
+     "dis": 0.66,
      "exp_game": 0.6,
-     "gp": 39,
-     "fp": 60.0,
+     "gp": 40,
+     "fp": 60.7,
      "f": [
-      1.03,
-      1.48,
-      1.38
+      0.95,
+      1.35,
+      1.32
      ],
      "hot": true,
      "out": "",
-     "ros": 21.6,
+     "ros": 21.7,
      "slot": "BE"
     }
    ]
@@ -11021,11 +11127,11 @@
    "name": "Timmy's Tenacious Team",
    "me": false,
    "need": "D",
-   "surplus": "G",
+   "surplus": "F",
    "ranks": {
     "F": {
      "q": 6,
-     "ros": 6,
+     "ros": 5,
      "ros_pts": 952
     },
     "D": {
@@ -11035,7 +11141,7 @@
     },
     "G": {
      "q": 7,
-     "ros": 4,
+     "ros": 5,
      "ros_pts": 243
     },
     "Total": {
@@ -11133,7 +11239,7 @@
      "hot": false,
      "out": "",
      "ros": 86.6,
-     "slot": "G"
+     "slot": "BE"
     },
     {
      "id": 4587909,
@@ -11283,7 +11389,7 @@
      "hot": false,
      "out": "",
      "ros": 73.9,
-     "slot": "BE"
+     "slot": "G"
     },
     {
      "id": 4024857,
@@ -11403,7 +11509,7 @@
      "hot": false,
      "out": "",
      "ros": 66.8,
-     "slot": "UTIL"
+     "slot": "F"
     },
     {
      "id": 4697396,
@@ -11433,7 +11539,7 @@
      "hot": false,
      "out": "",
      "ros": 66.1,
-     "slot": "UTIL"
+     "slot": "F"
     },
     {
      "id": 4565236,
@@ -11523,7 +11629,7 @@
      "hot": false,
      "out": "",
      "ros": 60.8,
-     "slot": "F"
+     "slot": "UTIL"
     },
     {
      "id": 3114732,
@@ -11553,7 +11659,7 @@
      "hot": false,
      "out": "",
      "ros": 59.5,
-     "slot": "BE"
+     "slot": "F"
     },
     {
      "id": 2976839,
@@ -11643,7 +11749,7 @@
      "hot": false,
      "out": "return date unknown",
      "ros": 57.5,
-     "slot": "F"
+     "slot": "BE"
     },
     {
      "id": 5188366,
@@ -11703,7 +11809,7 @@
      "hot": false,
      "out": "",
      "ros": 49.4,
-     "slot": "F"
+     "slot": "BE"
     },
     {
      "id": 3114755,
@@ -11733,7 +11839,7 @@
      "hot": false,
      "out": "back ~Jan 24 per note of Dec 27",
      "ros": 41.3,
-     "slot": "BE"
+     "slot": "UTIL"
     }
    ]
   }
@@ -11743,7 +11849,7 @@
   "F": {
    "quality": 20.0,
    "quality_rank": 3,
-   "ros": 1027.4,
+   "ros": 1027.3,
    "ros_rank": 2,
    "ros_best": 1151.9,
    "cons_rank": 3
@@ -11759,17 +11865,17 @@
   "G": {
    "quality": 5.5,
    "quality_rank": 4,
-   "ros": 241.7,
-   "ros_rank": 5,
+   "ros": 282.5,
+   "ros_rank": 2,
    "ros_best": 287.3,
    "cons_rank": 5
   },
   "Total": {
    "quality": 36.5,
    "quality_rank": 1,
-   "ros": 1691.4,
+   "ros": 1732.1,
    "ros_rank": 1,
-   "ros_best": 1691.4,
+   "ros_best": 1732.1,
    "cons_rank": 2
   }
  },
@@ -11804,62 +11910,62 @@
    "ros": 59.5
   },
   {
-   "id": 3904091,
-   "name": "Joel Eriksson Ek",
+   "id": 4781552,
+   "name": "Matty Beniers",
    "pos": "C",
    "group": "F",
-   "team": "MIN",
+   "team": "SEA",
    "injury": "",
-   "rate": 1.97,
+   "rate": 1.74,
    "src": {
-    "sheet": 1.97,
-    "model": 1.97,
-    "espn": 1.79,
-    "pace": 1.96,
-    "l15": 1.28
+    "sheet": 1.67,
+    "model": 1.74,
+    "espn": 1.57,
+    "pace": 1.85,
+    "l15": 3.34
    },
-   "cons": 1.88,
-   "dis": 0.09,
-   "exp_game": 1.82,
-   "gp": 40,
-   "fp": 78.5,
+   "cons": 1.8,
+   "dis": 0.16,
+   "exp_game": 1.74,
+   "gp": 36,
+   "fp": 66.7,
    "f": [
-    1.1,
-    1.28,
-    1.21
+    null,
+    3.34,
+    2.23
    ],
-   "hot": false,
+   "hot": true,
    "out": "",
-   "ros": 62.0
+   "ros": 66.1
   },
   {
-   "id": 5545,
-   "name": "Mark Stone",
-   "pos": "RW",
+   "id": 5831,
+   "name": "Mikael Granlund",
+   "pos": "C/LW",
    "group": "F",
-   "team": "VGK",
+   "team": "ANA",
    "injury": "",
-   "rate": 2.25,
+   "rate": 1.9,
    "src": {
-    "sheet": 2.24,
-    "model": 2.25,
-    "espn": 2.44,
-    "pace": 2.25,
-    "l15": 1.36
+    "sheet": 1.72,
+    "model": 1.9,
+    "espn": 1.86,
+    "pace": 2.15,
+    "l15": 1.37
    },
-   "cons": 2.25,
-   "dis": 0.09,
-   "exp_game": 1.86,
-   "gp": 35,
-   "fp": 78.8,
+   "cons": 1.88,
+   "dis": 0.15,
+   "exp_game": 1.83,
+   "gp": 39,
+   "fp": 83.7,
    "f": [
-    1.6,
-    1.36,
-    2.31
+    2.1,
+    1.37,
+    1.65
    ],
    "hot": false,
    "out": "",
-   "ros": 67.1
+   "ros": 64.0
   }
  ],
  "add_alerts": [
@@ -11891,7 +11997,7 @@
    "hot": false,
    "out": "return date unknown",
    "ros": 63.5,
-   "gain": 51.2,
+   "gain": 51.3,
    "drop": "Stian Solberg",
    "waiver": ""
   },
@@ -11923,7 +12029,7 @@
    "hot": false,
    "out": "return date unknown",
    "ros": 72.2,
-   "gain": 49.7,
+   "gain": 49.8,
    "drop": "Stian Solberg",
    "waiver": ""
   },
@@ -11955,7 +12061,7 @@
    "hot": false,
    "out": "",
    "ros": 67.3,
-   "gain": 47.1,
+   "gain": 47.2,
    "drop": "Stian Solberg",
    "waiver": ""
   },
@@ -11965,7 +12071,7 @@
    "pos": "D",
    "group": "D",
    "team": "WSH",
-   "injury": "",
+   "injury": "DAY_TO_DAY",
    "rate": 1.58,
    "src": {
     "sheet": 1.47,
@@ -11987,7 +12093,7 @@
    "hot": false,
    "out": "",
    "ros": 59.9,
-   "gain": 46.5,
+   "gain": 46.6,
    "drop": "Stian Solberg",
    "waiver": ""
   },
@@ -12019,7 +12125,7 @@
    "hot": false,
    "out": "",
    "ros": 66.8,
-   "gain": 46.4,
+   "gain": 46.5,
    "drop": "Stian Solberg",
    "waiver": ""
   }
@@ -12038,7 +12144,7 @@
    {
     "name": "Jeremy Swayman",
     "team": "BOS",
-    "out": "return date unknown",
+    "out": "",
     "cells": [
      {
       "opp": "",
@@ -12104,6 +12210,41 @@
       "status": ""
      }
     ]
+   },
+   {
+    "name": "Anton Forsberg",
+    "team": "LA",
+    "out": "",
+    "cells": [
+     {
+      "opp": "VAN",
+      "status": ""
+     },
+     {
+      "opp": "",
+      "status": ""
+     },
+     {
+      "opp": "TOR",
+      "status": ""
+     },
+     {
+      "opp": "",
+      "status": ""
+     },
+     {
+      "opp": "",
+      "status": ""
+     },
+     {
+      "opp": "NJ",
+      "status": ""
+     },
+     {
+      "opp": "",
+      "status": ""
+     }
+    ]
    }
   ]
  },
@@ -12111,6 +12252,10 @@
   {
    "label": "Mon 8AM",
    "p": 0.582
+  },
+  {
+   "label": "Mon 5PM",
+   "p": 0.735
   }
  ],
  "trending": [
@@ -12141,39 +12286,8 @@
    ],
    "hot": true,
    "out": "",
-   "own": 15.5,
-   "own_chg": 6.4,
-   "waiver": ""
-  },
-  {
-   "id": 5188344,
-   "name": "Quinn Finley",
-   "pos": "LW",
-   "group": "F",
-   "team": "NYI",
-   "injury": "",
-   "rate": 0.25,
-   "src": {
-    "sheet": null,
-    "model": 0.25,
-    "espn": null,
-    "pace": 1.96,
-    "l15": 2.11
-   },
-   "cons": 1.96,
-   "dis": 0.88,
-   "exp_game": 0.23,
-   "gp": 8,
-   "fp": 15.7,
-   "f": [
-    2.53,
-    2.11,
-    1.96
-   ],
-   "hot": true,
-   "out": "",
-   "own": 10.9,
-   "own_chg": 4.4,
+   "own": 21.0,
+   "own_chg": 9.7,
    "waiver": ""
   },
   {
@@ -12203,101 +12317,8 @@
    ],
    "hot": false,
    "out": "",
-   "own": 12.4,
-   "own_chg": 3.8,
-   "waiver": ""
-  },
-  {
-   "id": 4316970,
-   "name": "Morgan Barron",
-   "pos": "C",
-   "group": "F",
-   "team": "WPG",
-   "injury": "",
-   "rate": 1.4,
-   "src": {
-    "sheet": 1.17,
-    "model": 1.4,
-    "espn": null,
-    "pace": 1.72,
-    "l15": 2.48
-   },
-   "cons": 1.72,
-   "dis": 0.19,
-   "exp_game": 1.37,
-   "gp": 40,
-   "fp": 68.9,
-   "f": [
-    3.25,
-    2.48,
-    1.96
-   ],
-   "hot": true,
-   "out": "",
-   "own": 18.1,
-   "own_chg": 2.4,
-   "waiver": ""
-  },
-  {
-   "id": 3036851,
-   "name": "Anton Forsberg",
-   "pos": "G",
-   "group": "G",
-   "team": "LA",
-   "injury": "",
-   "rate": 3.92,
-   "src": {
-    "sheet": 4.17,
-    "model": 3.92,
-    "espn": 4.56,
-    "pace": 3.51,
-    "l15": 5.73
-   },
-   "cons": 4.24,
-   "dis": 0.25,
-   "exp_game": 2.15,
-   "gp": 16,
-   "fp": 56.2,
-   "f": [
-    8.9,
-    5.73,
-    5.36
-   ],
-   "hot": false,
-   "out": "",
-   "own": 26.6,
-   "own_chg": 1.6,
-   "waiver": ""
-  },
-  {
-   "id": 3115035,
-   "name": "Christian Dvorak",
-   "pos": "C",
-   "group": "F",
-   "team": "PHI",
-   "injury": "",
-   "rate": 1.34,
-   "src": {
-    "sheet": 1.27,
-    "model": 1.34,
-    "espn": 1.39,
-    "pace": 1.43,
-    "l15": 2.57
-   },
-   "cons": 1.41,
-   "dis": 0.07,
-   "exp_game": 1.27,
-   "gp": 40,
-   "fp": 57.2,
-   "f": [
-    1.95,
-    2.57,
-    1.59
-   ],
-   "hot": true,
-   "out": "",
-   "own": 9.6,
-   "own_chg": 1.4,
+   "own": 16.5,
+   "own_chg": 7.1,
    "waiver": ""
   },
   {
@@ -12327,39 +12348,163 @@
    ],
    "hot": false,
    "out": "",
-   "own": 25.6,
-   "own_chg": 1.2,
+   "own": 27.1,
+   "own_chg": 2.6,
    "waiver": "clears Tue 3am"
   },
   {
-   "id": 3998,
-   "name": "Jamie Benn",
+   "id": 5188344,
+   "name": "Quinn Finley",
    "pos": "LW",
    "group": "F",
-   "team": "DAL",
+   "team": "NYI",
    "injury": "",
-   "rate": 1.23,
+   "rate": 0.25,
    "src": {
-    "sheet": 1.23,
-    "model": 1.23,
-    "espn": 1.41,
-    "pace": 1.21,
-    "l15": 2.4
+    "sheet": null,
+    "model": 0.25,
+    "espn": null,
+    "pace": 1.96,
+    "l15": 2.11
    },
-   "cons": 1.32,
-   "dis": 0.15,
-   "exp_game": 1.2,
-   "gp": 37,
-   "fp": 44.9,
+   "cons": 1.96,
+   "dis": 0.88,
+   "exp_game": 0.23,
+   "gp": 8,
+   "fp": 15.7,
    "f": [
-    2.35,
-    2.4,
-    1.93
+    2.53,
+    2.11,
+    1.96
    ],
    "hot": true,
    "out": "",
+   "own": 11.8,
+   "own_chg": 2.5,
+   "waiver": ""
+  },
+  {
+   "id": 3042020,
+   "name": "Tristan Jarry",
+   "pos": "G",
+   "group": "G",
+   "team": "EDM",
+   "injury": "",
+   "rate": 4.19,
+   "src": {
+    "sheet": 3.92,
+    "model": 4.19,
+    "espn": 3.84,
+    "pace": 4.7,
+    "l15": null
+   },
+   "cons": 4.19,
+   "dis": 0.21,
+   "exp_game": 1.79,
+   "gp": 14,
+   "fp": 65.8,
+   "f": [
+    null,
+    null,
+    null
+   ],
+   "hot": false,
+   "out": "",
+   "own": 32.1,
+   "own_chg": 1.9,
+   "waiver": ""
+  },
+  {
+   "id": 3042055,
+   "name": "Shea Theodore",
+   "pos": "D",
+   "group": "D",
+   "team": "VGK",
+   "injury": "",
+   "rate": 1.77,
+   "src": {
+    "sheet": 1.93,
+    "model": 1.77,
+    "espn": 1.6,
+    "pace": 1.63,
+    "l15": 2.7
+   },
+   "cons": 1.7,
+   "dis": 0.1,
+   "exp_game": 1.64,
+   "gp": 40,
+   "fp": 65.1,
+   "f": [
+    2.65,
+    2.7,
+    2.16
+   ],
+   "hot": true,
+   "out": "",
+   "own": 50.9,
+   "own_chg": 1.9,
+   "waiver": ""
+  },
+  {
+   "id": 3114743,
+   "name": "Kevin Fiala",
+   "pos": "LW",
+   "group": "F",
+   "team": "LA",
+   "injury": "",
+   "rate": 1.57,
+   "src": {
+    "sheet": 1.65,
+    "model": 1.57,
+    "espn": 1.81,
+    "pace": 1.36,
+    "l15": 1.96
+   },
+   "cons": 1.69,
+   "dis": 0.27,
+   "exp_game": 1.44,
+   "gp": 19,
+   "fp": 25.9,
+   "f": [
+    null,
+    1.96,
+    1.67
+   ],
+   "hot": false,
+   "out": "",
+   "own": 45.6,
+   "own_chg": 1.5,
+   "waiver": ""
+  },
+  {
+   "id": 4874734,
+   "name": "Zack Bolduc",
+   "pos": "LW",
+   "group": "F",
+   "team": "MTL",
+   "injury": "",
+   "rate": 1.29,
+   "src": {
+    "sheet": 1.27,
+    "model": 1.29,
+    "espn": 1.23,
+    "pace": 1.32,
+    "l15": 1.6
+   },
+   "cons": 1.3,
+   "dis": 0.07,
+   "exp_game": 1.2,
+   "gp": 33,
+   "fp": 43.5,
+   "f": [
+    2.7,
+    1.6,
+    1.5
+   ],
+   "hot": false,
+   "out": "",
    "own": 5.5,
-   "own_chg": 1.1,
+   "own_chg": 1.5,
    "waiver": ""
   }
  ],
@@ -12420,42 +12565,42 @@
    "group": "D",
    "team": "VGK",
    "injury": "",
-   "rate": 1.76,
+   "rate": 1.77,
    "src": {
     "sheet": 1.93,
-    "model": 1.76,
+    "model": 1.77,
     "espn": 1.6,
-    "pace": 1.59,
-    "l15": 2.66
+    "pace": 1.63,
+    "l15": 2.7
    },
-   "cons": 1.68,
+   "cons": 1.7,
    "dis": 0.1,
-   "exp_game": 1.63,
-   "gp": 39,
-   "fp": 62.2,
+   "exp_game": 1.64,
+   "gp": 40,
+   "fp": 65.1,
    "f": [
-    2.57,
-    2.66,
-    2.1
+    2.65,
+    2.7,
+    2.16
    ],
-   "hot": false,
+   "hot": true,
    "out": "",
    "form": {
     "l7": [
-     2.57,
-     3
+     2.65,
+     4
     ],
     "l15": [
-     2.66,
-     5
+     2.7,
+     6
     ],
     "l30": [
-     2.1,
-     12
+     2.16,
+     13
     ],
     "season": [
-     1.59,
-     39
+     1.63,
+     40
     ]
    },
    "g_this": 4,
@@ -12708,6 +12853,55 @@
    "waiver": ""
   },
   {
+   "id": 5172,
+   "name": "Marcus Foligno",
+   "pos": "LW/RW",
+   "group": "F",
+   "team": "MIN",
+   "injury": "",
+   "rate": 1.08,
+   "src": {
+    "sheet": 1.11,
+    "model": 1.08,
+    "espn": null,
+    "pace": 1.02,
+    "l15": 1.42
+   },
+   "cons": 1.08,
+   "dis": 0.06,
+   "exp_game": 1.0,
+   "gp": 27,
+   "fp": 27.5,
+   "f": [
+    2.27,
+    1.42,
+    1.18
+   ],
+   "hot": true,
+   "out": "",
+   "form": {
+    "l7": [
+     2.27,
+     3
+    ],
+    "l15": [
+     1.42,
+     6
+    ],
+    "l30": [
+     1.18,
+     13
+    ],
+    "season": [
+     1.02,
+     27
+    ]
+   },
+   "g_this": 3,
+   "g_next": 3,
+   "waiver": ""
+  },
+  {
    "id": 4565244,
    "name": "Simon Holmstrom",
    "pos": "RW",
@@ -12904,55 +13098,6 @@
    "waiver": ""
   },
   {
-   "id": 3899939,
-   "name": "Ivan Provorov",
-   "pos": "D",
-   "group": "D",
-   "team": "CBJ",
-   "injury": "",
-   "rate": 1.37,
-   "src": {
-    "sheet": 1.55,
-    "model": 1.37,
-    "espn": 1.56,
-    "pace": 1.11,
-    "l15": 1.26
-   },
-   "cons": 1.31,
-   "dis": 0.35,
-   "exp_game": 1.37,
-   "gp": 27,
-   "fp": 29.9,
-   "f": [
-    2.0,
-    1.26,
-    1.2
-   ],
-   "hot": false,
-   "out": "",
-   "form": {
-    "l7": [
-     2.0,
-     4
-    ],
-    "l15": [
-     1.26,
-     8
-    ],
-    "l30": [
-     1.2,
-     14
-    ],
-    "season": [
-     1.11,
-     27
-    ]
-   },
-   "g_this": 4,
-   "g_next": 3,
-   "waiver": ""
-  },
-  {
    "id": 4874870,
    "name": "Josh Doan",
    "pos": "LW/RW",
@@ -13097,6 +13242,55 @@
    },
    "g_this": 3,
    "g_next": 4,
+   "waiver": ""
+  },
+  {
+   "id": 3042063,
+   "name": "Ryan Hartman",
+   "pos": "C",
+   "group": "F",
+   "team": "MIN",
+   "injury": "",
+   "rate": 1.64,
+   "src": {
+    "sheet": 1.87,
+    "model": 1.64,
+    "espn": 1.8,
+    "pace": 1.31,
+    "l15": 2.32
+   },
+   "cons": 1.72,
+   "dis": 0.29,
+   "exp_game": 1.6,
+   "gp": 41,
+   "fp": 53.7,
+   "f": [
+    0.6,
+    2.32,
+    2.02
+   ],
+   "hot": true,
+   "out": "",
+   "form": {
+    "l7": [
+     0.6,
+     3
+    ],
+    "l15": [
+     2.32,
+     6
+    ],
+    "l30": [
+     2.02,
+     13
+    ],
+    "season": [
+     1.31,
+     41
+    ]
+   },
+   "g_this": 3,
+   "g_next": 3,
    "waiver": ""
   },
   {
@@ -13247,153 +13441,6 @@
    "waiver": ""
   },
   {
-   "id": 3114741,
-   "name": "Nikolaj Ehlers",
-   "pos": "LW",
-   "group": "F",
-   "team": "CAR",
-   "injury": "",
-   "rate": 1.87,
-   "src": {
-    "sheet": 1.89,
-    "model": 1.87,
-    "espn": 1.83,
-    "pace": 1.83,
-    "l15": 1.88
-   },
-   "cons": 1.85,
-   "dis": 0.02,
-   "exp_game": 1.87,
-   "gp": 29,
-   "fp": 53.1,
-   "f": [
-    2.65,
-    1.88,
-    1.88
-   ],
-   "hot": false,
-   "out": "",
-   "form": {
-    "l7": [
-     2.65,
-     2
-    ],
-    "l15": [
-     1.88,
-     6
-    ],
-    "l30": [
-     1.88,
-     6
-    ],
-    "season": [
-     1.83,
-     29
-    ]
-   },
-   "g_this": 4,
-   "g_next": 3,
-   "waiver": ""
-  },
-  {
-   "id": 4419682,
-   "name": "Noah Cates",
-   "pos": "C",
-   "group": "F",
-   "team": "PHI",
-   "injury": "",
-   "rate": 1.24,
-   "src": {
-    "sheet": 1.32,
-    "model": 1.24,
-    "espn": 1.35,
-    "pace": 1.13,
-    "l15": 1.88
-   },
-   "cons": 1.29,
-   "dis": 0.17,
-   "exp_game": 1.23,
-   "gp": 40,
-   "fp": 45.1,
-   "f": [
-    1.3,
-    1.88,
-    1.19
-   ],
-   "hot": true,
-   "out": "",
-   "form": {
-    "l7": [
-     1.3,
-     2
-    ],
-    "l15": [
-     1.88,
-     6
-    ],
-    "l30": [
-     1.19,
-     12
-    ],
-    "season": [
-     1.13,
-     40
-    ]
-   },
-   "g_this": 3,
-   "g_next": 4,
-   "waiver": ""
-  },
-  {
-   "id": 3042063,
-   "name": "Ryan Hartman",
-   "pos": "C",
-   "group": "F",
-   "team": "MIN",
-   "injury": "",
-   "rate": 1.64,
-   "src": {
-    "sheet": 1.87,
-    "model": 1.64,
-    "espn": 1.8,
-    "pace": 1.31,
-    "l15": 2.56
-   },
-   "cons": 1.72,
-   "dis": 0.28,
-   "exp_game": 1.6,
-   "gp": 40,
-   "fp": 52.6,
-   "f": [
-    0.35,
-    2.56,
-    2.09
-   ],
-   "hot": true,
-   "out": "",
-   "form": {
-    "l7": [
-     0.35,
-     2
-    ],
-    "l15": [
-     2.56,
-     5
-    ],
-    "l30": [
-     2.09,
-     12
-    ],
-    "season": [
-     1.31,
-     40
-    ]
-   },
-   "g_this": 3,
-   "g_next": 3,
-   "waiver": ""
-  },
-  {
    "id": 4697438,
    "name": "JJ Peterka",
    "pos": "RW",
@@ -13492,6 +13539,55 @@
    "waiver": ""
   },
   {
+   "id": 5202,
+   "name": "Brayden McNabb",
+   "pos": "D",
+   "group": "D",
+   "team": "VGK",
+   "injury": "",
+   "rate": 1.6,
+   "src": {
+    "sheet": 1.59,
+    "model": 1.6,
+    "espn": null,
+    "pace": 1.62,
+    "l15": 1.57
+   },
+   "cons": 1.6,
+   "dis": 0.01,
+   "exp_game": 1.58,
+   "gp": 40,
+   "fp": 64.7,
+   "f": [
+    1.9,
+    1.57,
+    1.98
+   ],
+   "hot": false,
+   "out": "",
+   "form": {
+    "l7": [
+     1.9,
+     4
+    ],
+    "l15": [
+     1.57,
+     6
+    ],
+    "l30": [
+     1.98,
+     13
+    ],
+    "season": [
+     1.62,
+     40
+    ]
+   },
+   "g_this": 4,
+   "g_next": 3,
+   "waiver": ""
+  },
+  {
    "id": 4391255,
    "name": "Kiefer Sherwood",
    "pos": "LW/RW",
@@ -13538,104 +13634,6 @@
    },
    "g_this": 4,
    "g_next": 4,
-   "waiver": ""
-  },
-  {
-   "id": 4316970,
-   "name": "Morgan Barron",
-   "pos": "C",
-   "group": "F",
-   "team": "WPG",
-   "injury": "",
-   "rate": 1.4,
-   "src": {
-    "sheet": 1.17,
-    "model": 1.4,
-    "espn": null,
-    "pace": 1.72,
-    "l15": 2.48
-   },
-   "cons": 1.72,
-   "dis": 0.19,
-   "exp_game": 1.37,
-   "gp": 40,
-   "fp": 68.9,
-   "f": [
-    3.25,
-    2.48,
-    1.96
-   ],
-   "hot": true,
-   "out": "",
-   "form": {
-    "l7": [
-     3.25,
-     2
-    ],
-    "l15": [
-     2.48,
-     5
-    ],
-    "l30": [
-     1.96,
-     13
-    ],
-    "season": [
-     1.72,
-     40
-    ]
-   },
-   "g_this": 3,
-   "g_next": 3,
-   "waiver": ""
-  },
-  {
-   "id": 5202,
-   "name": "Brayden McNabb",
-   "pos": "D",
-   "group": "D",
-   "team": "VGK",
-   "injury": "",
-   "rate": 1.59,
-   "src": {
-    "sheet": 1.59,
-    "model": 1.59,
-    "espn": null,
-    "pace": 1.59,
-    "l15": 1.38
-   },
-   "cons": 1.59,
-   "dis": 0.0,
-   "exp_game": 1.57,
-   "gp": 39,
-   "fp": 62.2,
-   "f": [
-    1.7,
-    1.38,
-    1.94
-   ],
-   "hot": false,
-   "out": "",
-   "form": {
-    "l7": [
-     1.7,
-     3
-    ],
-    "l15": [
-     1.38,
-     5
-    ],
-    "l30": [
-     1.94,
-     12
-    ],
-    "season": [
-     1.59,
-     39
-    ]
-   },
-   "g_this": 4,
-   "g_next": 3,
    "waiver": ""
   },
   {
@@ -13737,53 +13735,53 @@
    "waiver": ""
   },
   {
-   "id": 3151096,
-   "name": "Victor Olofsson",
-   "pos": "RW",
+   "id": 4697391,
+   "name": "Marco Rossi",
+   "pos": "C",
    "group": "F",
-   "team": "VGK",
-   "injury": "DAY_TO_DAY",
-   "rate": 1.21,
+   "team": "VAN",
+   "injury": "",
+   "rate": 1.56,
    "src": {
-    "sheet": 0.91,
-    "model": 1.21,
-    "espn": null,
-    "pace": 2.02,
-    "l15": null
+    "sheet": 1.72,
+    "model": 1.56,
+    "espn": 1.59,
+    "pace": 1.32,
+    "l15": 1.54
    },
-   "cons": 1.62,
-   "dis": 0.5,
-   "exp_game": 1.14,
-   "gp": 21,
-   "fp": 42.5,
+   "cons": 1.55,
+   "dis": 0.18,
+   "exp_game": 1.48,
+   "gp": 38,
+   "fp": 50.1,
    "f": [
-    null,
-    null,
-    1.83
+    2.65,
+    1.54,
+    1.85
    ],
    "hot": false,
    "out": "",
    "form": {
     "l7": [
-     0.0,
-     0
+     2.65,
+     2
     ],
     "l15": [
-     0.0,
-     0
+     1.54,
+     5
     ],
     "l30": [
-     1.83,
-     7
+     1.85,
+     12
     ],
     "season": [
-     2.02,
-     21
+     1.32,
+     38
     ]
    },
    "g_this": 4,
    "g_next": 3,
-   "waiver": "clears Tue 3am"
+   "waiver": ""
   },
   {
    "id": 3124,
@@ -13791,7 +13789,7 @@
    "pos": "C/LW",
    "group": "F",
    "team": "PIT",
-   "injury": "DAY_TO_DAY",
+   "injury": "",
    "rate": 1.82,
    "src": {
     "sheet": 1.77,
@@ -13814,8 +13812,8 @@
    "out": "",
    "form": {
     "l7": [
-     0.0,
-     0
+     0.1,
+     1
     ],
     "l15": [
      1.75,
@@ -13832,6 +13830,55 @@
    },
    "g_this": 4,
    "g_next": 2,
+   "waiver": ""
+  },
+  {
+   "id": 3114741,
+   "name": "Nikolaj Ehlers",
+   "pos": "LW",
+   "group": "F",
+   "team": "CAR",
+   "injury": "",
+   "rate": 1.87,
+   "src": {
+    "sheet": 1.89,
+    "model": 1.87,
+    "espn": 1.83,
+    "pace": 1.83,
+    "l15": 1.88
+   },
+   "cons": 1.85,
+   "dis": 0.02,
+   "exp_game": 1.87,
+   "gp": 29,
+   "fp": 53.1,
+   "f": [
+    2.65,
+    1.88,
+    1.88
+   ],
+   "hot": false,
+   "out": "",
+   "form": {
+    "l7": [
+     2.65,
+     2
+    ],
+    "l15": [
+     1.88,
+     6
+    ],
+    "l30": [
+     1.88,
+     6
+    ],
+    "season": [
+     1.83,
+     29
+    ]
+   },
+   "g_this": 4,
+   "g_next": 3,
    "waiver": ""
   },
   {
@@ -13938,7 +13985,7 @@
    "pos": "D",
    "group": "D",
    "team": "WSH",
-   "injury": "",
+   "injury": "DAY_TO_DAY",
    "rate": 1.58,
    "src": {
     "sheet": 1.47,
@@ -14188,7 +14235,7 @@
    "hot": true,
    "out": "",
    "ros": 39.9,
-   "cost": 46.3
+   "cost": 46.2
   },
   {
    "id": 4781553,
@@ -14218,7 +14265,7 @@
    "hot": false,
    "out": "",
    "ros": 50.8,
-   "cost": 55.9
+   "cost": 55.8
   }
  ],
  "underperformers": [
@@ -14314,7 +14361,7 @@
    "hot": true,
    "out": "",
    "ros": 39.9,
-   "cost": 46.3,
+   "cost": 46.2,
    "po_games": 7,
    "light": 14
   },
@@ -14346,7 +14393,7 @@
    "hot": false,
    "out": "",
    "ros": 50.8,
-   "cost": 55.9,
+   "cost": 55.8,
    "po_games": 6,
    "light": 15
   },
@@ -14410,7 +14457,7 @@
    "hot": true,
    "out": "",
    "ros": 66.1,
-   "cost": 76.7,
+   "cost": 76.6,
    "po_games": 6,
    "light": 18
   },
@@ -14421,28 +14468,28 @@
    "group": "F",
    "team": "VGK",
    "injury": "",
-   "rate": 2.25,
+   "rate": 2.26,
    "src": {
     "sheet": 2.24,
-    "model": 2.25,
+    "model": 2.26,
     "espn": 2.44,
-    "pace": 2.25,
-    "l15": 1.36
+    "pace": 2.29,
+    "l15": 1.73
    },
-   "cons": 2.25,
-   "dis": 0.09,
-   "exp_game": 1.86,
-   "gp": 35,
-   "fp": 78.8,
+   "cons": 2.28,
+   "dis": 0.08,
+   "exp_game": 1.88,
+   "gp": 36,
+   "fp": 82.4,
    "f": [
-    1.6,
-    1.36,
-    2.31
+    2.1,
+    1.73,
+    2.46
    ],
    "hot": false,
    "out": "",
-   "ros": 67.1,
-   "cost": 77.6,
+   "ros": 67.5,
+   "cost": 78.3,
    "po_games": 6,
    "light": 16
   },
@@ -14474,7 +14521,7 @@
    "hot": false,
    "out": "",
    "ros": 64.0,
-   "cost": 78.7,
+   "cost": 78.6,
    "po_games": 7,
    "light": 16
   },
@@ -14506,7 +14553,7 @@
    "hot": false,
    "out": "",
    "ros": 65.0,
-   "cost": 79.5,
+   "cost": 79.3,
    "po_games": 7,
    "light": 12
   },
@@ -14517,28 +14564,28 @@
    "group": "F",
    "team": "MIN",
    "injury": "",
-   "rate": 1.97,
+   "rate": 1.95,
    "src": {
     "sheet": 1.97,
-    "model": 1.97,
+    "model": 1.95,
     "espn": 1.79,
-    "pace": 1.96,
-    "l15": 1.28
+    "pace": 1.92,
+    "l15": 1.12
    },
-   "cons": 1.88,
-   "dis": 0.09,
-   "exp_game": 1.82,
-   "gp": 40,
-   "fp": 78.5,
+   "cons": 1.86,
+   "dis": 0.08,
+   "exp_game": 1.81,
+   "gp": 41,
+   "fp": 78.8,
    "f": [
-    1.1,
-    1.28,
-    1.21
+    0.83,
+    1.12,
+    1.14
    ],
    "hot": false,
    "out": "",
-   "ros": 62.0,
-   "cost": 80.4,
+   "ros": 61.5,
+   "cost": 79.7,
    "po_games": 7,
    "light": 14
   },
@@ -14666,7 +14713,7 @@
    "hot": false,
    "out": "",
    "ros": 82.2,
-   "cost": 103.7,
+   "cost": 103.5,
    "po_games": 7,
    "light": 14
   },
@@ -14698,7 +14745,7 @@
    "hot": false,
    "out": "",
    "ros": 84.7,
-   "cost": 109.2,
+   "cost": 109.3,
    "po_games": 8,
    "light": 25
   },
@@ -14733,6 +14780,38 @@
    "cost": 110.2,
    "po_games": 7,
    "light": 20
+  },
+  {
+   "id": 4024950,
+   "name": "Jakob Chychrun",
+   "pos": "D",
+   "group": "D",
+   "team": "WSH",
+   "injury": "",
+   "rate": 2.1,
+   "src": {
+    "sheet": 2.09,
+    "model": 2.1,
+    "espn": 2.17,
+    "pace": 2.11,
+    "l15": null
+   },
+   "cons": 2.11,
+   "dis": 0.03,
+   "exp_game": 2.1,
+   "gp": 24,
+   "fp": 50.7,
+   "f": [
+    null,
+    null,
+    null
+   ],
+   "hot": false,
+   "out": "",
+   "ros": 79.8,
+   "cost": 111.5,
+   "po_games": 8,
+   "light": 25
   },
   {
    "id": 4565227,
@@ -14794,7 +14873,7 @@
    "hot": false,
    "out": "",
    "ros": 93.2,
-   "cost": 119.6,
+   "cost": 119.5,
    "po_games": 7,
    "light": 16
   },
@@ -14858,32 +14937,32 @@
    "hot": false,
    "out": "",
    "ros": 97.5,
-   "cost": 125.4,
+   "cost": 125.6,
    "po_games": 7,
    "light": 14
   }
  ],
  "goalies_today": [
   {
-   "id": 4272674,
-   "name": "Filip Gustavsson",
+   "id": 4587845,
+   "name": "Akira Schmid",
    "pos": "G",
    "group": "G",
-   "team": "MIN",
+   "team": "FLA",
    "injury": "",
-   "rate": 3.66,
+   "rate": 3.54,
    "src": {
-    "sheet": 4.14,
-    "model": 3.66,
-    "espn": 4.31,
-    "pace": 1.6,
+    "sheet": 3.87,
+    "model": 3.54,
+    "espn": 3.68,
+    "pace": 2.94,
     "l15": null
    },
-   "cons": 3.66,
-   "dis": 0.74,
-   "exp_game": 1.56,
-   "gp": 6,
-   "fp": 9.6,
+   "cons": 3.54,
+   "dis": 0.21,
+   "exp_game": 1.21,
+   "gp": 14,
+   "fp": 41.1,
    "f": [
     null,
     null,
@@ -14891,162 +14970,14 @@
    ],
    "hot": false,
    "out": "",
-   "opp": "VGK",
+   "opp": "NSH",
    "confirmed": "confirmed",
-   "exp": 3.4,
-   "opp_gf": 3.35,
-   "win": 0.572,
-   "ml": -148,
+   "exp": 3.7,
+   "opp_gf": 3.19,
+   "win": 0.609,
+   "ml": -175,
    "total": 6.5,
-   "opp_goals": 3.0,
-   "waiver": ""
-  },
-  {
-   "id": 3036851,
-   "name": "Anton Forsberg",
-   "pos": "G",
-   "group": "G",
-   "team": "LA",
-   "injury": "",
-   "rate": 3.92,
-   "src": {
-    "sheet": 4.17,
-    "model": 3.92,
-    "espn": 4.56,
-    "pace": 3.51,
-    "l15": 5.73
-   },
-   "cons": 4.24,
-   "dis": 0.25,
-   "exp_game": 2.15,
-   "gp": 16,
-   "fp": 56.2,
-   "f": [
-    8.9,
-    5.73,
-    5.36
-   ],
-   "hot": false,
-   "out": "",
-   "opp": "VAN",
-   "confirmed": "",
-   "exp": 2.8,
-   "opp_gf": 2.59,
-   "win": 0.675,
-   "ml": -238,
-   "total": 6.5,
-   "opp_goals": 2.63,
-   "waiver": ""
-  },
-  {
-   "id": 4233889,
-   "name": "Ukko-Pekka Luukkonen",
-   "pos": "G",
-   "group": "G",
-   "team": "BUF",
-   "injury": "DAY_TO_DAY",
-   "rate": 3.82,
-   "src": {
-    "sheet": 3.96,
-    "model": 3.82,
-    "espn": 4.29,
-    "pace": 3.64,
-    "l15": null
-   },
-   "cons": 3.82,
-   "dis": 0.17,
-   "exp_game": 2.1,
-   "gp": 21,
-   "fp": 76.5,
-   "f": [
-    null,
-    null,
-    null
-   ],
-   "hot": false,
-   "out": "",
-   "opp": "DET",
-   "confirmed": "",
-   "exp": 2.2,
-   "opp_gf": 2.74,
-   "win": 0.563,
-   "ml": -142,
-   "total": 6.5,
-   "opp_goals": 3.05,
-   "waiver": ""
-  },
-  {
-   "id": 2590824,
-   "name": "John Gibson",
-   "pos": "G",
-   "group": "G",
-   "team": "DET",
-   "injury": "",
-   "rate": 3.08,
-   "src": {
-    "sheet": 4.19,
-    "model": 3.08,
-    "espn": 3.93,
-    "pace": 1.56,
-    "l15": null
-   },
-   "cons": 3.08,
-   "dis": 0.77,
-   "exp_game": 2.06,
-   "gp": 19,
-   "fp": 29.7,
-   "f": [
-    null,
-    null,
-    null
-   ],
-   "hot": false,
-   "out": "",
-   "opp": "BUF",
-   "confirmed": "",
-   "exp": 1.9,
-   "opp_gf": 3.36,
-   "win": 0.437,
-   "ml": 120,
-   "total": 6.5,
-   "opp_goals": 3.47,
-   "waiver": ""
-  },
-  {
-   "id": 3654006,
-   "name": "Alex Lyon",
-   "pos": "G",
-   "group": "G",
-   "team": "BUF",
-   "injury": "",
-   "rate": 3.76,
-   "src": {
-    "sheet": 4.06,
-    "model": 3.76,
-    "espn": 4.25,
-    "pace": 2.18,
-    "l15": null
-   },
-   "cons": 3.76,
-   "dis": 0.55,
-   "exp_game": 1.6,
-   "gp": 5,
-   "fp": 10.9,
-   "f": [
-    null,
-    null,
-    null
-   ],
-   "hot": false,
-   "out": "",
-   "opp": "DET",
-   "confirmed": "",
-   "exp": 1.7,
-   "opp_gf": 2.74,
-   "win": 0.563,
-   "ml": -142,
-   "total": 6.5,
-   "opp_goals": 3.05,
+   "opp_goals": 2.93,
    "waiver": ""
   },
   {
@@ -15077,13 +15008,198 @@
    "hot": false,
    "out": "",
    "opp": "WPG",
-   "confirmed": "",
-   "exp": 1.6,
+   "confirmed": "confirmed",
+   "exp": 3.7,
    "opp_gf": 3.04,
    "win": 0.437,
    "ml": 120,
    "total": 6.5,
-   "opp_goals": 3.54,
+   "opp_goals": 3.55,
+   "waiver": ""
+  },
+  {
+   "id": 4272674,
+   "name": "Filip Gustavsson",
+   "pos": "G",
+   "group": "G",
+   "team": "MIN",
+   "injury": "",
+   "rate": 3.56,
+   "src": {
+    "sheet": 4.14,
+    "model": 3.56,
+    "espn": 4.31,
+    "pace": 1.43,
+    "l15": 0.4
+   },
+   "cons": 2.5,
+   "dis": 1.15,
+   "exp_game": 1.52,
+   "gp": 7,
+   "fp": 10.0,
+   "f": [
+    -1.9,
+    null,
+    0.77
+   ],
+   "hot": false,
+   "out": "",
+   "opp": "VGK",
+   "confirmed": "confirmed",
+   "exp": 3.3,
+   "opp_gf": 3.35,
+   "win": 0.583,
+   "ml": -155,
+   "total": 6.5,
+   "opp_goals": 2.98,
+   "waiver": ""
+  },
+  {
+   "id": 4341584,
+   "name": "Kevin Lankinen",
+   "pos": "G",
+   "group": "G",
+   "team": "VAN",
+   "injury": "",
+   "rate": 2.27,
+   "src": {
+    "sheet": 3.33,
+    "model": 2.27,
+    "espn": 3.64,
+    "pace": 0.44,
+    "l15": null
+   },
+   "cons": 2.27,
+   "dis": 1.41,
+   "exp_game": 0.97,
+   "gp": 15,
+   "fp": 6.6,
+   "f": [
+    null,
+    null,
+    null
+   ],
+   "hot": false,
+   "out": "",
+   "opp": "LA",
+   "confirmed": "confirmed",
+   "exp": 2.8,
+   "opp_gf": 3.07,
+   "win": 0.325,
+   "ml": 195,
+   "total": 6.5,
+   "opp_goals": 3.86,
+   "waiver": ""
+  },
+  {
+   "id": 3042020,
+   "name": "Tristan Jarry",
+   "pos": "G",
+   "group": "G",
+   "team": "EDM",
+   "injury": "",
+   "rate": 4.19,
+   "src": {
+    "sheet": 3.92,
+    "model": 4.19,
+    "espn": 3.84,
+    "pace": 4.7,
+    "l15": null
+   },
+   "cons": 4.19,
+   "dis": 0.21,
+   "exp_game": 1.79,
+   "gp": 14,
+   "fp": 65.8,
+   "f": [
+    null,
+    null,
+    null
+   ],
+   "hot": false,
+   "out": "",
+   "opp": "WSH",
+   "confirmed": "expected",
+   "exp": 2.6,
+   "opp_gf": 3.53,
+   "win": 0.396,
+   "ml": 142,
+   "total": 6.5,
+   "opp_goals": 3.59,
+   "waiver": ""
+  },
+  {
+   "id": 5302578,
+   "name": "Michal Postava",
+   "pos": "G",
+   "group": "G",
+   "team": "DET",
+   "injury": "",
+   "rate": 1.2,
+   "src": {
+    "sheet": null,
+    "model": 1.2,
+    "espn": null,
+    "pace": 5.11,
+    "l15": 6.88
+   },
+   "cons": 5.11,
+   "dis": 0.76,
+   "exp_game": 0.88,
+   "gp": 8,
+   "fp": 40.9,
+   "f": [
+    4.7,
+    6.88,
+    5.95
+   ],
+   "hot": false,
+   "out": "",
+   "opp": "BUF",
+   "confirmed": "expected",
+   "exp": 1.1,
+   "opp_gf": 3.36,
+   "win": 0.457,
+   "ml": 110,
+   "total": 6.5,
+   "opp_goals": 3.39,
+   "waiver": "clears Tue 3am"
+  },
+  {
+   "id": 2590824,
+   "name": "John Gibson",
+   "pos": "G",
+   "group": "G",
+   "team": "DET",
+   "injury": "",
+   "rate": 3.08,
+   "src": {
+    "sheet": 4.19,
+    "model": 3.08,
+    "espn": 3.93,
+    "pace": 1.56,
+    "l15": null
+   },
+   "cons": 3.08,
+   "dis": 0.77,
+   "exp_game": 2.06,
+   "gp": 19,
+   "fp": 29.7,
+   "f": [
+    null,
+    null,
+    null
+   ],
+   "hot": false,
+   "out": "",
+   "opp": "BUF",
+   "confirmed": "",
+   "exp": 2.0,
+   "opp_gf": 3.36,
+   "win": 0.457,
+   "ml": 110,
+   "total": 6.5,
+   "opp_goals": 3.39,
    "waiver": ""
   },
   {
@@ -15116,54 +15232,48 @@
    "opp": "MIN",
    "confirmed": "",
    "exp": 1.4,
-   "opp_gf": 3.4,
-   "win": 0.428,
-   "ml": 124,
+   "opp_gf": 3.42,
+   "win": 0.417,
+   "ml": 130,
    "total": 6.5,
-   "opp_goals": 3.46,
-   "waiver": ""
-  },
-  {
-   "id": 4894703,
-   "name": "Leevi Merilainen",
-   "pos": "G",
-   "group": "G",
-   "team": "VAN",
-   "injury": "",
-   "rate": 1.14,
-   "src": {
-    "sheet": null,
-    "model": 1.14,
-    "espn": null,
-    "pace": 2.2,
-    "l15": 3.75
-   },
-   "cons": 2.2,
-   "dis": 0.48,
-   "exp_game": 0.83,
-   "gp": 28,
-   "fp": 61.6,
-   "f": [
-    5.5,
-    3.75,
-    1.81
-   ],
-   "hot": false,
-   "out": "",
-   "opp": "LA",
-   "confirmed": "",
-   "exp": 1.3,
-   "opp_gf": 3.07,
-   "win": 0.325,
-   "ml": 195,
-   "total": 6.5,
-   "opp_goals": 3.79,
+   "opp_goals": 3.52,
    "waiver": ""
   }
  ],
  "recent": {
   "yesterday": "Sun Dec 27",
   "day": [
+   {
+    "id": 4392765,
+    "name": "Michael DiPietro",
+    "pos": "G",
+    "group": "G",
+    "team": "BOS",
+    "injury": "",
+    "rate": 4.27,
+    "src": {
+     "sheet": 3.9,
+     "model": 4.27,
+     "espn": null,
+     "pace": 4.94,
+     "l15": 4.36
+    },
+    "cons": 4.36,
+    "dis": 0.15,
+    "exp_game": 1.3,
+    "gp": 14,
+    "fp": 69.2,
+    "f": [
+     7.2,
+     4.36,
+     4.97
+    ],
+    "hot": false,
+    "out": "",
+    "pts": 8.6,
+    "line": "1 W, 33 SV, 1 GA",
+    "own_chg": 1.4
+   },
    {
     "id": 3759,
     "name": "Semyon Varlamov",
@@ -15193,7 +15303,7 @@
     "out": "",
     "pts": 8.0,
     "line": "1 W, 30 SV, 1 GA",
-    "own_chg": 0.0
+    "own_chg": -0.2
    },
    {
     "id": 3069266,
@@ -15224,7 +15334,7 @@
     "out": "",
     "pts": 6.4,
     "line": "1 W, 27 SV, 2 GA",
-    "own_chg": 0.7
+    "own_chg": 0.3
    },
    {
     "id": 5080157,
@@ -15255,7 +15365,7 @@
     "out": "",
     "pts": 4.4,
     "line": "2 G, 4 SOG",
-    "own_chg": 1.0
+    "own_chg": 1.1
    },
    {
     "id": 4874734,
@@ -15286,7 +15396,7 @@
     "out": "",
     "pts": 3.5,
     "line": "1 G, 1 A, 3 SOG, 2 HIT",
-    "own_chg": 0.8
+    "own_chg": 1.5
    },
    {
     "id": 5080207,
@@ -15317,7 +15427,7 @@
     "out": "",
     "pts": 3.2,
     "line": "1 G, 1 SOG, 2 BLK, 1 HIT",
-    "own_chg": 0.4
+    "own_chg": 0.3
    },
    {
     "id": 5080221,
@@ -15387,7 +15497,7 @@
     "pos": "G",
     "group": "G",
     "team": "ANA",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "rate": 3.1,
     "src": {
      "sheet": 3.53,
@@ -15407,10 +15517,10 @@
      3.49
     ],
     "hot": false,
-    "out": "return date unknown",
+    "out": "",
     "pts": 3.0,
     "line": "25 SV, 2 GA",
-    "own_chg": 0.1
+    "own_chg": -0.3
    },
    {
     "id": 4271732,
@@ -15442,101 +15552,39 @@
     "pts": 2.8,
     "line": "1 G, 2 SOG, 1 BLK, 1 HIT",
     "own_chg": 0.0
-   },
-   {
-    "id": 4587588,
-    "name": "Pavel Dorofeyev",
-    "pos": "LW/RW",
-    "group": "F",
-    "team": "NYR",
-    "injury": "",
-    "rate": 1.83,
-    "src": {
-     "sheet": 1.96,
-     "model": 1.83,
-     "espn": 1.86,
-     "pace": 1.54,
-     "l15": 2.37
-    },
-    "cons": 1.84,
-    "dis": 0.17,
-    "exp_game": 1.8,
-    "gp": 25,
-    "fp": 38.4,
-    "f": [
-     3.5,
-     null,
-     null
-    ],
-    "hot": false,
-    "out": "",
-    "pts": 2.8,
-    "line": "1 G, 3 SOG, 1 BLK",
-    "own_chg": 0.8
    }
   ],
   "week": [
    {
-    "id": 3036851,
-    "name": "Anton Forsberg",
+    "id": 4392765,
+    "name": "Michael DiPietro",
     "pos": "G",
     "group": "G",
-    "team": "LA",
+    "team": "BOS",
     "injury": "",
-    "rate": 3.92,
+    "rate": 4.27,
     "src": {
-     "sheet": 4.17,
-     "model": 3.92,
-     "espn": 4.56,
-     "pace": 3.51,
-     "l15": 5.73
-    },
-    "cons": 4.24,
-    "dis": 0.25,
-    "exp_game": 2.15,
-    "gp": 16,
-    "fp": 56.2,
-    "f": [
-     8.9,
-     5.73,
-     5.36
-    ],
-    "hot": false,
-    "out": "",
-    "pts": 17.8,
-    "line": "2 W, 59 SV, 3 GA, 1 SO",
-    "own_chg": 1.6
-   },
-   {
-    "id": 4736758,
-    "name": "Colten Ellis",
-    "pos": "G",
-    "group": "G",
-    "team": "BUF",
-    "injury": "",
-    "rate": 1.23,
-    "src": {
-     "sheet": null,
-     "model": 1.23,
+     "sheet": 3.9,
+     "model": 4.27,
      "espn": null,
-     "pace": 3.35,
-     "l15": 5.4
+     "pace": 4.94,
+     "l15": 4.36
     },
-    "cons": 3.35,
-    "dis": 0.63,
-    "exp_game": 0.9,
-    "gp": 15,
-    "fp": 50.3,
+    "cons": 4.36,
+    "dis": 0.15,
+    "exp_game": 1.3,
+    "gp": 14,
+    "fp": 69.2,
     "f": [
-     6.5,
-     5.4,
-     4.24
+     7.2,
+     4.36,
+     4.97
     ],
     "hot": false,
     "out": "",
-    "pts": 13.0,
-    "line": "2 W, 55 SV, 4 GA",
-    "own_chg": 0.1
+    "pts": 14.4,
+    "line": "2 W, 57 SV, 3 GA",
+    "own_chg": 1.4
    },
    {
     "id": 3069266,
@@ -15567,7 +15615,7 @@
     "out": "",
     "pts": 12.2,
     "line": "2 W, 51 SV, 4 GA",
-    "own_chg": 0.7
+    "own_chg": 0.3
    },
    {
     "id": 3759,
@@ -15598,7 +15646,7 @@
     "out": "",
     "pts": 11.4,
     "line": "2 W, 62 SV, 7 GA",
-    "own_chg": 0.0
+    "own_chg": -0.2
    },
    {
     "id": 4894703,
@@ -15629,7 +15677,7 @@
     "out": "",
     "pts": 11.0,
     "line": "1 W, 55 SV, 3 GA",
-    "own_chg": 0.0
+    "own_chg": 0.1
    },
    {
     "id": 3114994,
@@ -15660,7 +15708,38 @@
     "out": "",
     "pts": 10.8,
     "line": "2 W, 49 SV, 5 GA",
-    "own_chg": 0.3
+    "own_chg": 1.1
+   },
+   {
+    "id": 3042055,
+    "name": "Shea Theodore",
+    "pos": "D",
+    "group": "D",
+    "team": "VGK",
+    "injury": "",
+    "rate": 1.77,
+    "src": {
+     "sheet": 1.93,
+     "model": 1.77,
+     "espn": 1.6,
+     "pace": 1.63,
+     "l15": 2.7
+    },
+    "cons": 1.7,
+    "dis": 0.1,
+    "exp_game": 1.64,
+    "gp": 40,
+    "fp": 65.1,
+    "f": [
+     2.65,
+     2.7,
+     2.16
+    ],
+    "hot": true,
+    "out": "",
+    "pts": 10.6,
+    "line": "1 G, 2 A, 11 SOG, 11 BLK",
+    "own_chg": 1.9
    },
    {
     "id": 3939714,
@@ -15691,7 +15770,7 @@
     "out": "",
     "pts": 10.3,
     "line": "1 W, 54 SV, 4 GA",
-    "own_chg": -0.0
+    "own_chg": 0.4
    },
    {
     "id": 4874870,
@@ -15722,12 +15801,24 @@
     "out": "",
     "pts": 9.6,
     "line": "3 G, 2 A, 8 SOG, 1 BLK, 3 HIT",
-    "own_chg": 6.4
+    "own_chg": 9.7
    }
   ]
  },
  "league_news": {
   "mine": [
+   {
+    "player": "Jakob Chychrun",
+    "summary": "Chychrun (upper body) was taken off injured reserve Monday, per Sammi Silber of The District Standard.",
+    "credit": "Rotowire via ESPN, citing Sammi Silber (The District Standard.)",
+    "link": "https://www.espn.com/nhl/player/news/_/id/4024950",
+    "insider": "",
+    "kinds": [
+     "injury"
+    ],
+    "date": "Dec 28 12:22PM",
+    "status": ""
+   },
    {
     "player": "Elias Pettersson",
     "summary": "Pettersson (upper body) was placed on injured reserve Sunday.",
@@ -15750,10 +15841,55 @@
      "injury"
     ],
     "date": "Dec 26 6:33PM",
-    "status": "OUT"
+    "status": "DAY_TO_DAY"
    }
   ],
   "around": [
+   {
+    "player": "Rasmus Andersson",
+    "summary": "Andersson (lower body) won't play against Minnesota on Monday, SinBin.vegas reports.",
+    "credit": "Rotowire via ESPN",
+    "link": "https://www.espn.com/nhl/player/news/_/id/3904186",
+    "insider": "",
+    "kinds": [
+     "injury"
+    ],
+    "date": "Dec 28 1:47PM",
+    "owner": "PuttinOnTheFoil",
+    "team": "VGK",
+    "group": "D",
+    "status": "OUT"
+   },
+   {
+    "player": "Mattias Samuelsson",
+    "summary": "Samuelsson (lower body) won't play against Detroit on Monday, but he is getting close to returning, per Justin Alpert and Jourdon LaBarber of the Sabres' official site.",
+    "credit": "Rotowire via ESPN, citing Jourdon LaBarber (Sabres')",
+    "link": "https://www.espn.com/nhl/player/news/_/id/4378656",
+    "insider": "",
+    "kinds": [
+     "injury"
+    ],
+    "date": "Dec 28 11:59AM",
+    "owner": "Angie\u2019s Bear Balls",
+    "team": "BUF",
+    "group": "D",
+    "status": "INJURY_RESERVE"
+   },
+   {
+    "player": "Jordan Kyrou",
+    "summary": "Kyrou (upper body) will miss Monday's game against Edmonton, per Sammi Silber of The District Standard.",
+    "credit": "Rotowire via ESPN, citing Sammi Silber (The District Standard.)",
+    "link": "https://www.espn.com/nhl/player/news/_/id/4062251",
+    "insider": "",
+    "kinds": [
+     "injury"
+    ],
+    "date": "Dec 28 11:14AM",
+    "owner": "FA",
+    "team": "WSH",
+    "group": "F",
+    "status": "OUT"
+   },
    {
     "player": "Dylan Larkin",
     "summary": "Larkin (lower body) will be sidelined for approximately 4-6 weeks, the Canadiens announced Sunday.",
@@ -15779,7 +15915,7 @@
      "injury"
     ],
     "date": "Dec 27 6:15PM",
-    "owner": "PuttinOnTheFoil",
+    "owner": "FA",
     "team": "MTL",
     "group": "F",
     "status": "OUT"
@@ -15831,21 +15967,6 @@
     "status": "INJURY_RESERVE"
    },
    {
-    "player": "Rasmus Andersson",
-    "summary": "Andersson (lower body) won't play Saturday versus the Sharks, per the NHL media site.",
-    "credit": "Rotowire via ESPN",
-    "link": "https://www.espn.com/nhl/player/news/_/id/3904186",
-    "insider": "",
-    "kinds": [
-     "injury"
-    ],
-    "date": "Dec 26 9:52PM",
-    "owner": "PuttinOnTheFoil",
-    "team": "VGK",
-    "group": "D",
-    "status": "DAY_TO_DAY"
-   },
-   {
     "player": "Evgeni Malkin",
     "summary": "Malkin (upper body) won't play Saturday versus the Hurricanes.",
     "credit": "Rotowire via ESPN",
@@ -15858,7 +15979,7 @@
     "owner": "FA",
     "team": "PIT",
     "group": "F",
-    "status": "DAY_TO_DAY"
+    "status": ""
    },
    {
     "player": "Adam Fantilli",
@@ -15873,7 +15994,7 @@
     "owner": "Torts Illustrated",
     "team": "CBJ",
     "group": "F",
-    "status": "OUT"
+    "status": "DAY_TO_DAY"
    },
    {
     "player": "Mikko Rantanen",
@@ -15903,40 +16024,16 @@
     "owner": "Mike's Magnificent Team",
     "team": "NYI",
     "group": "G",
-    "status": "OUT"
-   },
-   {
-    "player": "Brandon Hagel",
-    "summary": "Hagel (lower body) is expected to be taken off injured reserve and play Saturday versus Florida, per Eduardo A. Encina of the Tampa Bay Times.",
-    "credit": "Rotowire via ESPN, citing Eduardo A. Encina (Tampa Bay Times.)",
-    "link": "https://www.espn.com/nhl/player/news/_/id/4065019",
-    "insider": "",
-    "kinds": [
-     "injury"
-    ],
-    "date": "Dec 26 11:11AM",
-    "owner": "PuttinOnTheFoil",
-    "team": "TB",
-    "group": "F",
-    "status": ""
-   },
-   {
-    "player": "Jordan Kyrou",
-    "summary": "Kyrou (upper body) is day-to-day and not expected to play against Columbus on Saturday, per Sammi Silber of The District Standard.",
-    "credit": "Rotowire via ESPN, citing Sammi Silber (The District Standard.)",
-    "link": "https://www.espn.com/nhl/player/news/_/id/4062251",
-    "insider": "",
-    "kinds": [
-     "injury"
-    ],
-    "date": "Dec 26 10:40AM",
-    "owner": "FA",
-    "team": "WSH",
-    "group": "F",
     "status": "DAY_TO_DAY"
    }
   ],
   "headlines": [
+   {
+    "title": "Wild's Zach Bogosian Out With Lower-Body Injury, Matt Kiersted Returns To Lineup",
+    "link": "https://sports.yahoo.com/nhl/articles/wilds-zach-bogosian-lower-body-153004137.html",
+    "source": "Yahoo Sports",
+    "date": "Dec 28"
+   },
    {
     "title": "Maple Leafs fire coach Jim Hiller and hire Gerard Gallant as interim coach",
     "link": "https://sports.yahoo.com/nhl/articles/toronto-maple-leafs-fired-coach-041103654.html",
@@ -15966,31 +16063,13 @@
     "link": "https://sports.yahoo.com/nhl/articles/canadiens-forwards-larkin-slafkovsky-indefinitely-194929829.html",
     "source": "Yahoo Sports",
     "date": "Dec 27"
-   },
-   {
-    "title": "Game Day Preview: Senators Return To Action Against Islanders",
-    "link": "https://sports.yahoo.com/nhl/articles/senators-return-action-against-islanders-173118259.html",
-    "source": "Yahoo Sports",
-    "date": "Dec 27"
-   },
-   {
-    "title": "Senators Look To Avoid Another European Hangover As They Return To Action Against Islanders",
-    "link": "https://sports.yahoo.com/nhl/articles/senators-look-avoid-another-european-160412334.html",
-    "source": "Yahoo Sports",
-    "date": "Dec 27"
-   },
-   {
-    "title": "Ex-Red Wings Captain Dylan Larkin Suffers Injury, Does Not Return",
-    "link": "https://sports.yahoo.com/nhl/articles/ex-red-wings-captain-dylan-130002895.html",
-    "source": "Yahoo Sports",
-    "date": "Dec 27"
    }
   ]
  },
  "notes": [
-  "Week 14 vs Matt's Monstrous Team: projected 146-140, 58% to win (starts left 72 vs 68).",
-  "Vegas tonight: LA 3.8 goals vs VAN (usual 3.1, +15% skater pts), EDM 2.9 goals vs WSH (usual 3.6, -12% skater pts), DET 3.1 goals vs BUF (usual 2.7, +7% skater pts), VGK 3.0 goals vs MIN (usual 3.4, -7% skater pts).",
-  "Confirmed FA goalie starts today: Filip Gustavsson vs VGK."
+  "Week 14 vs Matt's Monstrous Team: projected 159-140, 74% to win (starts left 78 vs 68).",
+  "Vegas tonight: LA 3.9 goals vs VAN (usual 3.1, +17% skater pts), EDM 2.9 goals vs WSH (usual 3.6, -12% skater pts), DET 3.1 goals vs BUF (usual 2.7, +9% skater pts), VGK 3.0 goals vs MIN (usual 3.3, -7% skater pts).",
+  "Confirmed FA goalie starts today: Akira Schmid vs NSH, Alex Nedeljkovic vs WPG, Filip Gustavsson vs VGK."
  ],
  "player_news": {
   "Macklin Celebrini": [
@@ -16116,6 +16195,17 @@
   "Jakob Chychrun": [
    {
     "player": "Jakob Chychrun",
+    "summary": "Chychrun (upper body) was taken off injured reserve Monday, per Sammi Silber of The District Standard.",
+    "credit": "Rotowire via ESPN, citing Sammi Silber (The District Standard.)",
+    "link": "https://www.espn.com/nhl/player/news/_/id/4024950",
+    "insider": "",
+    "kinds": [
+     "injury"
+    ],
+    "date": "Dec 28 12:22PM"
+   },
+   {
+    "player": "Jakob Chychrun",
     "summary": "Chychrun (upper body) was placed on injured reserve Monday.",
     "credit": "Rotowire via ESPN",
     "link": "https://www.espn.com/nhl/player/news/_/id/4024950",
@@ -16124,15 +16214,6 @@
      "injury"
     ],
     "date": "Nov 30 10:11AM"
-   },
-   {
-    "player": "Jakob Chychrun",
-    "summary": "Chychrun (upper body) won't return to Saturday's game versus the Blues.",
-    "credit": "Rotowire via ESPN",
-    "link": "https://www.espn.com/nhl/player/news/_/id/4024950",
-    "insider": "",
-    "kinds": [],
-    "date": "Nov 28 8:35PM"
    }
   ],
   "Alex Tuch": [
@@ -16483,6 +16564,28 @@
     "kinds": [],
     "date": "Dec 22 9:09AM"
    }
+  ],
+  "Anton Forsberg": [
+   {
+    "player": "Anton Forsberg",
+    "summary": "Forsberg recorded a 31-save shutout in Saturday's 4-0 win over the Mammoth.",
+    "credit": "Rotowire via ESPN",
+    "link": "https://www.espn.com/nhl/player/news/_/id/3036851",
+    "insider": "",
+    "kinds": [],
+    "date": "Dec 27 1:24AM"
+   },
+   {
+    "player": "Anton Forsberg",
+    "summary": "Forsberg is expected to start at home against Utah on Saturday, per Zach Dooley of LA Kings Insider.",
+    "credit": "Rotowire via ESPN, citing Zach Dooley (LA Kings Insider.)",
+    "link": "https://www.espn.com/nhl/player/news/_/id/3036851",
+    "insider": "",
+    "kinds": [
+     "starting"
+    ],
+    "date": "Dec 26 2:54PM"
+   }
   ]
  },
  "playoff_usable": {
@@ -16499,60 +16602,33 @@
    {
     "period": 176,
     "date": "Tue Mar 23",
-    "playing": 16,
-    "used": 16,
-    "wasted": 0,
-    "empty_sk": 2,
+    "playing": 18,
+    "used": 17,
+    "wasted": 1,
+    "empty_sk": 1,
     "empty_g": 0
    },
    {
     "period": 177,
     "date": "Wed Mar 24",
-    "playing": 8,
-    "used": 8,
+    "playing": 9,
+    "used": 9,
     "wasted": 0,
-    "empty_sk": 8,
+    "empty_sk": 7,
     "empty_g": 2
    },
    {
     "period": 178,
     "date": "Thu Mar 25",
-    "playing": 15,
+    "playing": 16,
     "used": 15,
-    "wasted": 0,
+    "wasted": 1,
     "empty_sk": 3,
     "empty_g": 0
    },
    {
     "period": 179,
     "date": "Fri Mar 26",
-    "playing": 5,
-    "used": 5,
-    "wasted": 0,
-    "empty_sk": 12,
-    "empty_g": 1
-   },
-   {
-    "period": 180,
-    "date": "Sat Mar 27",
-    "playing": 15,
-    "used": 15,
-    "wasted": 0,
-    "empty_sk": 2,
-    "empty_g": 1
-   },
-   {
-    "period": 181,
-    "date": "Sun Mar 28",
-    "playing": 7,
-    "used": 7,
-    "wasted": 0,
-    "empty_sk": 9,
-    "empty_g": 2
-   },
-   {
-    "period": 182,
-    "date": "Mon Mar 29",
     "playing": 6,
     "used": 6,
     "wasted": 0,
@@ -16560,78 +16636,95 @@
     "empty_g": 1
    },
    {
+    "period": 180,
+    "date": "Sat Mar 27",
+    "playing": 16,
+    "used": 16,
+    "wasted": 0,
+    "empty_sk": 2,
+    "empty_g": 0
+   },
+   {
+    "period": 181,
+    "date": "Sun Mar 28",
+    "playing": 8,
+    "used": 8,
+    "wasted": 0,
+    "empty_sk": 8,
+    "empty_g": 2
+   },
+   {
+    "period": 182,
+    "date": "Mon Mar 29",
+    "playing": 7,
+    "used": 7,
+    "wasted": 0,
+    "empty_sk": 11,
+    "empty_g": 0
+   },
+   {
     "period": 183,
     "date": "Tue Mar 30",
-    "playing": 12,
-    "used": 12,
+    "playing": 13,
+    "used": 13,
     "wasted": 0,
-    "empty_sk": 5,
+    "empty_sk": 4,
     "empty_g": 1
    },
    {
     "period": 184,
     "date": "Wed Mar 31",
-    "playing": 8,
-    "used": 8,
+    "playing": 9,
+    "used": 9,
     "wasted": 0,
     "empty_sk": 9,
-    "empty_g": 1
+    "empty_g": 0
    },
    {
     "period": 185,
     "date": "Thu Apr 1",
-    "playing": 10,
-    "used": 10,
+    "playing": 11,
+    "used": 11,
     "wasted": 0,
-    "empty_sk": 7,
+    "empty_sk": 6,
     "empty_g": 1
    },
    {
     "period": 186,
     "date": "Fri Apr 2",
-    "playing": 6,
-    "used": 6,
+    "playing": 7,
+    "used": 7,
     "wasted": 0,
     "empty_sk": 10,
-    "empty_g": 2
+    "empty_g": 1
    },
    {
     "period": 187,
     "date": "Sat Apr 3",
-    "playing": 18,
-    "used": 16,
-    "wasted": 2,
-    "empty_sk": 2,
+    "playing": 20,
+    "used": 17,
+    "wasted": 3,
+    "empty_sk": 1,
     "empty_g": 0
    },
    {
     "period": 188,
     "date": "Sun Apr 4",
-    "playing": 10,
-    "used": 10,
+    "playing": 11,
+    "used": 11,
     "wasted": 0,
-    "empty_sk": 7,
+    "empty_sk": 6,
     "empty_g": 1
    }
   ],
   "totals": {
-   "used": 139,
-   "wasted": 2,
-   "empty_sk": 98,
-   "empty_g": 15
+   "used": 151,
+   "wasted": 5,
+   "empty_sk": 90,
+   "empty_g": 11
   },
   "targets": {
    "fa": [
-    {
-     "name": "Jakub Dobes",
-     "team": "MTL",
-     "group": "G",
-     "fit": 7,
-     "games": 7,
-     "usable_pts": 15.9,
-     "owner": "FA",
-     "tradeable": false
-    },
     {
      "name": "Dylan Strome",
      "team": "WSH",
@@ -16653,12 +16746,32 @@
      "tradeable": false
     },
     {
+     "name": "Juraj Slafkovsky",
+     "team": "MTL",
+     "group": "F",
+     "fit": 7,
+     "games": 7,
+     "usable_pts": 14.0,
+     "owner": "FA",
+     "tradeable": false
+    },
+    {
      "name": "Connor Bedard",
      "team": "CHI",
      "group": "F",
      "fit": 7,
      "games": 7,
      "usable_pts": 13.7,
+     "owner": "FA",
+     "tradeable": false
+    },
+    {
+     "name": "Jakub Dobes",
+     "team": "MTL",
+     "group": "G",
+     "fit": 6,
+     "games": 7,
+     "usable_pts": 13.6,
      "owner": "FA",
      "tradeable": false
     },
@@ -16689,16 +16802,6 @@
      "fit": 7,
      "games": 7,
      "usable_pts": 12.7,
-     "owner": "FA",
-     "tradeable": false
-    },
-    {
-     "name": "Matt Roy",
-     "team": "WSH",
-     "group": "D",
-     "fit": 8,
-     "games": 8,
-     "usable_pts": 12.6,
      "owner": "FA",
      "tradeable": false
     }
@@ -16775,13 +16878,13 @@
      "tradeable": true
     },
     {
-     "name": "Juraj Slafkovsky",
-     "team": "MTL",
+     "name": "Dylan Holloway",
+     "team": "STL",
      "group": "F",
      "fit": 7,
      "games": 7,
-     "usable_pts": 14.0,
-     "owner": "PuttinOnTheFoil",
+     "usable_pts": 13.8,
+     "owner": "Timmy's Tenacious Team",
      "tradeable": true
     }
    ]
@@ -16803,7 +16906,7 @@
     "G": 1.904
    },
    "sheet": {
-    "all": 0.728,
+    "all": 0.727,
     "F": 0.686,
     "D": 0.577,
     "G": 1.906
@@ -16815,7 +16918,7 @@
     "G": 1.88
    },
    "pace": {
-    "all": 0.789,
+    "all": 0.788,
     "F": 0.741,
     "D": 0.638,
     "G": 2.037
@@ -16834,12 +16937,12 @@
    }
   },
   "games": {
-   "model": 61291,
-   "sheet": 61291,
-   "espn": 61291,
-   "pace": 61291,
-   "l15": 61291,
-   "consensus": 61291
+   "model": 61307,
+   "sheet": 61307,
+   "espn": 61307,
+   "pace": 61307,
+   "l15": 61307,
+   "consensus": 61307
   },
   "windows": 75,
   "best": "model",
@@ -16865,7 +16968,7 @@
   "Zach Benson": 0.46,
   "Lukas Dostal": 0.69,
   "Aleksander Barkov": 0.27,
-  "Brock Faber": 0.37,
+  "Brock Faber": 0.34,
   "Beckett Sennecke": 0.38,
   "Vasily Podkolzin": 0.4,
   "Cole Perfetti": 0.29,
@@ -16888,9 +16991,10 @@
   "Jack Roslovic": 0.28,
   "Joel Farabee": 0.42,
   "Mike Matheson": 0.27,
+  "Colten Ellis": 0.63,
   "Trevor Zegras": 0.27,
   "Alexis Lafreniere": 0.31,
-  "Trevor Connelly": 0.61,
+  "Trevor Connelly": 0.66,
   "Cole Caufield": 0.4,
   "Sebastian Aho": 0.28,
   "Owen Tippett": 0.3,
@@ -16902,10 +17006,10 @@
   "Tom Wilson": 0.57,
   "Darnell Nurse": 0.26,
   "Brad Marchand": 0.38,
+  "Filip Gustavsson": 1.15,
   "Bowen Byram": 0.41,
-  "Filip Gustavsson": 0.74,
-  "Ivan Demidov": 0.44,
   "Kevin Fiala": 0.27,
+  "Ivan Demidov": 0.44,
   "John Gibson": 0.77,
   "Brent Burns": 0.26,
   "Jakub Dobes": 0.39,
@@ -16914,7 +17018,7 @@
   "Ivan Provorov": 0.35,
   "Jet Greaves": 0.36,
   "Dan Vladar": 0.37,
-  "Ryan Hartman": 0.28,
+  "Ryan Hartman": 0.29,
   "Victor Olofsson": 0.5,
   "Esa Lindell": 0.33,
   "Tyler Bertuzzi": 0.32,
@@ -16924,25 +17028,25 @@
   "Eeli Tolvanen": 0.45,
   "Boone Jenner": 0.27,
   "Chris Kreider": 0.49,
+  "Rasmus Sandin": 0.42,
   "Jake Allen": 0.25,
   "Emmitt Finnie": 0.33,
   "Porter Martone": 0.37,
-  "Rasmus Sandin": 0.42,
   "Arturs Silovs": 0.26,
-  "Declan Carlile": 0.62,
   "Quinn Finley": 0.88,
-  "Ian Moore": 0.26,
+  "Declan Carlile": 0.62,
   "Michael Brandsegg-Nygard": 0.71,
+  "Ian Moore": 0.26,
   "Mats Zuccarello": 0.33,
   "Victor Eklund": 0.59,
-  "T.J. Hughes": 0.6,
   "Maxim Tsyplakov": 0.82,
+  "T.J. Hughes": 0.6,
   "Claude Giroux": 0.25,
   "Aliaksei Protas": 0.26,
-  "Anthony Mantha": 0.67,
   "Alexander Wennberg": 0.31,
-  "Anton Frondell": 0.28,
+  "Anthony Mantha": 0.67,
   "Mark Jankowski": 0.28,
+  "Anton Frondell": 0.28,
   "Philipp Grubauer": 0.4,
   "Troy Terry": 0.67,
   "Michael Misa": 0.31,
@@ -16952,83 +17056,81 @@
   "Michael Amadio": 0.27,
   "Oliver Ekman-Larsson": 0.77,
   "Logan Stanley": 0.63,
-  "Ilya Nabokov": 1.44,
   "Arber Xhekaj": 0.54,
   "Jonathan Huberdeau": 0.75,
-  "Kailer Yamamoto": 1.57,
-  "Kyle Palmieri": 0.33,
-  "Judd Caulfield": 0.64,
-  "Jordan Binnington": 0.48,
-  "Tim Washe": 0.27,
+  "Ilya Nabokov": 1.44,
   "Jonathan Aspirot": 0.27,
+  "Kyle Palmieri": 0.33,
+  "Kailer Yamamoto": 1.57,
+  "Jordan Binnington": 0.48,
+  "Judd Caulfield": 0.64,
+  "Tim Washe": 0.27,
   "Frederik Andersen": 0.4,
-  "Sean Monahan": 0.5,
   "Ryan Donato": 0.35,
+  "Sean Monahan": 0.5,
   "Tony DeAngelo": 0.33,
   "Egor Chinakhov": 0.31,
-  "Matt Savoie": 0.46,
   "Jacob Melanson": 0.8,
+  "Matt Savoie": 0.46,
   "Leevi Merilainen": 0.48,
   "Berkly Catton": 0.36,
-  "Connor Clifton": 0.6,
   "Luca Del Bel Belluz": 0.66,
+  "Connor Clifton": 0.6,
   "Jason Zucker": 0.5,
   "Teuvo Teravainen": 0.29,
   "Tyler Seguin": 0.44,
   "Josh Norris": 0.34,
-  "Colten Ellis": 0.63,
-  "Andrew Peeke": 0.69,
   "Mathieu Olivier": 0.31,
-  "Semyon Varlamov": 0.62,
-  "Sam O'Reilly": 0.8,
+  "Andrew Peeke": 0.69,
   "Igor Chernyshov": 0.45,
   "Ryan McLeod": 0.9,
+  "Semyon Varlamov": 0.62,
   "Nick Jensen": 0.72,
+  "Sam O'Reilly": 0.8,
   "Anton Silaev": 0.7,
+  "Luke Schenn": 0.58,
   "Michael Bunting": 0.3,
   "Collin Graf": 0.59,
   "Sean Couturier": 0.33,
-  "Luke Schenn": 0.58,
   "Conor Garland": 0.54,
-  "Casey DeSmith": 0.56,
-  "Viggo Bjorck": 0.58,
   "Erik Gustafsson": 0.67,
+  "Viggo Bjorck": 0.58,
+  "Casey DeSmith": 0.56,
   "Dmitri Voronkov": 0.89,
   "Mathieu Joseph": 0.58,
   "Sebastian Cossa": 0.4,
   "Peyton Krebs": 0.29,
+  "Rutger McGroarty": 0.72,
   "Lenni Hameenaho": 0.4,
   "Keegan Kolesar": 0.33,
   "Drew Commesso": 1.24,
   "Samuel Ersson": 0.26,
   "Connor Dewar": 0.28,
-  "Pontus Holmberg": 0.27,
   "Charlie Lindgren": 0.69,
-  "Rutger McGroarty": 0.72,
+  "Pontus Holmberg": 0.27,
   "Corey Perry": 0.41,
   "Jake Walman": 0.45,
   "Justin Sourdif": 0.28,
   "Justin Brazeau": 1.04,
   "Frederic Brunet": 0.65,
-  "Troy Stecher": 0.54,
   "Carter Yakemchuk": 1.09,
+  "Troy Stecher": 0.54,
   "Kevin Stenlund": 1.4,
-  "Roger McQueen": 1.1,
-  "Florian Xhekaj": 1.22,
   "Ty Mueller": 0.86,
+  "Roger McQueen": 1.1,
   "Max Crozier": 0.58,
+  "Florian Xhekaj": 1.22,
   "Michael Carcone": 0.32,
-  "Stephen Halliday": 1.44,
-  "Yanni Gourde": 0.27,
   "Beck Malenstyn": 0.63,
+  "Stephen Halliday": 1.44,
   "Matthew Poitras": 0.63,
+  "Yanni Gourde": 0.27,
   "Sam Steel": 0.53,
   "Alberts Smits": 1.06,
   "Max Domi": 0.3,
   "Oliver Bonk": 0.83,
   "Ryan Winterton": 0.26,
-  "Axel Sandin-Pellikka": 1.46,
-  "Brenden Dillon": 0.78
+  "Axel Sandin-Pellikka": 1.46
  },
  "disagree_threshold": 0.25,
  "rosters": {
@@ -17036,8 +17138,8 @@
    "Connor McDavid",
    "Spencer Knight",
    "Tim Stutzle",
-   "Quinn Hughes",
    "Nick Suzuki",
+   "Quinn Hughes",
    "Mitch Marner",
    "Adam Fox",
    "Jake Sanderson",
@@ -17081,8 +17183,8 @@
    "Thomas Chabot",
    "Rasmus Andersson",
    "Jamie Drysdale",
-   "Sam Rinzel",
-   "Juraj Slafkovsky"
+   "Morgan Barron",
+   "Sam Rinzel"
   ],
   "Mike's Magnificent Team": [
    "Ilya Sorokin",
@@ -17146,6 +17248,7 @@
    "Alex Tuch",
    "Jack Hughes",
    "Brandt Clarke",
+   "Anton Forsberg",
    "Jakob Chychrun",
    "Elias Pettersson",
    "Dylan Guenther",
@@ -17186,7 +17289,7 @@
    "Mike Matheson",
    "Dougie Hamilton",
    "Jack Roslovic",
-   "Michael DiPietro",
+   "Colten Ellis",
    "Elias Lindholm"
   ],
   "Angie\u2019s Bear Balls": [
@@ -17199,9 +17302,9 @@
    "Alexis Lafreniere",
    "Mikhail Sergachev",
    "Thomas Harley",
-   "Carter Hart",
    "Ryan O'Reilly",
    "Andrei Svechnikov",
+   "Carter Hart",
    "Morgan Geekie",
    "Vince Dunn",
    "Mattias Samuelsson",
